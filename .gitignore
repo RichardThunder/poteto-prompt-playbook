@@ -1,0 +1,44 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Python / uv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Local data & raw scrape caches (keep fixtures/samples tracked explicitly)
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/raw/
+data/cache/
+data/browser_state/
+
+# Node / frontend (if web dashboard subpackage is added later)
+node_modules/
+.pnpm-store/
+
+# OS & editors
+.DS_Store
+.vscode/
+.idea/
+
+# Local experiment receipts, sandbox traces and machine-specific launch data
+data/m6-*
+data/m6_*.script
+reports/**/*.run/
+reports/**/*.tar.gz
+reports/m6-*-launch-*.json
+reports/m6-b-controlled-development-v1/development.acceptance.json
+reports/m6-calibration-v4/manifest.json

@@ -1,0 +1,14 @@
+{
+  "schema_version": "m6-fixed-heldout-review-1",
+  "manifest_sha256": "4b3fb5492c264369edf87799db2dbd651547253eff05192f366deaea69cd60ec",
+  "approved_fixed_task_execution": true,
+  "population_confirmation": "blocked",
+  "reviewer": "Astra parent independent source review",
+  "approved_track": "A",
+  "notes": [
+    "Reviewed frozen plan identity, runtime hashes, visible input boundaries, exclusive receipts and missing-result denominator.",
+    "Independently reran tests/test_m6_formal_run.py: 4 passed.",
+    "Current A permission configuration and every manifest source hash verified.",
+    "Approval only covers fixed-task descriptive execution. B requires fresh D1 evidence and separate acceptance."
+  ]
+}

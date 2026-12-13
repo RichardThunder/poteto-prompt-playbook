@@ -1,0 +1,57 @@
+{
+  "track": "A",
+  "scenario": "null",
+  "copies": 1,
+  "outer": 2401,
+  "draws": 10000,
+  "tasks": 120,
+  "metadata_sha256": "aef089d4f53ba5ee5ab7cf3a88ab1d89d75886c0f87c132383f9e76e315e4341",
+  "elapsed_seconds": 48.57835066597909,
+  "completed": 2401,
+  "blocked": 0,
+  "any_false_claim": {
+    "hits": 0,
+    "denominator": 2401,
+    "estimate": 0.0,
+    "mc95": [
+      0,
+      0.0015973854769527848
+    ]
+  },
+  "null_endpoint_fwer": {
+    "hits": 185,
+    "denominator": 2401,
+    "estimate": 0.0770512286547272,
+    "mc95": [
+      0.06704725939367762,
+      0.08840642236546073
+    ]
+  },
+  "simultaneous_coverage": {
+    "hits": 2216,
+    "denominator": 2401,
+    "estimate": 0.9229487713452728,
+    "mc95": [
+      0.9115935776345392,
+      0.9329527406063223
+    ]
+  },
+  "all_power": {
+    "hits": 0,
+    "denominator": 2401,
+    "estimate": 0.0,
+    "mc95": [
+      0,
+      0.0015973854769527848
+    ]
+  },
+  "first_power": {
+    "hits": 0,
+    "denominator": 2401,
+    "estimate": 0.0,
+    "mc95": [
+      0,
+      0.0015973854769527848
+    ]
+  }
+}

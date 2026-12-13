@@ -1,0 +1,286 @@
+{
+  "schema_version": "m6-calibration-1",
+  "track": "A",
+  "metadata_sha256": "aef089d4f53ba5ee5ab7cf3a88ab1d89d75886c0f87c132383f9e76e315e4341",
+  "tasks": 120,
+  "families": 51,
+  "category_families": {
+    "code_edit": 26,
+    "error_boundary": 10,
+    "long_context": 29,
+    "multi_step_tools": 29
+  },
+  "simulations_per_cell": 100,
+  "draws": 500,
+  "seed": 20261210,
+  "copies": 1,
+  "max_mc95_half_width": 0.098,
+  "bootstrap_tail_expected_draws": 0.78125,
+  "precision_adequate": false,
+  "adequacy_established": false,
+  "records": [
+    {
+      "baseline": 0.85,
+      "scenario": "null",
+      "missing": "none",
+      "counts": {
+        "completed": 100,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 0,
+        "accuracy_null_excluded": 1,
+        "token_null_excluded": 2
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.01,
+          "mc95": [
+            0.0017674320641406505,
+            0.054486196178705315
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.02,
+          "mc95": [
+            0.00550196755016235,
+            0.07001179072854388
+          ]
+        }
+      },
+      "effective_draws": 50000,
+      "rejected_draws": 1
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "tokens_only",
+      "missing": "none",
+      "counts": {
+        "completed": 100,
+        "dual_benefit": 0,
+        "noninferior_savings": 4,
+        "unknown_usage": 0,
+        "accuracy_null_excluded": 1
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.04,
+          "mc95": [
+            0.01566330399154762,
+            0.0983707143588792
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.01,
+          "mc95": [
+            0.0017674320641406505,
+            0.054486196178705315
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        }
+      },
+      "effective_draws": 50000,
+      "rejected_draws": 1
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "accuracy_only",
+      "missing": "none",
+      "counts": {
+        "completed": 100,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 0,
+        "token_null_excluded": 2
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.02,
+          "mc95": [
+            0.00550196755016235,
+            0.07001179072854388
+          ]
+        }
+      },
+      "effective_draws": 50000,
+      "rejected_draws": 1
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "target",
+      "missing": "none",
+      "counts": {
+        "completed": 100,
+        "dual_benefit": 10,
+        "noninferior_savings": 27,
+        "unknown_usage": 0
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.1,
+          "mc95": [
+            0.0552291370606751,
+            0.17436566150491345
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.27,
+          "mc95": [
+            0.1926958414957634,
+            0.36432116767944994
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        }
+      },
+      "effective_draws": 50000,
+      "rejected_draws": 1
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "strong",
+      "missing": "none",
+      "counts": {
+        "completed": 100,
+        "dual_benefit": 100,
+        "noninferior_savings": 100,
+        "unknown_usage": 0
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 1.0,
+          "mc95": [
+            0.9630065017930143,
+            1
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 1.0,
+          "mc95": [
+            0.9630065017930143,
+            1
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        }
+      },
+      "effective_draws": 50000,
+      "rejected_draws": 1
+    }
+  ],
+  "limitations": [
+    "Hypothetical noise, not fitted from full-score or two-task development.",
+    "Per-comparison errors only; union bound across K comparisons, not measured FWER.",
+    "Copies add independent families with the same incidence; require new authored tasks.",
+    "At exact practical thresholds full-rule power need not approach 80% as n grows.",
+    "Coverage calibrated only for exact null endpoints; alternative coverage unvalidated.",
+    "Nominal baseline 1.0 includes negative latent deviations; gains clip.",
+    "Unknown usage blocks resource claims; missing receipt blocks complete pairing."
+  ]
+}

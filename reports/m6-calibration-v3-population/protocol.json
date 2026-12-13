@@ -1,0 +1,9 @@
+{
+  "source": "41b44d5dd5a461c73c984b2632c45c94e4b603ed4d28f958f0bc071de7330212",
+  "method_source": "d03491e5917616605a07347a72212a6b06acbabc313cb8cae538ced88cc4dad5",
+  "estimand": "category-equal population mean at fixed category allocation",
+  "seed": 1910271,
+  "outer": 2401,
+  "cap": 20000,
+  "oracle": "exact rectangular integration of clipped additive uniform slopes"
+}

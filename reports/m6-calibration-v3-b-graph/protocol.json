@@ -1,0 +1,83 @@
+{
+  "schema": "m6-graph-hoeffding-1",
+  "source": "d03491e5917616605a07347a72212a6b06acbabc313cb8cae538ced88cc4dad5",
+  "outer": 2401,
+  "acceptance_seed": 910271,
+  "development_seed": 72901,
+  "graphs": {
+    "A": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        8,
+        0
+      ]
+    ],
+    "B": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        3
+      ]
+    ]
+  },
+  "cap": 20000,
+  "legacy": true,
+  "estimand": "conditional finite-task expected weighted outcome",
+  "criteria": "FWER Wilson upper <= .05; coverage Wilson lower >= .95; strong first power Wilson lower >= .80",
+  "copies": [
+    1,
+    2,
+    4
+  ],
+  "baselines": [
+    0.65,
+    0.85,
+    1
+  ],
+  "scenarios": [
+    "null",
+    "partial",
+    "boundary",
+    "strong",
+    "missing",
+    "usage"
+  ]
+}

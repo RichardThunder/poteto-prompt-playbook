@@ -1,0 +1,57 @@
+{
+  "track": "B",
+  "scenario": "missing",
+  "copies": 1,
+  "outer": 2401,
+  "draws": 10000,
+  "tasks": 80,
+  "metadata_sha256": "d2e25c3e117aca07511cfb61a3be9617a1df4d457af31bca10f0d7ab37aca562",
+  "elapsed_seconds": 22.335910249967128,
+  "completed": 401,
+  "blocked": 2000,
+  "any_false_claim": {
+    "hits": 0,
+    "denominator": 401,
+    "estimate": 0.0,
+    "mc95": [
+      0,
+      0.009488797989920104
+    ]
+  },
+  "null_endpoint_fwer": {
+    "hits": 0,
+    "denominator": 401,
+    "estimate": 0.0,
+    "mc95": [
+      0,
+      0.009488797989920104
+    ]
+  },
+  "simultaneous_coverage": {
+    "hits": 354,
+    "denominator": 401,
+    "estimate": 0.8827930174563591,
+    "mc95": [
+      0.8476172392759398,
+      0.9107043044075875
+    ]
+  },
+  "all_power": {
+    "hits": 401,
+    "denominator": 401,
+    "estimate": 1.0,
+    "mc95": [
+      0.9905112020100799,
+      1
+    ]
+  },
+  "first_power": {
+    "hits": 401,
+    "denominator": 401,
+    "estimate": 1.0,
+    "mc95": [
+      0.9905112020100799,
+      1
+    ]
+  }
+}

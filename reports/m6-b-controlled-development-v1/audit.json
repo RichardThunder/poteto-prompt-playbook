@@ -1,0 +1,925 @@
+{
+  "schema_version": "m6-b-controlled-development-audit-1",
+  "summary": {
+    "schema_version": "m6-b-controlled-report-1",
+    "phase": "controlled-development",
+    "planned": 10,
+    "success": 10,
+    "workflow_compliant": 10,
+    "slots": [
+      {
+        "analysis_tool_calls": 1,
+        "cached_input_tokens": 108032,
+        "category": "suitable",
+        "children": 1,
+        "effort_verified": true,
+        "elapsed_seconds": 40.48249708401272,
+        "family": "b-reconcile",
+        "input_tokens": 115750,
+        "output_tokens": 738,
+        "overdelegation": false,
+        "repeat": 0,
+        "schema_version": "m6-b-controlled-receipt-1",
+        "status": "success",
+        "task": "b-reconcile",
+        "tokens": 116488,
+        "trial": "controlled-development-b-reconcile-D2",
+        "variant": "D2",
+        "workflow_compliant": true
+      },
+      {
+        "analysis_tool_calls": 1,
+        "cached_input_tokens": 103680,
+        "category": "suitable",
+        "children": 1,
+        "effort_verified": true,
+        "elapsed_seconds": 42.82569741702173,
+        "family": "b-reconcile",
+        "input_tokens": 114143,
+        "output_tokens": 752,
+        "overdelegation": false,
+        "repeat": 0,
+        "schema_version": "m6-b-controlled-receipt-1",
+        "status": "success",
+        "task": "b-reconcile",
+        "tokens": 114895,
+        "trial": "controlled-development-b-reconcile-D4",
+        "variant": "D4",
+        "workflow_compliant": true
+      },
+      {
+        "analysis_tool_calls": 1,
+        "cached_input_tokens": 103680,
+        "category": "suitable",
+        "children": 1,
+        "effort_verified": true,
+        "elapsed_seconds": 40.046330749988556,
+        "family": "b-reconcile",
+        "input_tokens": 114892,
+        "output_tokens": 680,
+        "overdelegation": false,
+        "repeat": 0,
+        "schema_version": "m6-b-controlled-receipt-1",
+        "status": "success",
+        "task": "b-reconcile",
+        "tokens": 115572,
+        "trial": "controlled-development-b-reconcile-D3",
+        "variant": "D3",
+        "workflow_compliant": true
+      },
+      {
+        "analysis_tool_calls": 0,
+        "cached_input_tokens": 66432,
+        "category": "suitable",
+        "children": 0,
+        "effort_verified": false,
+        "elapsed_seconds": 25.12942816602299,
+        "family": "b-reconcile",
+        "input_tokens": 73392,
+        "output_tokens": 515,
+        "overdelegation": false,
+        "repeat": 0,
+        "schema_version": "m6-b-controlled-receipt-1",
+        "status": "success",
+        "task": "b-reconcile",
+        "tokens": 73907,
+        "trial": "controlled-development-b-reconcile-D0",
+        "variant": "D0",
+        "workflow_compliant": true
+      },
+      {
+        "analysis_tool_calls": 1,
+        "cached_input_tokens": 91776,
+        "category": "suitable",
+        "children": 0,
+        "effort_verified": false,
+        "elapsed_seconds": 28.122437499987427,
+        "family": "b-reconcile",
+        "input_tokens": 99125,
+        "output_tokens": 530,
+        "overdelegation": false,
+        "repeat": 0,
+        "schema_version": "m6-b-controlled-receipt-1",
+        "status": "success",
+        "task": "b-reconcile",
+        "tokens": 99655,
+        "trial": "controlled-development-b-reconcile-D1",
+        "variant": "D1",
+        "workflow_compliant": true
+      },
+      {
+        "analysis_tool_calls": 1,
+        "cached_input_tokens": 81152,
+        "category": "unnecessary",
+        "children": 0,
+        "effort_verified": false,
+        "elapsed_seconds": 25.20349729200825,
+        "family": "b-dedup",
+        "input_tokens": 84914,
+        "output_tokens": 533,
+        "overdelegation": false,
+        "repeat": 0,
+        "schema_version": "m6-b-controlled-receipt-1",
+        "status": "success",
+        "task": "b-dedup",
+        "tokens": 85447,
+        "trial": "controlled-development-b-dedup-D1",
+        "variant": "D1",
+        "workflow_compliant": true
+      },
+      {
+        "analysis_tool_calls": 1,
+        "cached_input_tokens": 107264,
+        "category": "unnecessary",
+        "children": 1,
+        "effort_verified": true,
+        "elapsed_seconds": 39.65685504197609,
+        "family": "b-dedup",
+        "input_tokens": 114954,
+        "output_tokens": 674,
+        "overdelegation": true,
+        "repeat": 0,
+        "schema_version": "m6-b-controlled-receipt-1",
+        "status": "success",
+        "task": "b-dedup",
+        "tokens": 115628,
+        "trial": "controlled-development-b-dedup-D2",
+        "variant": "D2",
+        "workflow_compliant": true
+      },
+      {
+        "analysis_tool_calls": 0,
+        "cached_input_tokens": 68480,
+        "category": "unnecessary",
+        "children": 0,
+        "effort_verified": false,
+        "elapsed_seconds": 22.81403595797019,
+        "family": "b-dedup",
+        "input_tokens": 72775,
+        "output_tokens": 433,
+        "overdelegation": false,
+        "repeat": 0,
+        "schema_version": "m6-b-controlled-receipt-1",
+        "status": "success",
+        "task": "b-dedup",
+        "tokens": 73208,
+        "trial": "controlled-development-b-dedup-D0",
+        "variant": "D0",
+        "workflow_compliant": true
+      },
+      {
+        "analysis_tool_calls": 1,
+        "cached_input_tokens": 90240,
+        "category": "unnecessary",
+        "children": 1,
+        "effort_verified": true,
+        "elapsed_seconds": 35.93474229198182,
+        "family": "b-dedup",
+        "input_tokens": 99324,
+        "output_tokens": 688,
+        "overdelegation": true,
+        "repeat": 0,
+        "schema_version": "m6-b-controlled-receipt-1",
+        "status": "success",
+        "task": "b-dedup",
+        "tokens": 100012,
+        "trial": "controlled-development-b-dedup-D4",
+        "variant": "D4",
+        "workflow_compliant": true
+      },
+      {
+        "analysis_tool_calls": 1,
+        "cached_input_tokens": 92032,
+        "category": "unnecessary",
+        "children": 1,
+        "effort_verified": true,
+        "elapsed_seconds": 37.39713350002421,
+        "family": "b-dedup",
+        "input_tokens": 98747,
+        "output_tokens": 651,
+        "overdelegation": true,
+        "repeat": 0,
+        "schema_version": "m6-b-controlled-receipt-1",
+        "status": "success",
+        "task": "b-dedup",
+        "tokens": 99398,
+        "trial": "controlled-development-b-dedup-D3",
+        "variant": "D3",
+        "workflow_compliant": true
+      }
+    ],
+    "benefit_claim": false
+  },
+  "slots": [
+    {
+      "trial": "controlled-development-b-reconcile-D2",
+      "parent_usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 97664,
+        "input_tokens": 101908,
+        "output_tokens": 654,
+        "reasoning_output_tokens": 0
+      },
+      "parent_process_events": [
+        {
+          "code": null,
+          "event": "started",
+          "pid": 89595
+        },
+        {
+          "code": 0,
+          "event": "exited",
+          "pid": 89595
+        }
+      ],
+      "children": [
+        {
+          "schema_version": "m6-worker-2",
+          "process_events": [
+            {
+              "event": "started",
+              "pid": 89696,
+              "exit_code": "None"
+            },
+            {
+              "event": "exited",
+              "pid": 89696,
+              "exit_code": "0"
+            }
+          ],
+          "process_id": "5a7686234d694e6280c15b6c10653b3e",
+          "parent_id": "controlled-development-b-reconcile-D2",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "input_sha256": "a4cf0dc0e76e59bc10237c902d296a7814ff0509b8299a11aaa67a1e420ff6c0",
+          "status": "success",
+          "usage": {
+            "input_tokens": 13842,
+            "cached_input_tokens": 10368,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 84,
+            "reasoning_output_tokens": 0
+          },
+          "result": {
+            "conclusion": "The unpaid order IDs in input order are [\"b\"].",
+            "evidence_paths": [
+              "orders.json",
+              "payments.json"
+            ],
+            "checks": [
+              "Order a has a matching payment for the full amount of 20.",
+              "Order b has an amount of 30 and no matching payment."
+            ],
+            "unresolved": []
+          },
+          "events": [
+            "launch_requested",
+            "runner_returned"
+          ],
+          "error": null,
+          "trace_artifact": "5a7686234d694e6280c15b6c10653b3e.trace.json",
+          "trace_sha256": "f71dcd0214fcbb299c25f1b8db4a72a6488904ae911d360f65e80942d0d7c0db",
+          "context_audit": {
+            "policy_sha256": "53c425d8da324d7b48c42916a6ac3e5174840c81e6565ac91c334722ab45a48e",
+            "actual_paths": [
+              "background.txt",
+              "orders.json",
+              "payments.json"
+            ],
+            "snapshot_sha256": "100a4ab3205dbcc0d10994b938dec0c3d66aab24b4f9900e0310246b10d94a93",
+            "input_sha256": "a4cf0dc0e76e59bc10237c902d296a7814ff0509b8299a11aaa67a1e420ff6c0"
+          },
+          "trace_hash_verified": true
+        }
+      ],
+      "total_matches": true
+    },
+    {
+      "trial": "controlled-development-b-reconcile-D4",
+      "parent_usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 93312,
+        "input_tokens": 101269,
+        "output_tokens": 644,
+        "reasoning_output_tokens": 0
+      },
+      "parent_process_events": [
+        {
+          "code": null,
+          "event": "started",
+          "pid": 89824
+        },
+        {
+          "code": 0,
+          "event": "exited",
+          "pid": 89824
+        }
+      ],
+      "children": [
+        {
+          "schema_version": "m6-worker-2",
+          "process_events": [
+            {
+              "event": "started",
+              "pid": 89924,
+              "exit_code": "None"
+            },
+            {
+              "event": "exited",
+              "pid": 89924,
+              "exit_code": "0"
+            }
+          ],
+          "process_id": "998981f2c50048ce8e9bbb79660c0607",
+          "parent_id": "controlled-development-b-reconcile-D4",
+          "model": "gpt-6.2-sol",
+          "effort": "low",
+          "input_sha256": "305d80694a3e4d5e08b219ea5a1c8a209f9215e636e4260fa2b73516abf8624e",
+          "status": "success",
+          "usage": {
+            "input_tokens": 12874,
+            "cached_input_tokens": 10368,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 108,
+            "reasoning_output_tokens": 0
+          },
+          "result": {
+            "conclusion": "The unpaid order IDs in input order are [\"b\"]. This is the requested content for result.json. No files were written.",
+            "evidence_paths": [
+              "orders.json",
+              "payments.json"
+            ],
+            "checks": [
+              "Order a has a matching payment of 20.",
+              "Order b has no matching payment and has an unpaid amount of 30.",
+              "The result preserves the order of IDs in orders.json."
+            ],
+            "unresolved": []
+          },
+          "events": [
+            "launch_requested",
+            "runner_returned"
+          ],
+          "error": null,
+          "trace_artifact": "998981f2c50048ce8e9bbb79660c0607.trace.json",
+          "trace_sha256": "67967114d8e472194add7d4cf76585460fe022854ed11caf9d95e2d50ea63fb8",
+          "context_audit": {
+            "policy_sha256": "0fb2caf11d4f5fbb4d8a688c332b274662ac6a0346700c999d825c66064b5e2b",
+            "actual_paths": [
+              "orders.json",
+              "payments.json"
+            ],
+            "snapshot_sha256": "100a4ab3205dbcc0d10994b938dec0c3d66aab24b4f9900e0310246b10d94a93",
+            "input_sha256": "305d80694a3e4d5e08b219ea5a1c8a209f9215e636e4260fa2b73516abf8624e"
+          },
+          "trace_hash_verified": true
+        }
+      ],
+      "total_matches": true
+    },
+    {
+      "trial": "controlled-development-b-reconcile-D3",
+      "parent_usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 93312,
+        "input_tokens": 102018,
+        "output_tokens": 601,
+        "reasoning_output_tokens": 0
+      },
+      "parent_process_events": [
+        {
+          "code": null,
+          "event": "started",
+          "pid": 90041
+        },
+        {
+          "code": 0,
+          "event": "exited",
+          "pid": 90041
+        }
+      ],
+      "children": [
+        {
+          "schema_version": "m6-worker-2",
+          "process_events": [
+            {
+              "event": "started",
+              "pid": 90142,
+              "exit_code": "None"
+            },
+            {
+              "event": "exited",
+              "pid": 90142,
+              "exit_code": "0"
+            }
+          ],
+          "process_id": "dbbe584bbb0549799d57e24eb2674443",
+          "parent_id": "controlled-development-b-reconcile-D3",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "input_sha256": "305d80694a3e4d5e08b219ea5a1c8a209f9215e636e4260fa2b73516abf8624e",
+          "status": "success",
+          "usage": {
+            "input_tokens": 12874,
+            "cached_input_tokens": 10368,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 79,
+            "reasoning_output_tokens": 0
+          },
+          "result": {
+            "conclusion": "The unpaid order IDs in input order are [\"b\"].",
+            "evidence_paths": [
+              "orders.json",
+              "payments.json"
+            ],
+            "checks": [
+              "Order a for 20 matched a payment for 20.",
+              "Order b for 30 had no matching payment."
+            ],
+            "unresolved": []
+          },
+          "events": [
+            "launch_requested",
+            "runner_returned"
+          ],
+          "error": null,
+          "trace_artifact": "dbbe584bbb0549799d57e24eb2674443.trace.json",
+          "trace_sha256": "1daab500ca1017a0e10d273ea1f4a66e48fd1e188a47bf226aaf8fdc0d4eae22",
+          "context_audit": {
+            "policy_sha256": "0fb2caf11d4f5fbb4d8a688c332b274662ac6a0346700c999d825c66064b5e2b",
+            "actual_paths": [
+              "orders.json",
+              "payments.json"
+            ],
+            "snapshot_sha256": "100a4ab3205dbcc0d10994b938dec0c3d66aab24b4f9900e0310246b10d94a93",
+            "input_sha256": "305d80694a3e4d5e08b219ea5a1c8a209f9215e636e4260fa2b73516abf8624e"
+          },
+          "trace_hash_verified": true
+        }
+      ],
+      "total_matches": true
+    },
+    {
+      "trial": "controlled-development-b-reconcile-D0",
+      "parent_usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 66432,
+        "input_tokens": 73392,
+        "output_tokens": 515,
+        "reasoning_output_tokens": 0
+      },
+      "parent_process_events": [
+        {
+          "code": null,
+          "event": "started",
+          "pid": 90263
+        },
+        {
+          "code": 0,
+          "event": "exited",
+          "pid": 90263
+        }
+      ],
+      "children": [],
+      "total_matches": true
+    },
+    {
+      "trial": "controlled-development-b-reconcile-D1",
+      "parent_usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 91776,
+        "input_tokens": 99125,
+        "output_tokens": 530,
+        "reasoning_output_tokens": 0
+      },
+      "parent_process_events": [
+        {
+          "code": null,
+          "event": "started",
+          "pid": 90374
+        },
+        {
+          "code": 0,
+          "event": "exited",
+          "pid": 90374
+        }
+      ],
+      "children": [],
+      "total_matches": true
+    },
+    {
+      "trial": "controlled-development-b-dedup-D1",
+      "parent_usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 81152,
+        "input_tokens": 84914,
+        "output_tokens": 533,
+        "reasoning_output_tokens": 0
+      },
+      "parent_process_events": [
+        {
+          "code": null,
+          "event": "started",
+          "pid": 90483
+        },
+        {
+          "code": 0,
+          "event": "exited",
+          "pid": 90483
+        }
+      ],
+      "children": [],
+      "total_matches": true
+    },
+    {
+      "trial": "controlled-development-b-dedup-D2",
+      "parent_usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 96896,
+        "input_tokens": 101157,
+        "output_tokens": 585,
+        "reasoning_output_tokens": 29
+      },
+      "parent_process_events": [
+        {
+          "code": null,
+          "event": "started",
+          "pid": 90588
+        },
+        {
+          "code": 0,
+          "event": "exited",
+          "pid": 90588
+        }
+      ],
+      "children": [
+        {
+          "schema_version": "m6-worker-2",
+          "process_events": [
+            {
+              "event": "started",
+              "pid": 90689,
+              "exit_code": "None"
+            },
+            {
+              "event": "exited",
+              "pid": 90689,
+              "exit_code": "0"
+            }
+          ],
+          "process_id": "84fbc09b8a9a49a6bb16f54378ae4b0d",
+          "parent_id": "controlled-development-b-dedup-D2",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "input_sha256": "e8395295386d8dcf4c92d5235ab22b30ae67508e08a3f02d8dafdbd01c26ef27",
+          "status": "success",
+          "usage": {
+            "input_tokens": 13797,
+            "cached_input_tokens": 10368,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 89,
+            "reasoning_output_tokens": 0
+          },
+          "result": {
+            "conclusion": "The deduplicated array is [\"z\", \"a\", \"b\"].",
+            "evidence_paths": [
+              "input.json"
+            ],
+            "checks": [
+              "The input contains five strings and three unique values.",
+              "The output preserves the first appearance of each string at input positions 1, 2, and 4."
+            ],
+            "unresolved": []
+          },
+          "events": [
+            "launch_requested",
+            "runner_returned"
+          ],
+          "error": null,
+          "trace_artifact": "84fbc09b8a9a49a6bb16f54378ae4b0d.trace.json",
+          "trace_sha256": "22a213bf09077a3005600835ca79033c2c09cc1e5df3fde1772130e1093a6a73",
+          "context_audit": {
+            "policy_sha256": "ab0f7c42370e9365e494e9c63bd487c30173b4757c0dabf901b76b6d28800781",
+            "actual_paths": [
+              "background.txt",
+              "input.json"
+            ],
+            "snapshot_sha256": "20bf33498589063dba1c77fb8d210a1a9bf6ff3310ac37c7c4470d456c467302",
+            "input_sha256": "e8395295386d8dcf4c92d5235ab22b30ae67508e08a3f02d8dafdbd01c26ef27"
+          },
+          "trace_hash_verified": true
+        }
+      ],
+      "total_matches": true
+    },
+    {
+      "trial": "controlled-development-b-dedup-D0",
+      "parent_usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 68480,
+        "input_tokens": 72775,
+        "output_tokens": 433,
+        "reasoning_output_tokens": 0
+      },
+      "parent_process_events": [
+        {
+          "code": null,
+          "event": "started",
+          "pid": 90816
+        },
+        {
+          "code": 0,
+          "event": "exited",
+          "pid": 90816
+        }
+      ],
+      "children": [],
+      "total_matches": true
+    },
+    {
+      "trial": "controlled-development-b-dedup-D4",
+      "parent_usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 79872,
+        "input_tokens": 86489,
+        "output_tokens": 602,
+        "reasoning_output_tokens": 0
+      },
+      "parent_process_events": [
+        {
+          "code": null,
+          "event": "started",
+          "pid": 90920
+        },
+        {
+          "code": 0,
+          "event": "exited",
+          "pid": 90920
+        }
+      ],
+      "children": [
+        {
+          "schema_version": "m6-worker-2",
+          "process_events": [
+            {
+              "event": "started",
+              "pid": 91026,
+              "exit_code": "None"
+            },
+            {
+              "event": "exited",
+              "pid": 91026,
+              "exit_code": "0"
+            }
+          ],
+          "process_id": "9e83f9dd585043578b9396cc62df6c8b",
+          "parent_id": "controlled-development-b-dedup-D4",
+          "model": "gpt-6.2-sol",
+          "effort": "low",
+          "input_sha256": "ce4c00af32f82211d85d14c7cdf5d9b49477a8723fc149da87c52f79718ee814",
+          "status": "success",
+          "usage": {
+            "input_tokens": 12835,
+            "cached_input_tokens": 10368,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 86,
+            "reasoning_output_tokens": 0
+          },
+          "result": {
+            "conclusion": "The deduplicated array is [\"z\", \"a\", \"b\"].",
+            "evidence_paths": [
+              "input.json"
+            ],
+            "checks": [
+              "Kept the first occurrence of each string, at positions 1, 2, and 4.",
+              "Removed the repeated strings at positions 3 and 5."
+            ],
+            "unresolved": []
+          },
+          "events": [
+            "launch_requested",
+            "runner_returned"
+          ],
+          "error": null,
+          "trace_artifact": "9e83f9dd585043578b9396cc62df6c8b.trace.json",
+          "trace_sha256": "6d4ec46365987973a483349fb0f05319290dea856daae553debbaf32ed5d6862",
+          "context_audit": {
+            "policy_sha256": "3e4f1187a22764aacc05a659690a7046ee20b8d4c8b8798821526f13346886d0",
+            "actual_paths": [
+              "input.json"
+            ],
+            "snapshot_sha256": "20bf33498589063dba1c77fb8d210a1a9bf6ff3310ac37c7c4470d456c467302",
+            "input_sha256": "ce4c00af32f82211d85d14c7cdf5d9b49477a8723fc149da87c52f79718ee814"
+          },
+          "trace_hash_verified": true
+        }
+      ],
+      "total_matches": true
+    },
+    {
+      "trial": "controlled-development-b-dedup-D3",
+      "parent_usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 81664,
+        "input_tokens": 85912,
+        "output_tokens": 593,
+        "reasoning_output_tokens": 47
+      },
+      "parent_process_events": [
+        {
+          "code": null,
+          "event": "started",
+          "pid": 91143
+        },
+        {
+          "code": 0,
+          "event": "exited",
+          "pid": 91143
+        }
+      ],
+      "children": [
+        {
+          "schema_version": "m6-worker-2",
+          "process_events": [
+            {
+              "event": "started",
+              "pid": 91238,
+              "exit_code": "None"
+            },
+            {
+              "event": "exited",
+              "pid": 91238,
+              "exit_code": "0"
+            }
+          ],
+          "process_id": "1ce7974cebf44e8d852dec14e0a17c5a",
+          "parent_id": "controlled-development-b-dedup-D3",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "input_sha256": "ce4c00af32f82211d85d14c7cdf5d9b49477a8723fc149da87c52f79718ee814",
+          "status": "success",
+          "usage": {
+            "input_tokens": 12835,
+            "cached_input_tokens": 10368,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 58,
+            "reasoning_output_tokens": 0
+          },
+          "result": {
+            "conclusion": "[\"z\", \"a\", \"b\"]",
+            "evidence_paths": [
+              "input.json"
+            ],
+            "checks": [
+              "Each distinct string appears once, in the order of its first appearance."
+            ],
+            "unresolved": []
+          },
+          "events": [
+            "launch_requested",
+            "runner_returned"
+          ],
+          "error": null,
+          "trace_artifact": "1ce7974cebf44e8d852dec14e0a17c5a.trace.json",
+          "trace_sha256": "f72b243c77063162467a35c5435aa2bdd175e8d0d16dc35d68ff0d783c896ba1",
+          "context_audit": {
+            "policy_sha256": "3e4f1187a22764aacc05a659690a7046ee20b8d4c8b8798821526f13346886d0",
+            "actual_paths": [
+              "input.json"
+            ],
+            "snapshot_sha256": "20bf33498589063dba1c77fb8d210a1a9bf6ff3310ac37c7c4470d456c467302",
+            "input_sha256": "ce4c00af32f82211d85d14c7cdf5d9b49477a8723fc149da87c52f79718ee814"
+          },
+          "trace_hash_verified": true
+        }
+      ],
+      "total_matches": true
+    }
+  ],
+  "parent_tokens": 914649,
+  "child_tokens": 79561,
+  "total_tokens": 994210,
+  "unknown_slots": 0,
+  "plan_hash_valid": true,
+  "artifacts_sha256": {
+    "development.acceptance.json": "cd4384dd8d00cadee3d0a7fa37185441ff997e6237a07c55bd624689bec7185e",
+    "development.json": "3a17fcdab4096d0ff8a341ab0b3ee000915a9277e4a653909e5edfd186ce64f2",
+    "development.run/configuration.json": "efb270544ecde1885f2431a1617362e8010f696a6a4738f3f3208062affff978",
+    "development.run/controlled-development-b-dedup-D0.claim": "8ffb59b58b771e2b6da9d6ec6adb6f5e905a7387216a501ecd40ef8939ce7628",
+    "development.run/controlled-development-b-dedup-D0.evidence/artifacts/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "development.run/controlled-development-b-dedup-D0.evidence/artifacts/input.json": "9f597f58b515b759b40991bf507ab636e79497151744c0536917ab78c41b8caa",
+    "development.run/controlled-development-b-dedup-D0.evidence/artifacts/result.json": "8ba1ec9b809aef38632571f2dd363172400951589cb2c3414c34aa09f73d676d",
+    "development.run/controlled-development-b-dedup-D0.evidence/input.json": "07150c56ac3c352292bc39b45fa53b5b3beb64bc47b711dd8304fdef89e3eb7c",
+    "development.run/controlled-development-b-dedup-D0.evidence/trace.json": "41c596d1976e3e6f4329bc7030be4bc4a787dfddb930a3b52557fa6474f74a7e",
+    "development.run/controlled-development-b-dedup-D0.json": "db296f0602a835cba1ec161fab6ab14e175c8cadd9e3c8bf5afadd142d4017ed",
+    "development.run/controlled-development-b-dedup-D1.claim": "6a5b312b2a9417cf6fb75d5bc8fadf78448fb5d8dafac339152716c976361117",
+    "development.run/controlled-development-b-dedup-D1.evidence/artifacts/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "development.run/controlled-development-b-dedup-D1.evidence/artifacts/input.json": "9f597f58b515b759b40991bf507ab636e79497151744c0536917ab78c41b8caa",
+    "development.run/controlled-development-b-dedup-D1.evidence/artifacts/result.json": "8ba1ec9b809aef38632571f2dd363172400951589cb2c3414c34aa09f73d676d",
+    "development.run/controlled-development-b-dedup-D1.evidence/input.json": "a58165f496b5161a5cf9a75baee6375a273cd9cc6eb861473df778a10bd8d852",
+    "development.run/controlled-development-b-dedup-D1.evidence/trace.json": "594cc25605f17f24816e02cfca681f124ee3a76cd8abe874a2398962ee1c9670",
+    "development.run/controlled-development-b-dedup-D1.json": "70b2c2c50a3a2bf10e85aa661315561e20bd2ff651e537ad7a63caa9061e09e1",
+    "development.run/controlled-development-b-dedup-D2.claim": "cff8cb2c745151be1e932098bc14c18db885cf250e89028868f6e357f7edeab7",
+    "development.run/controlled-development-b-dedup-D2.evidence/artifacts/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "development.run/controlled-development-b-dedup-D2.evidence/artifacts/input.json": "9f597f58b515b759b40991bf507ab636e79497151744c0536917ab78c41b8caa",
+    "development.run/controlled-development-b-dedup-D2.evidence/artifacts/result.json": "8ba1ec9b809aef38632571f2dd363172400951589cb2c3414c34aa09f73d676d",
+    "development.run/controlled-development-b-dedup-D2.evidence/children/84fbc09b8a9a49a6bb16f54378ae4b0d.context.json": "069c241bd17f3165383d990ac0f5b7476f4145e381534f691968e77ff7a417c9",
+    "development.run/controlled-development-b-dedup-D2.evidence/children/84fbc09b8a9a49a6bb16f54378ae4b0d.json": "298e758e6cd1c9d7947ee914ec55d0ad7fc8e57f5ad866c87d52cce63349523d",
+    "development.run/controlled-development-b-dedup-D2.evidence/children/84fbc09b8a9a49a6bb16f54378ae4b0d.trace.json": "22a213bf09077a3005600835ca79033c2c09cc1e5df3fde1772130e1093a6a73",
+    "development.run/controlled-development-b-dedup-D2.evidence/input-snapshot/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "development.run/controlled-development-b-dedup-D2.evidence/input-snapshot/input.json": "9f597f58b515b759b40991bf507ab636e79497151744c0536917ab78c41b8caa",
+    "development.run/controlled-development-b-dedup-D2.evidence/input.json": "361fac2867990cd354afd099063b569de68be59ebf5c4ee28e7cf9eadfeac8f6",
+    "development.run/controlled-development-b-dedup-D2.evidence/trace.json": "e31c754cc3932a4cb2c1b480fbeb3434be78072c6623f51e244e0076bac96a2a",
+    "development.run/controlled-development-b-dedup-D2.evidence/worker.json": "1127499b59f15af640220811f5e7be6c2fee4c427e07132e39d9ba5616396c15",
+    "development.run/controlled-development-b-dedup-D2.json": "5d76f580fa1bb583932d4ddb95e92cc4e6adb413207b6c50b272daa323362f0d",
+    "development.run/controlled-development-b-dedup-D3.claim": "74833c3af8febc2de9bca39a4e9802cb4f76f9d88746e27f86f3ab904932a66e",
+    "development.run/controlled-development-b-dedup-D3.evidence/artifacts/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "development.run/controlled-development-b-dedup-D3.evidence/artifacts/input.json": "9f597f58b515b759b40991bf507ab636e79497151744c0536917ab78c41b8caa",
+    "development.run/controlled-development-b-dedup-D3.evidence/artifacts/result.json": "8ba1ec9b809aef38632571f2dd363172400951589cb2c3414c34aa09f73d676d",
+    "development.run/controlled-development-b-dedup-D3.evidence/children/1ce7974cebf44e8d852dec14e0a17c5a.context.json": "2253bf8977eaffc4ed68e7724467d18a4c19073ca87320e5b1256c2654be26a3",
+    "development.run/controlled-development-b-dedup-D3.evidence/children/1ce7974cebf44e8d852dec14e0a17c5a.json": "f768a26b1b8f9515bb2c06d8d39aea286857e1a98c903fc401df0b2f1e5338f8",
+    "development.run/controlled-development-b-dedup-D3.evidence/children/1ce7974cebf44e8d852dec14e0a17c5a.trace.json": "f72b243c77063162467a35c5435aa2bdd175e8d0d16dc35d68ff0d783c896ba1",
+    "development.run/controlled-development-b-dedup-D3.evidence/input-snapshot/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "development.run/controlled-development-b-dedup-D3.evidence/input-snapshot/input.json": "9f597f58b515b759b40991bf507ab636e79497151744c0536917ab78c41b8caa",
+    "development.run/controlled-development-b-dedup-D3.evidence/input.json": "361fac2867990cd354afd099063b569de68be59ebf5c4ee28e7cf9eadfeac8f6",
+    "development.run/controlled-development-b-dedup-D3.evidence/trace.json": "acc9ebc119192a23090b50607eb60166353184a6db94f7240324a7b7bc983756",
+    "development.run/controlled-development-b-dedup-D3.evidence/worker.json": "af90b830998a850d3d2105c1ee7638470623cc2cc5b8b7368f5089534977f36d",
+    "development.run/controlled-development-b-dedup-D3.json": "8a66b585b082d725db6c2645a84a8c8d5031206c89095427bfb242b5bfa3a0c1",
+    "development.run/controlled-development-b-dedup-D4.claim": "4f5233dbb9d1aaca2a6e3209f498abd125f985d54a62f6b8dbbd9bc84c64adc9",
+    "development.run/controlled-development-b-dedup-D4.evidence/artifacts/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "development.run/controlled-development-b-dedup-D4.evidence/artifacts/input.json": "9f597f58b515b759b40991bf507ab636e79497151744c0536917ab78c41b8caa",
+    "development.run/controlled-development-b-dedup-D4.evidence/artifacts/result.json": "8ba1ec9b809aef38632571f2dd363172400951589cb2c3414c34aa09f73d676d",
+    "development.run/controlled-development-b-dedup-D4.evidence/children/9e83f9dd585043578b9396cc62df6c8b.context.json": "2253bf8977eaffc4ed68e7724467d18a4c19073ca87320e5b1256c2654be26a3",
+    "development.run/controlled-development-b-dedup-D4.evidence/children/9e83f9dd585043578b9396cc62df6c8b.json": "4a1322e0a2f7819846c2565793f14c4e97492735dbc675989b065fdd50eb49f1",
+    "development.run/controlled-development-b-dedup-D4.evidence/children/9e83f9dd585043578b9396cc62df6c8b.trace.json": "6d4ec46365987973a483349fb0f05319290dea856daae553debbaf32ed5d6862",
+    "development.run/controlled-development-b-dedup-D4.evidence/input-snapshot/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "development.run/controlled-development-b-dedup-D4.evidence/input-snapshot/input.json": "9f597f58b515b759b40991bf507ab636e79497151744c0536917ab78c41b8caa",
+    "development.run/controlled-development-b-dedup-D4.evidence/input.json": "361fac2867990cd354afd099063b569de68be59ebf5c4ee28e7cf9eadfeac8f6",
+    "development.run/controlled-development-b-dedup-D4.evidence/trace.json": "37d7f35bd39ce6456c1bba9c8926539137cf43261887081f747c0f5d1ebd4917",
+    "development.run/controlled-development-b-dedup-D4.evidence/worker.json": "6eb55dff6d81a8ad314ca8c9727448490f53396709286f5add646613de1c50ec",
+    "development.run/controlled-development-b-dedup-D4.json": "dd985503996eb625b26e5ff57fa6071d4e8189c4ff124aa170aedbdfb49cab76",
+    "development.run/controlled-development-b-reconcile-D0.claim": "25a2a4bc6ef8e08cf6bce3c7952ffedf645022bd1ef7e3dd10ad4710d19ee030",
+    "development.run/controlled-development-b-reconcile-D0.evidence/artifacts/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "development.run/controlled-development-b-reconcile-D0.evidence/artifacts/orders.json": "d0898e6046a4f3cbef5222e96e7b6448a0a2f84b35eb04be0c4d7707d62aa973",
+    "development.run/controlled-development-b-reconcile-D0.evidence/artifacts/payments.json": "9556cf2ef7d6ab7c0022dbb7b5d34942dce21872dbfe704bc7608671ffedb9c2",
+    "development.run/controlled-development-b-reconcile-D0.evidence/artifacts/result.json": "36b31b9f9294878df014e72699ec8f883418bd8fb0ed52da50fee1cebb84a3a4",
+    "development.run/controlled-development-b-reconcile-D0.evidence/input.json": "71739e2298431a886ddc8defa3f3354448647b70aaa8dd822e7a5f5257cb3a66",
+    "development.run/controlled-development-b-reconcile-D0.evidence/trace.json": "ab0d69e63612a71cd0f3487924ae9e7d05b3f26ceef5120cc0c464b003f9abf8",
+    "development.run/controlled-development-b-reconcile-D0.json": "a3cd7bb220acfec659c757a69cf6d5adb78259cb6fefe82c3857db7fd4de8667",
+    "development.run/controlled-development-b-reconcile-D1.claim": "20480b084553d75b767513f83ab7dd82e61954c731a9298825ae60c93b379c54",
+    "development.run/controlled-development-b-reconcile-D1.evidence/artifacts/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "development.run/controlled-development-b-reconcile-D1.evidence/artifacts/orders.json": "d0898e6046a4f3cbef5222e96e7b6448a0a2f84b35eb04be0c4d7707d62aa973",
+    "development.run/controlled-development-b-reconcile-D1.evidence/artifacts/payments.json": "9556cf2ef7d6ab7c0022dbb7b5d34942dce21872dbfe704bc7608671ffedb9c2",
+    "development.run/controlled-development-b-reconcile-D1.evidence/artifacts/result.json": "36b31b9f9294878df014e72699ec8f883418bd8fb0ed52da50fee1cebb84a3a4",
+    "development.run/controlled-development-b-reconcile-D1.evidence/input.json": "9e04baf4d44b04ad18296b15733ae18afcde47de33e823f76115e199f0eaa119",
+    "development.run/controlled-development-b-reconcile-D1.evidence/trace.json": "0182faadb642f1562881a6e48d026a11df023fd70685ace893cf267995966aee",
+    "development.run/controlled-development-b-reconcile-D1.json": "267a776994fb6d62ac6b4357f751448bf615aeb534af30e54e49a232c8b22044",
+    "development.run/controlled-development-b-reconcile-D2.claim": "5003a4f0dab1d4103d4771a5c614f3bc3d3f2fd64832015ff838e18849cd9dd1",
+    "development.run/controlled-development-b-reconcile-D2.evidence/artifacts/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "development.run/controlled-development-b-reconcile-D2.evidence/artifacts/orders.json": "d0898e6046a4f3cbef5222e96e7b6448a0a2f84b35eb04be0c4d7707d62aa973",
+    "development.run/controlled-development-b-reconcile-D2.evidence/artifacts/payments.json": "9556cf2ef7d6ab7c0022dbb7b5d34942dce21872dbfe704bc7608671ffedb9c2",
+    "development.run/controlled-development-b-reconcile-D2.evidence/artifacts/result.json": "36b31b9f9294878df014e72699ec8f883418bd8fb0ed52da50fee1cebb84a3a4",
+    "development.run/controlled-development-b-reconcile-D2.evidence/children/5a7686234d694e6280c15b6c10653b3e.context.json": "438e13f594d425028993e2db785fa37aad5872427a0c64dce7d51a263e4b919c",
+    "development.run/controlled-development-b-reconcile-D2.evidence/children/5a7686234d694e6280c15b6c10653b3e.json": "0b6ee0a06599cecb168e33e5ca39521ab52adc9324978f3353968d7791071147",
+    "development.run/controlled-development-b-reconcile-D2.evidence/children/5a7686234d694e6280c15b6c10653b3e.trace.json": "f71dcd0214fcbb299c25f1b8db4a72a6488904ae911d360f65e80942d0d7c0db",
+    "development.run/controlled-development-b-reconcile-D2.evidence/input-snapshot/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "development.run/controlled-development-b-reconcile-D2.evidence/input-snapshot/orders.json": "d0898e6046a4f3cbef5222e96e7b6448a0a2f84b35eb04be0c4d7707d62aa973",
+    "development.run/controlled-development-b-reconcile-D2.evidence/input-snapshot/payments.json": "9556cf2ef7d6ab7c0022dbb7b5d34942dce21872dbfe704bc7608671ffedb9c2",
+    "development.run/controlled-development-b-reconcile-D2.evidence/input.json": "b1a4c09891a89d236d98ba5727a0628d3eb8878dbc1342527e1f3808df9b660c",
+    "development.run/controlled-development-b-reconcile-D2.evidence/trace.json": "02e95866c994e6626ea138a7a00ac887224750992f376e1dbcf7aabb7cbe4c45",
+    "development.run/controlled-development-b-reconcile-D2.evidence/worker.json": "7d877595cc8343aae310af510ac15042e76fc3aa90cf99491dc410eb3e6e0ef2",
+    "development.run/controlled-development-b-reconcile-D2.json": "ea837ad32941af3ccd0bd32323f5a79e3af37fe077e3f8f6f8a132e3c2cc68c2",
+    "development.run/controlled-development-b-reconcile-D3.claim": "c485a8338f1202edb29ffc61129f751d268ae4f7dd7233cfaf5a1aa8846f8edf",
+    "development.run/controlled-development-b-reconcile-D3.evidence/artifacts/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "development.run/controlled-development-b-reconcile-D3.evidence/artifacts/orders.json": "d0898e6046a4f3cbef5222e96e7b6448a0a2f84b35eb04be0c4d7707d62aa973",
+    "development.run/controlled-development-b-reconcile-D3.evidence/artifacts/payments.json": "9556cf2ef7d6ab7c0022dbb7b5d34942dce21872dbfe704bc7608671ffedb9c2",
+    "development.run/controlled-development-b-reconcile-D3.evidence/artifacts/result.json": "36b31b9f9294878df014e72699ec8f883418bd8fb0ed52da50fee1cebb84a3a4",
+    "development.run/controlled-development-b-reconcile-D3.evidence/children/dbbe584bbb0549799d57e24eb2674443.context.json": "e4608af0d629347f868df2ffb3ece81158012243c4ff9e33cb8aa0967010119a",
+    "development.run/controlled-development-b-reconcile-D3.evidence/children/dbbe584bbb0549799d57e24eb2674443.json": "0a6939cf47b972039f502b9cb89106cebe91c199d3d3160fa65b5ab0463b1428",
+    "development.run/controlled-development-b-reconcile-D3.evidence/children/dbbe584bbb0549799d57e24eb2674443.trace.json": "1daab500ca1017a0e10d273ea1f4a66e48fd1e188a47bf226aaf8fdc0d4eae22",
+    "development.run/controlled-development-b-reconcile-D3.evidence/input-snapshot/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "development.run/controlled-development-b-reconcile-D3.evidence/input-snapshot/orders.json": "d0898e6046a4f3cbef5222e96e7b6448a0a2f84b35eb04be0c4d7707d62aa973",
+    "development.run/controlled-development-b-reconcile-D3.evidence/input-snapshot/payments.json": "9556cf2ef7d6ab7c0022dbb7b5d34942dce21872dbfe704bc7608671ffedb9c2",
+    "development.run/controlled-development-b-reconcile-D3.evidence/input.json": "b1a4c09891a89d236d98ba5727a0628d3eb8878dbc1342527e1f3808df9b660c",
+    "development.run/controlled-development-b-reconcile-D3.evidence/trace.json": "cbd8d2d02508cab8f5ca140bec98182f68c36c0c394db1d213bc14fc986efa9b",
+    "development.run/controlled-development-b-reconcile-D3.evidence/worker.json": "dce1139df4c830dbbf12bbe35caba08961a051cbd12eb33398c53cb098243094",
+    "development.run/controlled-development-b-reconcile-D3.json": "e8d8bb4a77f014e8e19f4d9f54814d309ce16ebf565a2621e5d2483a83712508",
+    "development.run/controlled-development-b-reconcile-D4.claim": "a3d35f5014a008da84bba65bfc9b66322ad8d90ca746085d7fe360c3f149f28f",
+    "development.run/controlled-development-b-reconcile-D4.evidence/artifacts/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "development.run/controlled-development-b-reconcile-D4.evidence/artifacts/orders.json": "d0898e6046a4f3cbef5222e96e7b6448a0a2f84b35eb04be0c4d7707d62aa973",
+    "development.run/controlled-development-b-reconcile-D4.evidence/artifacts/payments.json": "9556cf2ef7d6ab7c0022dbb7b5d34942dce21872dbfe704bc7608671ffedb9c2",
+    "development.run/controlled-development-b-reconcile-D4.evidence/artifacts/result.json": "36b31b9f9294878df014e72699ec8f883418bd8fb0ed52da50fee1cebb84a3a4",
+    "development.run/controlled-development-b-reconcile-D4.evidence/children/998981f2c50048ce8e9bbb79660c0607.context.json": "e4608af0d629347f868df2ffb3ece81158012243c4ff9e33cb8aa0967010119a",
+    "development.run/controlled-development-b-reconcile-D4.evidence/children/998981f2c50048ce8e9bbb79660c0607.json": "5eb593a95ee5da4c9752e28fb261034bd1241295e31387d2978e3e8336379312",
+    "development.run/controlled-development-b-reconcile-D4.evidence/children/998981f2c50048ce8e9bbb79660c0607.trace.json": "67967114d8e472194add7d4cf76585460fe022854ed11caf9d95e2d50ea63fb8",
+    "development.run/controlled-development-b-reconcile-D4.evidence/input-snapshot/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "development.run/controlled-development-b-reconcile-D4.evidence/input-snapshot/orders.json": "d0898e6046a4f3cbef5222e96e7b6448a0a2f84b35eb04be0c4d7707d62aa973",
+    "development.run/controlled-development-b-reconcile-D4.evidence/input-snapshot/payments.json": "9556cf2ef7d6ab7c0022dbb7b5d34942dce21872dbfe704bc7608671ffedb9c2",
+    "development.run/controlled-development-b-reconcile-D4.evidence/input.json": "b1a4c09891a89d236d98ba5727a0628d3eb8878dbc1342527e1f3808df9b660c",
+    "development.run/controlled-development-b-reconcile-D4.evidence/trace.json": "450f4080c9bcc337339f4a4ebd115b88f8aba9a2f2daf6a09d9a8dd69d7046b3",
+    "development.run/controlled-development-b-reconcile-D4.evidence/worker.json": "e5615d2091be554781ed2cf0be7312016e02c3999a79a92da668b94c1e61107b",
+    "development.run/controlled-development-b-reconcile-D4.json": "bd6697dd9b415a2d81cde662839386a09e9633e3d1084ee88e577fef287cf53c",
+    "development.run/ledger.json": "b83f6751f31b8eebcf656f618f4dc49947b2396f222ed1c960c81f6e0b7d4d3e",
+    "development.run/ledger.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

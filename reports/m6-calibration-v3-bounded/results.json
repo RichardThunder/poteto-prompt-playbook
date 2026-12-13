@@ -1,0 +1,4214 @@
+{
+  "A-1-0.65-boundary": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 0.65,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-1-0.65-missing": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 0.65,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-1-0.65-null": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 0.65,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-1-0.65-partial": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 0.65,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-1-0.65-strong": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 0.65,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-1-0.65-usage": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 0.65,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-1-0.85-boundary": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-1-0.85-missing": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-1-0.85-null": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-1-0.85-partial": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-1-0.85-strong": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-1-0.85-usage": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-1-1-boundary": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 1,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-1-1-missing": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 1,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-1-1-null": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 1,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-1-1-partial": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 1,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-1-1-strong": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 1,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-1-1-usage": {
+    "track": "A",
+    "copies": 1,
+    "baseline": 1,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-2-0.65-boundary": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 0.65,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-2-0.65-missing": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 0.65,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-2-0.65-null": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 0.65,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-2-0.65-partial": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 0.65,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-2-0.65-strong": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 0.65,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-2-0.65-usage": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 0.65,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-2-0.85-boundary": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 0.85,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-2-0.85-missing": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 0.85,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-2-0.85-null": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 0.85,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-2-0.85-partial": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 0.85,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-2-0.85-strong": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 0.85,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-2-0.85-usage": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 0.85,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-2-1-boundary": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 1,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-2-1-missing": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 1,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-2-1-null": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 1,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-2-1-partial": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 1,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-2-1-strong": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 1,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-2-1-usage": {
+    "track": "A",
+    "copies": 2,
+    "baseline": 1,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-4-0.65-boundary": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 0.65,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-4-0.65-missing": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 0.65,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-4-0.65-null": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 0.65,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-4-0.65-partial": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 0.65,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-4-0.65-strong": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 0.65,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-4-0.65-usage": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 0.65,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-4-0.85-boundary": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 0.85,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-4-0.85-missing": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 0.85,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-4-0.85-null": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 0.85,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-4-0.85-partial": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 0.85,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-4-0.85-strong": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 0.85,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-4-0.85-usage": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 0.85,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-4-1-boundary": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 1,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-4-1-missing": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 1,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "A-4-1-null": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 1,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-4-1-partial": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 1,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-4-1-strong": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 1,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "A-4-1-usage": {
+    "track": "A",
+    "copies": 4,
+    "baseline": 1,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-1-0.65-boundary": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.65,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-1-0.65-missing": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.65,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-1-0.65-null": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.65,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-1-0.65-partial": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.65,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-1-0.65-strong": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.65,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-1-0.65-usage": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.65,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-1-0.85-boundary": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-1-0.85-missing": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-1-0.85-null": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-1-0.85-partial": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-1-0.85-strong": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2147,
+      "mc95": [
+        1.0842021724855044e-19,
+        0.0017860260248100277
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-1-0.85-usage": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-1-1-boundary": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 1,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-1-1-missing": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 1,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-1-1-null": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 1,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-1-1-partial": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 1,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-1-1-strong": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 1,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-1-1-usage": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 1,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-2-0.65-boundary": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 0.65,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-2-0.65-missing": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 0.65,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-2-0.65-null": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 0.65,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-2-0.65-partial": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 0.65,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-2-0.65-strong": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 0.65,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-2-0.65-usage": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 0.65,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-2-0.85-boundary": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 0.85,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-2-0.85-missing": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 0.85,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-2-0.85-null": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 0.85,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-2-0.85-partial": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 0.85,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-2-0.85-strong": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 0.85,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 1968,
+      "mc95": [
+        0,
+        0.0019481580547513182
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-2-0.85-usage": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 0.85,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-2-1-boundary": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 1,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-2-1-missing": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 1,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-2-1-null": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 1,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-2-1-partial": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 1,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-2-1-strong": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 1,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-2-1-usage": {
+    "track": "B",
+    "copies": 2,
+    "baseline": 1,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-4-0.65-boundary": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 0.65,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-4-0.65-missing": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 0.65,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-4-0.65-null": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 0.65,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-4-0.65-partial": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 0.65,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-4-0.65-strong": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 0.65,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-4-0.65-usage": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 0.65,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-4-0.85-boundary": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 0.85,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-4-0.85-missing": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 0.85,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-4-0.85-null": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 0.85,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-4-0.85-partial": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 0.85,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-4-0.85-strong": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 0.85,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 1567,
+      "mc95": [
+        0,
+        0.002445478376651768
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-4-0.85-usage": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 0.85,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-4-1-boundary": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 1,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-4-1-missing": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 1,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-4-1-null": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 1,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-4-1-partial": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 1,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-4-1-strong": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 1,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2401,
+      "denominator": 2401,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-4-1-usage": {
+    "track": "B",
+    "copies": 4,
+    "baseline": 1,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  }
+}

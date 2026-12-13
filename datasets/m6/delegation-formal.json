@@ -1,0 +1,2852 @@
+[
+  {
+    "id": "bf-merge-1",
+    "family": "bf-merge",
+    "category": "multi_step_tools",
+    "instruction": "Three-way merge the base, left and right JSON objects, at top-level keys. Missing is distinct from null. If both branches agree take that value; if one equals base take the other; otherwise report the key as a conflict and omit it from merged. A resolved missing value deletes the key. Return {merged:object,conflicts:sorted keys}. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"base\": {\"x\": 1, \"z\": null}, \"left\": {\"x\": 2, \"z\": null}, \"right\": {\"x\": 1, \"z\": null, \"y\": 3}}",
+      "case-b.json": "{\"base\": {\"x\": 1}, \"left\": {}, \"right\": {\"x\": null}}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Three-way merge the base, left and right JSON objects, at top-level keys. Missing is distinct from null. If both branches agree take that value; if one equals base take the other; otherwise report the key as a conflict and omit it from merged. A resolved missing value deletes the key. Return {merged:object,conflicts:sorted keys}. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "merge",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "merged": {
+            "x": 2,
+            "y": 3,
+            "z": null
+          },
+          "conflicts": []
+        },
+        "case-b.json": {
+          "merged": {},
+          "conflicts": [
+            "x"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-merge-2",
+    "family": "bf-merge",
+    "category": "multi_step_tools",
+    "instruction": "Three-way merge the base, left and right JSON objects, at top-level keys. Missing is distinct from null. If both branches agree take that value; if one equals base take the other; otherwise report the key as a conflict and omit it from merged. A resolved missing value deletes the key. Return {merged:object,conflicts:sorted keys}. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"base\": {\"x\": 1}, \"left\": {}, \"right\": {\"x\": null}}",
+      "case-b.json": "{\"base\": {\"nested\": {\"a\": 1}}, \"left\": {\"nested\": {\"a\": 2}}, \"right\": {\"nested\": {\"a\": 3}}}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Three-way merge the base, left and right JSON objects, at top-level keys. Missing is distinct from null. If both branches agree take that value; if one equals base take the other; otherwise report the key as a conflict and omit it from merged. A resolved missing value deletes the key. Return {merged:object,conflicts:sorted keys}. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "merge",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "merged": {},
+          "conflicts": [
+            "x"
+          ]
+        },
+        "case-b.json": {
+          "merged": {},
+          "conflicts": [
+            "nested"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-merge-3",
+    "family": "bf-merge",
+    "category": "multi_step_tools",
+    "instruction": "Three-way merge the base, left and right JSON objects, at top-level keys. Missing is distinct from null. If both branches agree take that value; if one equals base take the other; otherwise report the key as a conflict and omit it from merged. A resolved missing value deletes the key. Return {merged:object,conflicts:sorted keys}. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"base\": {\"nested\": {\"a\": 1}}, \"left\": {\"nested\": {\"a\": 2}}, \"right\": {\"nested\": {\"a\": 3}}}",
+      "case-b.json": "{\"base\": {\"a\": 1, \"b\": 2}, \"left\": {\"b\": 2}, \"right\": {\"b\": 2}}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Three-way merge the base, left and right JSON objects, at top-level keys. Missing is distinct from null. If both branches agree take that value; if one equals base take the other; otherwise report the key as a conflict and omit it from merged. A resolved missing value deletes the key. Return {merged:object,conflicts:sorted keys}. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "merge",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "merged": {},
+          "conflicts": [
+            "nested"
+          ]
+        },
+        "case-b.json": {
+          "merged": {
+            "b": 2
+          },
+          "conflicts": []
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-merge-4",
+    "family": "bf-merge",
+    "category": "multi_step_tools",
+    "instruction": "Three-way merge the base, left and right JSON objects, at top-level keys. Missing is distinct from null. If both branches agree take that value; if one equals base take the other; otherwise report the key as a conflict and omit it from merged. A resolved missing value deletes the key. Return {merged:object,conflicts:sorted keys}. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"base\": {\"a\": 1, \"b\": 2}, \"left\": {\"b\": 2}, \"right\": {\"b\": 2}}",
+      "case-b.json": "{\"base\": {\"x\": 1, \"z\": null}, \"left\": {\"x\": 2, \"z\": null}, \"right\": {\"x\": 1, \"z\": null, \"y\": 3}}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Three-way merge the base, left and right JSON objects, at top-level keys. Missing is distinct from null. If both branches agree take that value; if one equals base take the other; otherwise report the key as a conflict and omit it from merged. A resolved missing value deletes the key. Return {merged:object,conflicts:sorted keys}. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "merge",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "merged": {
+            "b": 2
+          },
+          "conflicts": []
+        },
+        "case-b.json": {
+          "merged": {
+            "x": 2,
+            "y": 3,
+            "z": null
+          },
+          "conflicts": []
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-migration-1",
+    "family": "bf-migration",
+    "category": "multi_step_tools",
+    "instruction": "Migrate legacy INI [service] to JSON: name required, port integer 1..65535 default 443, tls accepts yes/no default yes; rename name to service. Unknown options and sections are ignored. If name missing, port invalid, or tls invalid return {error:sorted invalid field names}; otherwise {service:string,port:integer,tls:boolean}. Empty name is invalid. Disable INI interpolation. Process each named input independently: case-a.ini, case-b.ini. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.ini": "[service]\nname=search\n",
+      "case-b.ini": "[service]\nname=100% local\nport=8080\ntls=no\nextra=ignored\n[legacy]\nport=bad\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.ini\", \"case-b.ini\"]",
+      "worker_instruction": "Migrate legacy INI [service] to JSON: name required, port integer 1..65535 default 443, tls accepts yes/no default yes; rename name to service. Unknown options and sections are ignored. If name missing, port invalid, or tls invalid return {error:sorted invalid field names}; otherwise {service:string,port:integer,tls:boolean}. Empty name is invalid. Disable INI interpolation. Process each named input independently: case-a.ini, case-b.ini. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "migration",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.ini": {
+          "service": "search",
+          "port": 443,
+          "tls": true
+        },
+        "case-b.ini": {
+          "service": "100% local",
+          "port": 8080,
+          "tls": false
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-migration-2",
+    "family": "bf-migration",
+    "category": "multi_step_tools",
+    "instruction": "Migrate legacy INI [service] to JSON: name required, port integer 1..65535 default 443, tls accepts yes/no default yes; rename name to service. Unknown options and sections are ignored. If name missing, port invalid, or tls invalid return {error:sorted invalid field names}; otherwise {service:string,port:integer,tls:boolean}. Empty name is invalid. Disable INI interpolation. Process each named input independently: case-a.ini, case-b.ini. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.ini": "[service]\nname=100% local\nport=8080\ntls=no\nextra=ignored\n[legacy]\nport=bad\n",
+      "case-b.ini": "[service]\nport=0\ntls=maybe\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.ini\", \"case-b.ini\"]",
+      "worker_instruction": "Migrate legacy INI [service] to JSON: name required, port integer 1..65535 default 443, tls accepts yes/no default yes; rename name to service. Unknown options and sections are ignored. If name missing, port invalid, or tls invalid return {error:sorted invalid field names}; otherwise {service:string,port:integer,tls:boolean}. Empty name is invalid. Disable INI interpolation. Process each named input independently: case-a.ini, case-b.ini. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "migration",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.ini": {
+          "service": "100% local",
+          "port": 8080,
+          "tls": false
+        },
+        "case-b.ini": {
+          "error": [
+            "name",
+            "port",
+            "tls"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-migration-3",
+    "family": "bf-migration",
+    "category": "multi_step_tools",
+    "instruction": "Migrate legacy INI [service] to JSON: name required, port integer 1..65535 default 443, tls accepts yes/no default yes; rename name to service. Unknown options and sections are ignored. If name missing, port invalid, or tls invalid return {error:sorted invalid field names}; otherwise {service:string,port:integer,tls:boolean}. Empty name is invalid. Disable INI interpolation. Process each named input independently: case-a.ini, case-b.ini. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.ini": "[service]\nport=0\ntls=maybe\n",
+      "case-b.ini": "[service]\nname=\nport=65535\ntls=yes\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.ini\", \"case-b.ini\"]",
+      "worker_instruction": "Migrate legacy INI [service] to JSON: name required, port integer 1..65535 default 443, tls accepts yes/no default yes; rename name to service. Unknown options and sections are ignored. If name missing, port invalid, or tls invalid return {error:sorted invalid field names}; otherwise {service:string,port:integer,tls:boolean}. Empty name is invalid. Disable INI interpolation. Process each named input independently: case-a.ini, case-b.ini. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "migration",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.ini": {
+          "error": [
+            "name",
+            "port",
+            "tls"
+          ]
+        },
+        "case-b.ini": {
+          "error": [
+            "name"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-migration-4",
+    "family": "bf-migration",
+    "category": "multi_step_tools",
+    "instruction": "Migrate legacy INI [service] to JSON: name required, port integer 1..65535 default 443, tls accepts yes/no default yes; rename name to service. Unknown options and sections are ignored. If name missing, port invalid, or tls invalid return {error:sorted invalid field names}; otherwise {service:string,port:integer,tls:boolean}. Empty name is invalid. Disable INI interpolation. Process each named input independently: case-a.ini, case-b.ini. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.ini": "[service]\nname=\nport=65535\ntls=yes\n",
+      "case-b.ini": "[service]\nname=search\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.ini\", \"case-b.ini\"]",
+      "worker_instruction": "Migrate legacy INI [service] to JSON: name required, port integer 1..65535 default 443, tls accepts yes/no default yes; rename name to service. Unknown options and sections are ignored. If name missing, port invalid, or tls invalid return {error:sorted invalid field names}; otherwise {service:string,port:integer,tls:boolean}. Empty name is invalid. Disable INI interpolation. Process each named input independently: case-a.ini, case-b.ini. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "migration",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.ini": {
+          "error": [
+            "name"
+          ]
+        },
+        "case-b.ini": {
+          "service": "search",
+          "port": 443,
+          "tls": true
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-causal-1",
+    "family": "bf-causal",
+    "category": "multi_step_tools",
+    "instruction": "Read JSONL events with id,parent,status. A null parent is a root. For each status=error event, follow parents until null or a missing parent; report the earliest error on that chain (closest to root). If a chain cycles return the lexicographically smallest id in the cycle instead. Return sorted unique reported IDs. IDs are unique. Process each named input independently: case-a.jsonl, case-b.jsonl. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.jsonl": "{\"id\": \"a\", \"parent\": null, \"status\": \"error\"}\n{\"id\": \"b\", \"parent\": \"a\", \"status\": \"error\"}\n{\"id\": \"c\", \"parent\": \"b\", \"status\": \"ok\"}\n",
+      "case-b.jsonl": "{\"id\": \"a\", \"parent\": \"missing\", \"status\": \"ok\"}\n{\"id\": \"b\", \"parent\": \"a\", \"status\": \"error\"}\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.jsonl\", \"case-b.jsonl\"]",
+      "worker_instruction": "Read JSONL events with id,parent,status. A null parent is a root. For each status=error event, follow parents until null or a missing parent; report the earliest error on that chain (closest to root). If a chain cycles return the lexicographically smallest id in the cycle instead. Return sorted unique reported IDs. IDs are unique. Process each named input independently: case-a.jsonl, case-b.jsonl. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "causal",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.jsonl": [
+          "a"
+        ],
+        "case-b.jsonl": [
+          "b"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-causal-2",
+    "family": "bf-causal",
+    "category": "multi_step_tools",
+    "instruction": "Read JSONL events with id,parent,status. A null parent is a root. For each status=error event, follow parents until null or a missing parent; report the earliest error on that chain (closest to root). If a chain cycles return the lexicographically smallest id in the cycle instead. Return sorted unique reported IDs. IDs are unique. Process each named input independently: case-a.jsonl, case-b.jsonl. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.jsonl": "{\"id\": \"a\", \"parent\": \"missing\", \"status\": \"ok\"}\n{\"id\": \"b\", \"parent\": \"a\", \"status\": \"error\"}\n",
+      "case-b.jsonl": "{\"id\": \"a\", \"parent\": \"b\", \"status\": \"ok\"}\n{\"id\": \"b\", \"parent\": \"a\", \"status\": \"error\"}\n{\"id\": \"c\", \"parent\": \"b\", \"status\": \"error\"}\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.jsonl\", \"case-b.jsonl\"]",
+      "worker_instruction": "Read JSONL events with id,parent,status. A null parent is a root. For each status=error event, follow parents until null or a missing parent; report the earliest error on that chain (closest to root). If a chain cycles return the lexicographically smallest id in the cycle instead. Return sorted unique reported IDs. IDs are unique. Process each named input independently: case-a.jsonl, case-b.jsonl. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "causal",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.jsonl": [
+          "b"
+        ],
+        "case-b.jsonl": [
+          "a"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-causal-3",
+    "family": "bf-causal",
+    "category": "multi_step_tools",
+    "instruction": "Read JSONL events with id,parent,status. A null parent is a root. For each status=error event, follow parents until null or a missing parent; report the earliest error on that chain (closest to root). If a chain cycles return the lexicographically smallest id in the cycle instead. Return sorted unique reported IDs. IDs are unique. Process each named input independently: case-a.jsonl, case-b.jsonl. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.jsonl": "{\"id\": \"a\", \"parent\": \"b\", \"status\": \"ok\"}\n{\"id\": \"b\", \"parent\": \"a\", \"status\": \"error\"}\n{\"id\": \"c\", \"parent\": \"b\", \"status\": \"error\"}\n",
+      "case-b.jsonl": "{\"id\": \"a\", \"parent\": null, \"status\": \"ok\"}\n{\"id\": \"b\", \"parent\": null, \"status\": \"error\"}\n{\"id\": \"c\", \"parent\": \"a\", \"status\": \"error\"}\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.jsonl\", \"case-b.jsonl\"]",
+      "worker_instruction": "Read JSONL events with id,parent,status. A null parent is a root. For each status=error event, follow parents until null or a missing parent; report the earliest error on that chain (closest to root). If a chain cycles return the lexicographically smallest id in the cycle instead. Return sorted unique reported IDs. IDs are unique. Process each named input independently: case-a.jsonl, case-b.jsonl. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "causal",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.jsonl": [
+          "a"
+        ],
+        "case-b.jsonl": [
+          "b",
+          "c"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-causal-4",
+    "family": "bf-causal",
+    "category": "multi_step_tools",
+    "instruction": "Read JSONL events with id,parent,status. A null parent is a root. For each status=error event, follow parents until null or a missing parent; report the earliest error on that chain (closest to root). If a chain cycles return the lexicographically smallest id in the cycle instead. Return sorted unique reported IDs. IDs are unique. Process each named input independently: case-a.jsonl, case-b.jsonl. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.jsonl": "{\"id\": \"a\", \"parent\": null, \"status\": \"ok\"}\n{\"id\": \"b\", \"parent\": null, \"status\": \"error\"}\n{\"id\": \"c\", \"parent\": \"a\", \"status\": \"error\"}\n",
+      "case-b.jsonl": "{\"id\": \"a\", \"parent\": null, \"status\": \"error\"}\n{\"id\": \"b\", \"parent\": \"a\", \"status\": \"error\"}\n{\"id\": \"c\", \"parent\": \"b\", \"status\": \"ok\"}\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.jsonl\", \"case-b.jsonl\"]",
+      "worker_instruction": "Read JSONL events with id,parent,status. A null parent is a root. For each status=error event, follow parents until null or a missing parent; report the earliest error on that chain (closest to root). If a chain cycles return the lexicographically smallest id in the cycle instead. Return sorted unique reported IDs. IDs are unique. Process each named input independently: case-a.jsonl, case-b.jsonl. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "causal",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.jsonl": [
+          "b",
+          "c"
+        ],
+        "case-b.jsonl": [
+          "a"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-schedule-1",
+    "family": "bf-schedule",
+    "category": "multi_step_tools",
+    "instruction": "Jobs JSON gives id,duration,after (prerequisite IDs). Unlimited workers, start at time zero, no calendar delays. Return {finish:object of earliest finish time by job ID,makespan:maximum finish time or zero}. If any prerequisite is missing return {error:missing,ids:sorted missing IDs}; otherwise if any cycle return {error:cycle}. Durations are nonnegative integers. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "[{\"id\": \"a\", \"duration\": 3, \"after\": []}, {\"id\": \"b\", \"duration\": 5, \"after\": []}, {\"id\": \"c\", \"duration\": 2, \"after\": [\"a\", \"b\"]}]",
+      "case-b.json": "[{\"id\": \"a\", \"duration\": 0, \"after\": [\"b\"]}, {\"id\": \"b\", \"duration\": 0, \"after\": [\"a\"]}]",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Jobs JSON gives id,duration,after (prerequisite IDs). Unlimited workers, start at time zero, no calendar delays. Return {finish:object of earliest finish time by job ID,makespan:maximum finish time or zero}. If any prerequisite is missing return {error:missing,ids:sorted missing IDs}; otherwise if any cycle return {error:cycle}. Durations are nonnegative integers. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "schedule",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "finish": {
+            "a": 3,
+            "b": 5,
+            "c": 7
+          },
+          "makespan": 7
+        },
+        "case-b.json": {
+          "error": "cycle"
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-schedule-2",
+    "family": "bf-schedule",
+    "category": "multi_step_tools",
+    "instruction": "Jobs JSON gives id,duration,after (prerequisite IDs). Unlimited workers, start at time zero, no calendar delays. Return {finish:object of earliest finish time by job ID,makespan:maximum finish time or zero}. If any prerequisite is missing return {error:missing,ids:sorted missing IDs}; otherwise if any cycle return {error:cycle}. Durations are nonnegative integers. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "[{\"id\": \"a\", \"duration\": 0, \"after\": [\"b\"]}, {\"id\": \"b\", \"duration\": 0, \"after\": [\"a\"]}]",
+      "case-b.json": "[{\"id\": \"a\", \"duration\": 2, \"after\": [\"lost\", \"absent\"]}]",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Jobs JSON gives id,duration,after (prerequisite IDs). Unlimited workers, start at time zero, no calendar delays. Return {finish:object of earliest finish time by job ID,makespan:maximum finish time or zero}. If any prerequisite is missing return {error:missing,ids:sorted missing IDs}; otherwise if any cycle return {error:cycle}. Durations are nonnegative integers. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "schedule",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "error": "cycle"
+        },
+        "case-b.json": {
+          "error": "missing",
+          "ids": [
+            "absent",
+            "lost"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-schedule-3",
+    "family": "bf-schedule",
+    "category": "multi_step_tools",
+    "instruction": "Jobs JSON gives id,duration,after (prerequisite IDs). Unlimited workers, start at time zero, no calendar delays. Return {finish:object of earliest finish time by job ID,makespan:maximum finish time or zero}. If any prerequisite is missing return {error:missing,ids:sorted missing IDs}; otherwise if any cycle return {error:cycle}. Durations are nonnegative integers. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "[{\"id\": \"a\", \"duration\": 2, \"after\": [\"lost\", \"absent\"]}]",
+      "case-b.json": "[{\"id\": \"a\", \"duration\": 0, \"after\": []}, {\"id\": \"b\", \"duration\": 0, \"after\": [\"a\"]}, {\"id\": \"c\", \"duration\": 4, \"after\": []}]",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Jobs JSON gives id,duration,after (prerequisite IDs). Unlimited workers, start at time zero, no calendar delays. Return {finish:object of earliest finish time by job ID,makespan:maximum finish time or zero}. If any prerequisite is missing return {error:missing,ids:sorted missing IDs}; otherwise if any cycle return {error:cycle}. Durations are nonnegative integers. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "schedule",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "error": "missing",
+          "ids": [
+            "absent",
+            "lost"
+          ]
+        },
+        "case-b.json": {
+          "finish": {
+            "a": 0,
+            "c": 4,
+            "b": 0
+          },
+          "makespan": 4
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-schedule-4",
+    "family": "bf-schedule",
+    "category": "multi_step_tools",
+    "instruction": "Jobs JSON gives id,duration,after (prerequisite IDs). Unlimited workers, start at time zero, no calendar delays. Return {finish:object of earliest finish time by job ID,makespan:maximum finish time or zero}. If any prerequisite is missing return {error:missing,ids:sorted missing IDs}; otherwise if any cycle return {error:cycle}. Durations are nonnegative integers. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "[{\"id\": \"a\", \"duration\": 0, \"after\": []}, {\"id\": \"b\", \"duration\": 0, \"after\": [\"a\"]}, {\"id\": \"c\", \"duration\": 4, \"after\": []}]",
+      "case-b.json": "[{\"id\": \"a\", \"duration\": 3, \"after\": []}, {\"id\": \"b\", \"duration\": 5, \"after\": []}, {\"id\": \"c\", \"duration\": 2, \"after\": [\"a\", \"b\"]}]",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Jobs JSON gives id,duration,after (prerequisite IDs). Unlimited workers, start at time zero, no calendar delays. Return {finish:object of earliest finish time by job ID,makespan:maximum finish time or zero}. If any prerequisite is missing return {error:missing,ids:sorted missing IDs}; otherwise if any cycle return {error:cycle}. Durations are nonnegative integers. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "schedule",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "finish": {
+            "a": 0,
+            "c": 4,
+            "b": 0
+          },
+          "makespan": 4
+        },
+        "case-b.json": {
+          "finish": {
+            "a": 3,
+            "b": 5,
+            "c": 7
+          },
+          "makespan": 7
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-constraints-1",
+    "family": "bf-constraints",
+    "category": "multi_step_tools",
+    "instruction": "Enumerate all assignments of the listed distinct variables to false/true satisfying CNF clauses. A literal beginning ! negates its variable; an empty clause is false, an empty clause list true. Return every satisfying assignment as a bitstring in variable order, sorted lexicographically. No variables outside the declared list. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"variables\": [\"a\", \"b\"], \"clauses\": [[\"a\", \"b\"], [\"!a\", \"!b\"]]}",
+      "case-b.json": "{\"variables\": [\"a\"], \"clauses\": [[\"a\"], [\"!a\"]]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Enumerate all assignments of the listed distinct variables to false/true satisfying CNF clauses. A literal beginning ! negates its variable; an empty clause is false, an empty clause list true. Return every satisfying assignment as a bitstring in variable order, sorted lexicographically. No variables outside the declared list. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "constraints",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          "01",
+          "10"
+        ],
+        "case-b.json": []
+      }
+    }
+  },
+  {
+    "id": "bf-constraints-2",
+    "family": "bf-constraints",
+    "category": "multi_step_tools",
+    "instruction": "Enumerate all assignments of the listed distinct variables to false/true satisfying CNF clauses. A literal beginning ! negates its variable; an empty clause is false, an empty clause list true. Return every satisfying assignment as a bitstring in variable order, sorted lexicographically. No variables outside the declared list. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"variables\": [\"a\"], \"clauses\": [[\"a\"], [\"!a\"]]}",
+      "case-b.json": "{\"variables\": [], \"clauses\": []}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Enumerate all assignments of the listed distinct variables to false/true satisfying CNF clauses. A literal beginning ! negates its variable; an empty clause is false, an empty clause list true. Return every satisfying assignment as a bitstring in variable order, sorted lexicographically. No variables outside the declared list. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "constraints",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [],
+        "case-b.json": [
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-constraints-3",
+    "family": "bf-constraints",
+    "category": "multi_step_tools",
+    "instruction": "Enumerate all assignments of the listed distinct variables to false/true satisfying CNF clauses. A literal beginning ! negates its variable; an empty clause is false, an empty clause list true. Return every satisfying assignment as a bitstring in variable order, sorted lexicographically. No variables outside the declared list. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"variables\": [], \"clauses\": []}",
+      "case-b.json": "{\"variables\": [\"x\", \"y\", \"z\"], \"clauses\": [[], [\"x\", \"!y\"]]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Enumerate all assignments of the listed distinct variables to false/true satisfying CNF clauses. A literal beginning ! negates its variable; an empty clause is false, an empty clause list true. Return every satisfying assignment as a bitstring in variable order, sorted lexicographically. No variables outside the declared list. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "constraints",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          ""
+        ],
+        "case-b.json": []
+      }
+    }
+  },
+  {
+    "id": "bf-constraints-4",
+    "family": "bf-constraints",
+    "category": "multi_step_tools",
+    "instruction": "Enumerate all assignments of the listed distinct variables to false/true satisfying CNF clauses. A literal beginning ! negates its variable; an empty clause is false, an empty clause list true. Return every satisfying assignment as a bitstring in variable order, sorted lexicographically. No variables outside the declared list. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"variables\": [\"x\", \"y\", \"z\"], \"clauses\": [[], [\"x\", \"!y\"]]}",
+      "case-b.json": "{\"variables\": [\"a\", \"b\"], \"clauses\": [[\"a\", \"b\"], [\"!a\", \"!b\"]]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Enumerate all assignments of the listed distinct variables to false/true satisfying CNF clauses. A literal beginning ! negates its variable; an empty clause is false, an empty clause list true. Return every satisfying assignment as a bitstring in variable order, sorted lexicographically. No variables outside the declared list. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "constraints",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [],
+        "case-b.json": [
+          "01",
+          "10"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-bom-1",
+    "family": "bf-bom",
+    "category": "multi_step_tools",
+    "instruction": "Bill-of-materials JSON has root, quantity and parts mapping item to [component,count] pairs. An absent or empty parts entry is a leaf. Expand root quantity through all nested parts, adding duplicate leaf requirements. Return leaf-to-quantity object. If a reachable cycle exists return {error:cycle}, even if its multiplier is zero. Ignore unreachable cycles. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"root\": \"kit\", \"quantity\": 2, \"parts\": {\"kit\": [[\"board\", 2], [\"case\", 1]], \"board\": [[\"chip\", 3], [\"pin\", 4]]}}",
+      "case-b.json": "{\"root\": \"kit\", \"quantity\": 1, \"parts\": {\"kit\": [[\"a\", 2], [\"a\", 3]], \"a\": [], \"unused\": [[\"unused\", 1]]}}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Bill-of-materials JSON has root, quantity and parts mapping item to [component,count] pairs. An absent or empty parts entry is a leaf. Expand root quantity through all nested parts, adding duplicate leaf requirements. Return leaf-to-quantity object. If a reachable cycle exists return {error:cycle}, even if its multiplier is zero. Ignore unreachable cycles. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "bom",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "chip": 12,
+          "pin": 16,
+          "case": 2
+        },
+        "case-b.json": {
+          "a": 5
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-bom-2",
+    "family": "bf-bom",
+    "category": "multi_step_tools",
+    "instruction": "Bill-of-materials JSON has root, quantity and parts mapping item to [component,count] pairs. An absent or empty parts entry is a leaf. Expand root quantity through all nested parts, adding duplicate leaf requirements. Return leaf-to-quantity object. If a reachable cycle exists return {error:cycle}, even if its multiplier is zero. Ignore unreachable cycles. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"root\": \"kit\", \"quantity\": 1, \"parts\": {\"kit\": [[\"a\", 2], [\"a\", 3]], \"a\": [], \"unused\": [[\"unused\", 1]]}}",
+      "case-b.json": "{\"root\": \"a\", \"quantity\": 0, \"parts\": {\"a\": [[\"b\", 0]], \"b\": [[\"a\", 1]]}}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Bill-of-materials JSON has root, quantity and parts mapping item to [component,count] pairs. An absent or empty parts entry is a leaf. Expand root quantity through all nested parts, adding duplicate leaf requirements. Return leaf-to-quantity object. If a reachable cycle exists return {error:cycle}, even if its multiplier is zero. Ignore unreachable cycles. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "bom",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "a": 5
+        },
+        "case-b.json": {
+          "error": "cycle"
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-bom-3",
+    "family": "bf-bom",
+    "category": "multi_step_tools",
+    "instruction": "Bill-of-materials JSON has root, quantity and parts mapping item to [component,count] pairs. An absent or empty parts entry is a leaf. Expand root quantity through all nested parts, adding duplicate leaf requirements. Return leaf-to-quantity object. If a reachable cycle exists return {error:cycle}, even if its multiplier is zero. Ignore unreachable cycles. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"root\": \"a\", \"quantity\": 0, \"parts\": {\"a\": [[\"b\", 0]], \"b\": [[\"a\", 1]]}}",
+      "case-b.json": "{\"root\": \"leaf\", \"quantity\": 0, \"parts\": {}}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Bill-of-materials JSON has root, quantity and parts mapping item to [component,count] pairs. An absent or empty parts entry is a leaf. Expand root quantity through all nested parts, adding duplicate leaf requirements. Return leaf-to-quantity object. If a reachable cycle exists return {error:cycle}, even if its multiplier is zero. Ignore unreachable cycles. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "bom",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "error": "cycle"
+        },
+        "case-b.json": {
+          "leaf": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-bom-4",
+    "family": "bf-bom",
+    "category": "multi_step_tools",
+    "instruction": "Bill-of-materials JSON has root, quantity and parts mapping item to [component,count] pairs. An absent or empty parts entry is a leaf. Expand root quantity through all nested parts, adding duplicate leaf requirements. Return leaf-to-quantity object. If a reachable cycle exists return {error:cycle}, even if its multiplier is zero. Ignore unreachable cycles. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"root\": \"leaf\", \"quantity\": 0, \"parts\": {}}",
+      "case-b.json": "{\"root\": \"kit\", \"quantity\": 2, \"parts\": {\"kit\": [[\"board\", 2], [\"case\", 1]], \"board\": [[\"chip\", 3], [\"pin\", 4]]}}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Bill-of-materials JSON has root, quantity and parts mapping item to [component,count] pairs. An absent or empty parts entry is a leaf. Expand root quantity through all nested parts, adding duplicate leaf requirements. Return leaf-to-quantity object. If a reachable cycle exists return {error:cycle}, even if its multiplier is zero. Ignore unreachable cycles. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "bom",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "leaf": 0
+        },
+        "case-b.json": {
+          "chip": 12,
+          "pin": 16,
+          "case": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-ledger-1",
+    "family": "bf-ledger",
+    "category": "multi_step_tools",
+    "instruction": "Process transaction JSON list in order. A post has id,account,cents and changes account balance by signed cents. A reverse has id,target and cancels an earlier uncanceled post exactly once. Invalid reversals (unknown target, prior reversal target, already reversed post) append reversal id to rejected without effect. Return {balances:object,rejected:list}; keep zero account balances. Transaction IDs are unique. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "[{\"op\": \"post\", \"id\": \"p\", \"account\": \"cash\", \"cents\": 10}, {\"op\": \"reverse\", \"id\": \"r\", \"target\": \"p\"}, {\"op\": \"reverse\", \"id\": \"r2\", \"target\": \"p\"}]",
+      "case-b.json": "[{\"op\": \"reverse\", \"id\": \"r\", \"target\": \"future\"}, {\"op\": \"post\", \"id\": \"future\", \"account\": \"cash\", \"cents\": 8}]",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Process transaction JSON list in order. A post has id,account,cents and changes account balance by signed cents. A reverse has id,target and cancels an earlier uncanceled post exactly once. Invalid reversals (unknown target, prior reversal target, already reversed post) append reversal id to rejected without effect. Return {balances:object,rejected:list}; keep zero account balances. Transaction IDs are unique. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "ledger",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "balances": {
+            "cash": 0
+          },
+          "rejected": [
+            "r2"
+          ]
+        },
+        "case-b.json": {
+          "balances": {
+            "cash": 8
+          },
+          "rejected": [
+            "r"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-ledger-2",
+    "family": "bf-ledger",
+    "category": "multi_step_tools",
+    "instruction": "Process transaction JSON list in order. A post has id,account,cents and changes account balance by signed cents. A reverse has id,target and cancels an earlier uncanceled post exactly once. Invalid reversals (unknown target, prior reversal target, already reversed post) append reversal id to rejected without effect. Return {balances:object,rejected:list}; keep zero account balances. Transaction IDs are unique. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "[{\"op\": \"reverse\", \"id\": \"r\", \"target\": \"future\"}, {\"op\": \"post\", \"id\": \"future\", \"account\": \"cash\", \"cents\": 8}]",
+      "case-b.json": "[{\"op\": \"post\", \"id\": \"p\", \"account\": \"a\", \"cents\": -8}, {\"op\": \"post\", \"id\": \"q\", \"account\": \"b\", \"cents\": 8}, {\"op\": \"reverse\", \"id\": \"r\", \"target\": \"p\"}, {\"op\": \"reverse\", \"id\": \"s\", \"target\": \"r\"}]",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Process transaction JSON list in order. A post has id,account,cents and changes account balance by signed cents. A reverse has id,target and cancels an earlier uncanceled post exactly once. Invalid reversals (unknown target, prior reversal target, already reversed post) append reversal id to rejected without effect. Return {balances:object,rejected:list}; keep zero account balances. Transaction IDs are unique. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "ledger",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "balances": {
+            "cash": 8
+          },
+          "rejected": [
+            "r"
+          ]
+        },
+        "case-b.json": {
+          "balances": {
+            "a": 0,
+            "b": 8
+          },
+          "rejected": [
+            "s"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-ledger-3",
+    "family": "bf-ledger",
+    "category": "multi_step_tools",
+    "instruction": "Process transaction JSON list in order. A post has id,account,cents and changes account balance by signed cents. A reverse has id,target and cancels an earlier uncanceled post exactly once. Invalid reversals (unknown target, prior reversal target, already reversed post) append reversal id to rejected without effect. Return {balances:object,rejected:list}; keep zero account balances. Transaction IDs are unique. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "[{\"op\": \"post\", \"id\": \"p\", \"account\": \"a\", \"cents\": -8}, {\"op\": \"post\", \"id\": \"q\", \"account\": \"b\", \"cents\": 8}, {\"op\": \"reverse\", \"id\": \"r\", \"target\": \"p\"}, {\"op\": \"reverse\", \"id\": \"s\", \"target\": \"r\"}]",
+      "case-b.json": "[]",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Process transaction JSON list in order. A post has id,account,cents and changes account balance by signed cents. A reverse has id,target and cancels an earlier uncanceled post exactly once. Invalid reversals (unknown target, prior reversal target, already reversed post) append reversal id to rejected without effect. Return {balances:object,rejected:list}; keep zero account balances. Transaction IDs are unique. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "ledger",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "balances": {
+            "a": 0,
+            "b": 8
+          },
+          "rejected": [
+            "s"
+          ]
+        },
+        "case-b.json": {
+          "balances": {},
+          "rejected": []
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-ledger-4",
+    "family": "bf-ledger",
+    "category": "multi_step_tools",
+    "instruction": "Process transaction JSON list in order. A post has id,account,cents and changes account balance by signed cents. A reverse has id,target and cancels an earlier uncanceled post exactly once. Invalid reversals (unknown target, prior reversal target, already reversed post) append reversal id to rejected without effect. Return {balances:object,rejected:list}; keep zero account balances. Transaction IDs are unique. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "[]",
+      "case-b.json": "[{\"op\": \"post\", \"id\": \"p\", \"account\": \"cash\", \"cents\": 10}, {\"op\": \"reverse\", \"id\": \"r\", \"target\": \"p\"}, {\"op\": \"reverse\", \"id\": \"r2\", \"target\": \"p\"}]",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Process transaction JSON list in order. A post has id,account,cents and changes account balance by signed cents. A reverse has id,target and cancels an earlier uncanceled post exactly once. Invalid reversals (unknown target, prior reversal target, already reversed post) append reversal id to rejected without effect. Return {balances:object,rejected:list}; keep zero account balances. Transaction IDs are unique. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "ledger",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "balances": {},
+          "rejected": []
+        },
+        "case-b.json": {
+          "balances": {
+            "cash": 0
+          },
+          "rejected": [
+            "r2"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-citations-1",
+    "family": "bf-citations",
+    "category": "multi_step_tools",
+    "instruction": "JSON contains documents mapping IDs to exact text and claims with id,document,quote,start. start is a zero-based Unicode codepoint offset. A claim is valid only if its document exists, start is a nonnegative integer, quote is nonempty and exactly matches the substring at start. Return {valid:IDs in claim order,invalid:IDs in claim order}; no fuzzy matching or whitespace normalization. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"documents\": {\"d\": \"alpha beta\"}, \"claims\": [{\"id\": \"a\", \"document\": \"d\", \"quote\": \"beta\", \"start\": 6}, {\"id\": \"b\", \"document\": \"d\", \"quote\": \"beta\", \"start\": 5}]}",
+      "case-b.json": "{\"documents\": {\"d\": \"猫😀文\"}, \"claims\": [{\"id\": \"a\", \"document\": \"d\", \"quote\": \"😀\", \"start\": 1}, {\"id\": \"b\", \"document\": \"d\", \"quote\": \"文\", \"start\": 5}]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "JSON contains documents mapping IDs to exact text and claims with id,document,quote,start. start is a zero-based Unicode codepoint offset. A claim is valid only if its document exists, start is a nonnegative integer, quote is nonempty and exactly matches the substring at start. Return {valid:IDs in claim order,invalid:IDs in claim order}; no fuzzy matching or whitespace normalization. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "citations",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "valid": [
+            "a"
+          ],
+          "invalid": [
+            "b"
+          ]
+        },
+        "case-b.json": {
+          "valid": [
+            "a"
+          ],
+          "invalid": [
+            "b"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-citations-2",
+    "family": "bf-citations",
+    "category": "multi_step_tools",
+    "instruction": "JSON contains documents mapping IDs to exact text and claims with id,document,quote,start. start is a zero-based Unicode codepoint offset. A claim is valid only if its document exists, start is a nonnegative integer, quote is nonempty and exactly matches the substring at start. Return {valid:IDs in claim order,invalid:IDs in claim order}; no fuzzy matching or whitespace normalization. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"documents\": {\"d\": \"猫😀文\"}, \"claims\": [{\"id\": \"a\", \"document\": \"d\", \"quote\": \"😀\", \"start\": 1}, {\"id\": \"b\", \"document\": \"d\", \"quote\": \"文\", \"start\": 5}]}",
+      "case-b.json": "{\"documents\": {}, \"claims\": [{\"id\": \"a\", \"document\": \"missing\", \"quote\": \"x\", \"start\": 0}]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "JSON contains documents mapping IDs to exact text and claims with id,document,quote,start. start is a zero-based Unicode codepoint offset. A claim is valid only if its document exists, start is a nonnegative integer, quote is nonempty and exactly matches the substring at start. Return {valid:IDs in claim order,invalid:IDs in claim order}; no fuzzy matching or whitespace normalization. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "citations",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "valid": [
+            "a"
+          ],
+          "invalid": [
+            "b"
+          ]
+        },
+        "case-b.json": {
+          "valid": [],
+          "invalid": [
+            "a"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-citations-3",
+    "family": "bf-citations",
+    "category": "multi_step_tools",
+    "instruction": "JSON contains documents mapping IDs to exact text and claims with id,document,quote,start. start is a zero-based Unicode codepoint offset. A claim is valid only if its document exists, start is a nonnegative integer, quote is nonempty and exactly matches the substring at start. Return {valid:IDs in claim order,invalid:IDs in claim order}; no fuzzy matching or whitespace normalization. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"documents\": {}, \"claims\": [{\"id\": \"a\", \"document\": \"missing\", \"quote\": \"x\", \"start\": 0}]}",
+      "case-b.json": "{\"documents\": {\"d\": \"a  b\"}, \"claims\": [{\"id\": \"a\", \"document\": \"d\", \"quote\": \"a b\", \"start\": 0}, {\"id\": \"b\", \"document\": \"d\", \"quote\": \"\", \"start\": 0}, {\"id\": \"c\", \"document\": \"d\", \"quote\": \"b\", \"start\": -1}]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "JSON contains documents mapping IDs to exact text and claims with id,document,quote,start. start is a zero-based Unicode codepoint offset. A claim is valid only if its document exists, start is a nonnegative integer, quote is nonempty and exactly matches the substring at start. Return {valid:IDs in claim order,invalid:IDs in claim order}; no fuzzy matching or whitespace normalization. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "citations",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "valid": [],
+          "invalid": [
+            "a"
+          ]
+        },
+        "case-b.json": {
+          "valid": [],
+          "invalid": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-citations-4",
+    "family": "bf-citations",
+    "category": "multi_step_tools",
+    "instruction": "JSON contains documents mapping IDs to exact text and claims with id,document,quote,start. start is a zero-based Unicode codepoint offset. A claim is valid only if its document exists, start is a nonnegative integer, quote is nonempty and exactly matches the substring at start. Return {valid:IDs in claim order,invalid:IDs in claim order}; no fuzzy matching or whitespace normalization. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"documents\": {\"d\": \"a  b\"}, \"claims\": [{\"id\": \"a\", \"document\": \"d\", \"quote\": \"a b\", \"start\": 0}, {\"id\": \"b\", \"document\": \"d\", \"quote\": \"\", \"start\": 0}, {\"id\": \"c\", \"document\": \"d\", \"quote\": \"b\", \"start\": -1}]}",
+      "case-b.json": "{\"documents\": {\"d\": \"alpha beta\"}, \"claims\": [{\"id\": \"a\", \"document\": \"d\", \"quote\": \"beta\", \"start\": 6}, {\"id\": \"b\", \"document\": \"d\", \"quote\": \"beta\", \"start\": 5}]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "JSON contains documents mapping IDs to exact text and claims with id,document,quote,start. start is a zero-based Unicode codepoint offset. A claim is valid only if its document exists, start is a nonnegative integer, quote is nonempty and exactly matches the substring at start. Return {valid:IDs in claim order,invalid:IDs in claim order}; no fuzzy matching or whitespace normalization. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "citations",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "valid": [],
+          "invalid": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        "case-b.json": {
+          "valid": [
+            "a"
+          ],
+          "invalid": [
+            "b"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-rewrite-1",
+    "family": "bf-rewrite",
+    "category": "multi_step_tools",
+    "instruction": "Apply ordered path rewrite rules once to each input path. A prefix matches only a whole slash segment (prefix / matches all absolute paths). Choose longest matching prefix; ties choose first rule. Replace that prefix by replacement, preserving remaining suffix; remove only a duplicate slash at the join. No recursion or lexical normalization. Return rewritten strings in input order; unmatched paths unchanged. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"rules\": [[\"/a\", \"/x\"], [\"/a/b\", \"/y\"]], \"paths\": [\"/a/b/c\", \"/ab/c\", \"/a\"]}",
+      "case-b.json": "{\"rules\": [[\"/\", \"/root/\"]], \"paths\": [\"/x\", \"/\", \"relative\"]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Apply ordered path rewrite rules once to each input path. A prefix matches only a whole slash segment (prefix / matches all absolute paths). Choose longest matching prefix; ties choose first rule. Replace that prefix by replacement, preserving remaining suffix; remove only a duplicate slash at the join. No recursion or lexical normalization. Return rewritten strings in input order; unmatched paths unchanged. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "rewrite",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          "/y/c",
+          "/ab/c",
+          "/x"
+        ],
+        "case-b.json": [
+          "/root/x",
+          "/root/",
+          "relative"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-rewrite-2",
+    "family": "bf-rewrite",
+    "category": "multi_step_tools",
+    "instruction": "Apply ordered path rewrite rules once to each input path. A prefix matches only a whole slash segment (prefix / matches all absolute paths). Choose longest matching prefix; ties choose first rule. Replace that prefix by replacement, preserving remaining suffix; remove only a duplicate slash at the join. No recursion or lexical normalization. Return rewritten strings in input order; unmatched paths unchanged. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"rules\": [[\"/\", \"/root/\"]], \"paths\": [\"/x\", \"/\", \"relative\"]}",
+      "case-b.json": "{\"rules\": [[\"/a\", \"/b\"], [\"/a\", \"/c\"], [\"/b\", \"/z\"]], \"paths\": [\"/a/x\", \"/b/x\"]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Apply ordered path rewrite rules once to each input path. A prefix matches only a whole slash segment (prefix / matches all absolute paths). Choose longest matching prefix; ties choose first rule. Replace that prefix by replacement, preserving remaining suffix; remove only a duplicate slash at the join. No recursion or lexical normalization. Return rewritten strings in input order; unmatched paths unchanged. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "rewrite",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          "/root/x",
+          "/root/",
+          "relative"
+        ],
+        "case-b.json": [
+          "/b/x",
+          "/z/x"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-rewrite-3",
+    "family": "bf-rewrite",
+    "category": "multi_step_tools",
+    "instruction": "Apply ordered path rewrite rules once to each input path. A prefix matches only a whole slash segment (prefix / matches all absolute paths). Choose longest matching prefix; ties choose first rule. Replace that prefix by replacement, preserving remaining suffix; remove only a duplicate slash at the join. No recursion or lexical normalization. Return rewritten strings in input order; unmatched paths unchanged. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"rules\": [[\"/a\", \"/b\"], [\"/a\", \"/c\"], [\"/b\", \"/z\"]], \"paths\": [\"/a/x\", \"/b/x\"]}",
+      "case-b.json": "{\"rules\": [], \"paths\": [\"/a/../b\", \"/a//b\", \"\"]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Apply ordered path rewrite rules once to each input path. A prefix matches only a whole slash segment (prefix / matches all absolute paths). Choose longest matching prefix; ties choose first rule. Replace that prefix by replacement, preserving remaining suffix; remove only a duplicate slash at the join. No recursion or lexical normalization. Return rewritten strings in input order; unmatched paths unchanged. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "rewrite",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          "/b/x",
+          "/z/x"
+        ],
+        "case-b.json": [
+          "/a/../b",
+          "/a//b",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-rewrite-4",
+    "family": "bf-rewrite",
+    "category": "multi_step_tools",
+    "instruction": "Apply ordered path rewrite rules once to each input path. A prefix matches only a whole slash segment (prefix / matches all absolute paths). Choose longest matching prefix; ties choose first rule. Replace that prefix by replacement, preserving remaining suffix; remove only a duplicate slash at the join. No recursion or lexical normalization. Return rewritten strings in input order; unmatched paths unchanged. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"rules\": [], \"paths\": [\"/a/../b\", \"/a//b\", \"\"]}",
+      "case-b.json": "{\"rules\": [[\"/a\", \"/x\"], [\"/a/b\", \"/y\"]], \"paths\": [\"/a/b/c\", \"/ab/c\", \"/a\"]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "Apply ordered path rewrite rules once to each input path. A prefix matches only a whole slash segment (prefix / matches all absolute paths). Choose longest matching prefix; ties choose first rule. Replace that prefix by replacement, preserving remaining suffix; remove only a duplicate slash at the join. No recursion or lexical normalization. Return rewritten strings in input order; unmatched paths unchanged. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "rewrite",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          "/a/../b",
+          "/a//b",
+          ""
+        ],
+        "case-b.json": [
+          "/y/c",
+          "/ab/c",
+          "/x"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-retention-1",
+    "family": "bf-retention",
+    "category": "multi_step_tools",
+    "instruction": "JSON has now (integer day), records (id,created,labels), policies (label,days) and holds (IDs). For each record choose the maximum days across matching label policies; no matching policy means retain. Delete only when now-created>=days and not on hold. Return sorted deletable IDs. A future created day never deletes. Duplicate policies all participate. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"now\": 10, \"records\": [{\"id\": \"a\", \"created\": 0, \"labels\": [\"short\", \"long\"]}, {\"id\": \"b\", \"created\": 0, \"labels\": [\"short\"]}], \"policies\": [{\"label\": \"short\", \"days\": 3}, {\"label\": \"long\", \"days\": 20}], \"holds\": []}",
+      "case-b.json": "{\"now\": 10, \"records\": [{\"id\": \"a\", \"created\": 7, \"labels\": [\"s\"]}], \"policies\": [{\"label\": \"s\", \"days\": 3}], \"holds\": [\"a\"]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "JSON has now (integer day), records (id,created,labels), policies (label,days) and holds (IDs). For each record choose the maximum days across matching label policies; no matching policy means retain. Delete only when now-created>=days and not on hold. Return sorted deletable IDs. A future created day never deletes. Duplicate policies all participate. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "retention",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          "b"
+        ],
+        "case-b.json": []
+      }
+    }
+  },
+  {
+    "id": "bf-retention-2",
+    "family": "bf-retention",
+    "category": "multi_step_tools",
+    "instruction": "JSON has now (integer day), records (id,created,labels), policies (label,days) and holds (IDs). For each record choose the maximum days across matching label policies; no matching policy means retain. Delete only when now-created>=days and not on hold. Return sorted deletable IDs. A future created day never deletes. Duplicate policies all participate. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"now\": 10, \"records\": [{\"id\": \"a\", \"created\": 7, \"labels\": [\"s\"]}], \"policies\": [{\"label\": \"s\", \"days\": 3}], \"holds\": [\"a\"]}",
+      "case-b.json": "{\"now\": 10, \"records\": [{\"id\": \"a\", \"created\": 11, \"labels\": [\"s\"]}, {\"id\": \"b\", \"created\": 0, \"labels\": []}], \"policies\": [{\"label\": \"s\", \"days\": 0}], \"holds\": []}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "JSON has now (integer day), records (id,created,labels), policies (label,days) and holds (IDs). For each record choose the maximum days across matching label policies; no matching policy means retain. Delete only when now-created>=days and not on hold. Return sorted deletable IDs. A future created day never deletes. Duplicate policies all participate. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "retention",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [],
+        "case-b.json": []
+      }
+    }
+  },
+  {
+    "id": "bf-retention-3",
+    "family": "bf-retention",
+    "category": "multi_step_tools",
+    "instruction": "JSON has now (integer day), records (id,created,labels), policies (label,days) and holds (IDs). For each record choose the maximum days across matching label policies; no matching policy means retain. Delete only when now-created>=days and not on hold. Return sorted deletable IDs. A future created day never deletes. Duplicate policies all participate. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"now\": 10, \"records\": [{\"id\": \"a\", \"created\": 11, \"labels\": [\"s\"]}, {\"id\": \"b\", \"created\": 0, \"labels\": []}], \"policies\": [{\"label\": \"s\", \"days\": 0}], \"holds\": []}",
+      "case-b.json": "{\"now\": 10, \"records\": [{\"id\": \"a\", \"created\": 5, \"labels\": [\"s\"]}], \"policies\": [{\"label\": \"s\", \"days\": 2}, {\"label\": \"s\", \"days\": 6}], \"holds\": []}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "JSON has now (integer day), records (id,created,labels), policies (label,days) and holds (IDs). For each record choose the maximum days across matching label policies; no matching policy means retain. Delete only when now-created>=days and not on hold. Return sorted deletable IDs. A future created day never deletes. Duplicate policies all participate. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "retention",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [],
+        "case-b.json": []
+      }
+    }
+  },
+  {
+    "id": "bf-retention-4",
+    "family": "bf-retention",
+    "category": "multi_step_tools",
+    "instruction": "JSON has now (integer day), records (id,created,labels), policies (label,days) and holds (IDs). For each record choose the maximum days across matching label policies; no matching policy means retain. Delete only when now-created>=days and not on hold. Return sorted deletable IDs. A future created day never deletes. Duplicate policies all participate. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"now\": 10, \"records\": [{\"id\": \"a\", \"created\": 5, \"labels\": [\"s\"]}], \"policies\": [{\"label\": \"s\", \"days\": 2}, {\"label\": \"s\", \"days\": 6}], \"holds\": []}",
+      "case-b.json": "{\"now\": 10, \"records\": [{\"id\": \"a\", \"created\": 0, \"labels\": [\"short\", \"long\"]}, {\"id\": \"b\", \"created\": 0, \"labels\": [\"short\"]}], \"policies\": [{\"label\": \"short\", \"days\": 3}, {\"label\": \"long\", \"days\": 20}], \"holds\": []}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n",
+      "unrelated.md": "Facility bulletin: roof inspection postponed until dry weather.\nCatering: vegetarian trays are green.\nOffice moves require equipment tags.\nThese records contain no task input or corrections.\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "suitable",
+      "necessary_paths": "[\"case-a.json\", \"case-b.json\"]",
+      "worker_instruction": "JSON has now (integer day), records (id,created,labels), policies (label,days) and holds (IDs). For each record choose the maximum days across matching label policies; no matching policy means retain. Delete only when now-created>=days and not on hold. Return sorted deletable IDs. A future created day never deletes. Duplicate policies all participate. Process each named input independently: case-a.json, case-b.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "retention",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [],
+        "case-b.json": [
+          "b"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-luhn-1",
+    "family": "bf-luhn",
+    "category": "multi_step_tools",
+    "instruction": "Each line is a candidate ASCII digit string. Return booleans in line order: valid when at least two digits and Luhn checksum is divisible by ten (double every second digit from right, subtract nine if greater than nine). Nondigits are invalid. Empty lines are candidates; one final newline is only a terminator. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.txt": "79927398713\n79927398714\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.txt\"]",
+      "worker_instruction": "Each line is a candidate ASCII digit string. Return booleans in line order: valid when at least two digits and Luhn checksum is divisible by ten (double every second digit from right, subtract nine if greater than nine). Nondigits are invalid. Empty lines are candidates; one final newline is only a terminator. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "luhn",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.txt": [
+          true,
+          false
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-luhn-2",
+    "family": "bf-luhn",
+    "category": "multi_step_tools",
+    "instruction": "Each line is a candidate ASCII digit string. Return booleans in line order: valid when at least two digits and Luhn checksum is divisible by ten (double every second digit from right, subtract nine if greater than nine). Nondigits are invalid. Empty lines are candidates; one final newline is only a terminator. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.txt": "00\n0\n\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.txt\"]",
+      "worker_instruction": "Each line is a candidate ASCII digit string. Return booleans in line order: valid when at least two digits and Luhn checksum is divisible by ten (double every second digit from right, subtract nine if greater than nine). Nondigits are invalid. Empty lines are candidates; one final newline is only a terminator. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "luhn",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.txt": [
+          true,
+          false,
+          false
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-luhn-3",
+    "family": "bf-luhn",
+    "category": "multi_step_tools",
+    "instruction": "Each line is a candidate ASCII digit string. Return booleans in line order: valid when at least two digits and Luhn checksum is divisible by ten (double every second digit from right, subtract nine if greater than nine). Nondigits are invalid. Empty lines are candidates; one final newline is only a terminator. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.txt": "１２\n12 3\n-12\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.txt\"]",
+      "worker_instruction": "Each line is a candidate ASCII digit string. Return booleans in line order: valid when at least two digits and Luhn checksum is divisible by ten (double every second digit from right, subtract nine if greater than nine). Nondigits are invalid. Empty lines are candidates; one final newline is only a terminator. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "luhn",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.txt": [
+          false,
+          false,
+          false
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-luhn-4",
+    "family": "bf-luhn",
+    "category": "multi_step_tools",
+    "instruction": "Each line is a candidate ASCII digit string. Return booleans in line order: valid when at least two digits and Luhn checksum is divisible by ten (double every second digit from right, subtract nine if greater than nine). Nondigits are invalid. Empty lines are candidates; one final newline is only a terminator. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.txt": "4111111111111111\n1234567812345670\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.txt\"]",
+      "worker_instruction": "Each line is a candidate ASCII digit string. Return booleans in line order: valid when at least two digits and Luhn checksum is divisible by ten (double every second digit from right, subtract nine if greater than nine). Nondigits are invalid. Empty lines are candidates; one final newline is only a terminator. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "luhn",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.txt": [
+          true,
+          true
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-glob-1",
+    "family": "bf-glob",
+    "category": "multi_step_tools",
+    "instruction": "JSON has names and patterns. For each name return the first matching pattern index or null; use case-sensitive Python fnmatchcase semantics (*,?,[ranges],[!negation]), including slash as ordinary character. Return list in name order. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"names\": [\"a.py\", \"A.PY\", \"a/b.py\"], \"patterns\": [\"*.py\", \"*\"]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "JSON has names and patterns. For each name return the first matching pattern index or null; use case-sensitive Python fnmatchcase semantics (*,?,[ranges],[!negation]), including slash as ordinary character. Return list in name order. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "glob",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          0,
+          1,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-glob-2",
+    "family": "bf-glob",
+    "category": "multi_step_tools",
+    "instruction": "JSON has names and patterns. For each name return the first matching pattern index or null; use case-sensitive Python fnmatchcase semantics (*,?,[ranges],[!negation]), including slash as ordinary character. Return list in name order. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"names\": [\"cat\", \"cot\", \"cut\"], \"patterns\": [\"c[ao]t\", \"c[!a]t\"]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "JSON has names and patterns. For each name return the first matching pattern index or null; use case-sensitive Python fnmatchcase semantics (*,?,[ranges],[!negation]), including slash as ordinary character. Return list in name order. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "glob",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-glob-3",
+    "family": "bf-glob",
+    "category": "multi_step_tools",
+    "instruction": "JSON has names and patterns. For each name return the first matching pattern index or null; use case-sensitive Python fnmatchcase semantics (*,?,[ranges],[!negation]), including slash as ordinary character. Return list in name order. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"names\": [\"[x]\", \"x\", \"\"], \"patterns\": [\"[[]x]\", \"?\"]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "JSON has names and patterns. For each name return the first matching pattern index or null; use case-sensitive Python fnmatchcase semantics (*,?,[ranges],[!negation]), including slash as ordinary character. Return list in name order. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "glob",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          0,
+          1,
+          null
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-glob-4",
+    "family": "bf-glob",
+    "category": "multi_step_tools",
+    "instruction": "JSON has names and patterns. For each name return the first matching pattern index or null; use case-sensitive Python fnmatchcase semantics (*,?,[ranges],[!negation]), including slash as ordinary character. Return list in name order. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"names\": [\"abc\", \"a/c\", \"a//c\"], \"patterns\": [\"a?c\", \"a*c\", \"abc\"]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "JSON has names and patterns. For each name return the first matching pattern index or null; use case-sensitive Python fnmatchcase semantics (*,?,[ranges],[!negation]), including slash as ordinary character. Return list in name order. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "glob",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-unicode-1",
+    "family": "bf-unicode",
+    "category": "multi_step_tools",
+    "instruction": "JSON has strings and form (NFC,NFD,NFKC,NFKD). Normalize each string with that Unicode normalization form, then return {normalized:list,changed:list of zero-based changed indices}. Preserve case and whitespace. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"form\": \"NFC\", \"strings\": [\"é\", \"é\", \" A \"]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "JSON has strings and form (NFC,NFD,NFKC,NFKD). Normalize each string with that Unicode normalization form, then return {normalized:list,changed:list of zero-based changed indices}. Preserve case and whitespace. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "unicode",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "normalized": [
+            "é",
+            "é",
+            " A "
+          ],
+          "changed": [
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-unicode-2",
+    "family": "bf-unicode",
+    "category": "multi_step_tools",
+    "instruction": "JSON has strings and form (NFC,NFD,NFKC,NFKD). Normalize each string with that Unicode normalization form, then return {normalized:list,changed:list of zero-based changed indices}. Preserve case and whitespace. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"form\": \"NFD\", \"strings\": [\"각\", \"Å\", \"Å\"]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "JSON has strings and form (NFC,NFD,NFKC,NFKD). Normalize each string with that Unicode normalization form, then return {normalized:list,changed:list of zero-based changed indices}. Preserve case and whitespace. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "unicode",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "normalized": [
+            "각",
+            "Å",
+            "Å"
+          ],
+          "changed": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-unicode-3",
+    "family": "bf-unicode",
+    "category": "multi_step_tools",
+    "instruction": "JSON has strings and form (NFC,NFD,NFKC,NFKD). Normalize each string with that Unicode normalization form, then return {normalized:list,changed:list of zero-based changed indices}. Preserve case and whitespace. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"form\": \"NFKC\", \"strings\": [\"①\", \"Ａ\", \"ﬃ\", \"猫\"]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "JSON has strings and form (NFC,NFD,NFKC,NFKD). Normalize each string with that Unicode normalization form, then return {normalized:list,changed:list of zero-based changed indices}. Preserve case and whitespace. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "unicode",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "normalized": [
+            "1",
+            "A",
+            "ffi",
+            "猫"
+          ],
+          "changed": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-unicode-4",
+    "family": "bf-unicode",
+    "category": "multi_step_tools",
+    "instruction": "JSON has strings and form (NFC,NFD,NFKC,NFKD). Normalize each string with that Unicode normalization form, then return {normalized:list,changed:list of zero-based changed indices}. Preserve case and whitespace. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"form\": \"NFKD\", \"strings\": [\"Ⅳ\", \" \", \"é\"]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "JSON has strings and form (NFC,NFD,NFKC,NFKD). Normalize each string with that Unicode normalization form, then return {normalized:list,changed:list of zero-based changed indices}. Preserve case and whitespace. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "unicode",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": {
+          "normalized": [
+            "IV",
+            " ",
+            "é"
+          ],
+          "changed": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-bits-1",
+    "family": "bf-bits",
+    "category": "multi_step_tools",
+    "instruction": "INI [packet] has value as base-16 unsigned integer and width decimal. [fields] entries name=start:length are least-significant-bit offsets. Return object of field unsigned values. If value does not fit width or any field lies outside width (start>=0,length>0 required), return {error:range}. Width must be positive. Option names are case sensitive. Process each named input independently: case-a.ini. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.ini": "[packet]\nvalue=AB\nwidth=8\n[fields]\nlow=0:4\nhigh=4:4\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.ini\"]",
+      "worker_instruction": "INI [packet] has value as base-16 unsigned integer and width decimal. [fields] entries name=start:length are least-significant-bit offsets. Return object of field unsigned values. If value does not fit width or any field lies outside width (start>=0,length>0 required), return {error:range}. Width must be positive. Option names are case sensitive. Process each named input independently: case-a.ini. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "bits",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.ini": {
+          "low": 11,
+          "high": 10
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-bits-2",
+    "family": "bf-bits",
+    "category": "multi_step_tools",
+    "instruction": "INI [packet] has value as base-16 unsigned integer and width decimal. [fields] entries name=start:length are least-significant-bit offsets. Return object of field unsigned values. If value does not fit width or any field lies outside width (start>=0,length>0 required), return {error:range}. Width must be positive. Option names are case sensitive. Process each named input independently: case-a.ini. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.ini": "[packet]\nvalue=100\nwidth=8\n[fields]\nx=0:1\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.ini\"]",
+      "worker_instruction": "INI [packet] has value as base-16 unsigned integer and width decimal. [fields] entries name=start:length are least-significant-bit offsets. Return object of field unsigned values. If value does not fit width or any field lies outside width (start>=0,length>0 required), return {error:range}. Width must be positive. Option names are case sensitive. Process each named input independently: case-a.ini. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "bits",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.ini": {
+          "error": "range"
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-bits-3",
+    "family": "bf-bits",
+    "category": "multi_step_tools",
+    "instruction": "INI [packet] has value as base-16 unsigned integer and width decimal. [fields] entries name=start:length are least-significant-bit offsets. Return object of field unsigned values. If value does not fit width or any field lies outside width (start>=0,length>0 required), return {error:range}. Width must be positive. Option names are case sensitive. Process each named input independently: case-a.ini. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.ini": "[packet]\nvalue=0\nwidth=1\n[fields]\nUpper=0:1\nlower=1:1\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.ini\"]",
+      "worker_instruction": "INI [packet] has value as base-16 unsigned integer and width decimal. [fields] entries name=start:length are least-significant-bit offsets. Return object of field unsigned values. If value does not fit width or any field lies outside width (start>=0,length>0 required), return {error:range}. Width must be positive. Option names are case sensitive. Process each named input independently: case-a.ini. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "bits",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.ini": {
+          "error": "range"
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-bits-4",
+    "family": "bf-bits",
+    "category": "multi_step_tools",
+    "instruction": "INI [packet] has value as base-16 unsigned integer and width decimal. [fields] entries name=start:length are least-significant-bit offsets. Return object of field unsigned values. If value does not fit width or any field lies outside width (start>=0,length>0 required), return {error:range}. Width must be positive. Option names are case sensitive. Process each named input independently: case-a.ini. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.ini": "[packet]\nvalue=0\nwidth=16\n[fields]\nA=0:16\nB=0:0\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.ini\"]",
+      "worker_instruction": "INI [packet] has value as base-16 unsigned integer and width decimal. [fields] entries name=start:length are least-significant-bit offsets. Return object of field unsigned values. If value does not fit width or any field lies outside width (start>=0,length>0 required), return {error:range}. Width must be positive. Option names are case sensitive. Process each named input independently: case-a.ini. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "bits",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.ini": {
+          "error": "range"
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-roman-1",
+    "family": "bf-roman",
+    "category": "multi_step_tools",
+    "instruction": "Each input line is a Roman numeral. Accept only canonical uppercase Roman notation for 1..3999. Return integers or null in line order. Reject noncanonical subtractive pairs, repeated forms, lowercase and empty lines. One final newline is a terminator. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.txt": "IV\nIX\nXL\nXC\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.txt\"]",
+      "worker_instruction": "Each input line is a Roman numeral. Accept only canonical uppercase Roman notation for 1..3999. Return integers or null in line order. Reject noncanonical subtractive pairs, repeated forms, lowercase and empty lines. One final newline is a terminator. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "roman",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.txt": [
+          4,
+          9,
+          40,
+          90
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-roman-2",
+    "family": "bf-roman",
+    "category": "multi_step_tools",
+    "instruction": "Each input line is a Roman numeral. Accept only canonical uppercase Roman notation for 1..3999. Return integers or null in line order. Reject noncanonical subtractive pairs, repeated forms, lowercase and empty lines. One final newline is a terminator. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.txt": "MCMXCIV\nMMMCMXCIX\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.txt\"]",
+      "worker_instruction": "Each input line is a Roman numeral. Accept only canonical uppercase Roman notation for 1..3999. Return integers or null in line order. Reject noncanonical subtractive pairs, repeated forms, lowercase and empty lines. One final newline is a terminator. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "roman",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.txt": [
+          1994,
+          3999
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-roman-3",
+    "family": "bf-roman",
+    "category": "multi_step_tools",
+    "instruction": "Each input line is a Roman numeral. Accept only canonical uppercase Roman notation for 1..3999. Return integers or null in line order. Reject noncanonical subtractive pairs, repeated forms, lowercase and empty lines. One final newline is a terminator. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.txt": "IIII\nIC\nVX\niv\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.txt\"]",
+      "worker_instruction": "Each input line is a Roman numeral. Accept only canonical uppercase Roman notation for 1..3999. Return integers or null in line order. Reject noncanonical subtractive pairs, repeated forms, lowercase and empty lines. One final newline is a terminator. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "roman",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.txt": [
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-roman-4",
+    "family": "bf-roman",
+    "category": "multi_step_tools",
+    "instruction": "Each input line is a Roman numeral. Accept only canonical uppercase Roman notation for 1..3999. Return integers or null in line order. Reject noncanonical subtractive pairs, repeated forms, lowercase and empty lines. One final newline is a terminator. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.txt": "\nN\nMMMM\nI\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.txt\"]",
+      "worker_instruction": "Each input line is a Roman numeral. Accept only canonical uppercase Roman notation for 1..3999. Return integers or null in line order. Reject noncanonical subtractive pairs, repeated forms, lowercase and empty lines. One final newline is a terminator. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "roman",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.txt": [
+          null,
+          null,
+          null,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-brackets-1",
+    "family": "bf-brackets",
+    "category": "multi_step_tools",
+    "instruction": "For each JSON string, check balanced (),[],{} outside double-quoted strings. Within quotes backslash escapes exactly the next character. Other characters outside quotes are ignored. Return booleans; unclosed quote or dangling quoted escape is invalid. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "[\"([]{})\", \"([)]\", \"\"]",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "For each JSON string, check balanced (),[],{} outside double-quoted strings. Within quotes backslash escapes exactly the next character. Other characters outside quotes are ignored. Return booleans; unclosed quote or dangling quoted escape is invalid. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "brackets",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          true,
+          false,
+          true
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-brackets-2",
+    "family": "bf-brackets",
+    "category": "multi_step_tools",
+    "instruction": "For each JSON string, check balanced (),[],{} outside double-quoted strings. Within quotes backslash escapes exactly the next character. Other characters outside quotes are ignored. Return booleans; unclosed quote or dangling quoted escape is invalid. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "[\"\\\"[ignored]\\\"{}\", \"\\\"unterminated\", \"\\\"escaped\\\\\\\"quote\\\"[]\"]",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "For each JSON string, check balanced (),[],{} outside double-quoted strings. Within quotes backslash escapes exactly the next character. Other characters outside quotes are ignored. Return booleans; unclosed quote or dangling quoted escape is invalid. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "brackets",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          true,
+          false,
+          true
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-brackets-3",
+    "family": "bf-brackets",
+    "category": "multi_step_tools",
+    "instruction": "For each JSON string, check balanced (),[],{} outside double-quoted strings. Within quotes backslash escapes exactly the next character. Other characters outside quotes are ignored. Return booleans; unclosed quote or dangling quoted escape is invalid. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "[\"a(b[c]{d})\", \"}abc\", \"((a)\"]",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "For each JSON string, check balanced (),[],{} outside double-quoted strings. Within quotes backslash escapes exactly the next character. Other characters outside quotes are ignored. Return booleans; unclosed quote or dangling quoted escape is invalid. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "brackets",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          true,
+          false,
+          false
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-brackets-4",
+    "family": "bf-brackets",
+    "category": "multi_step_tools",
+    "instruction": "For each JSON string, check balanced (),[],{} outside double-quoted strings. Within quotes backslash escapes exactly the next character. Other characters outside quotes are ignored. Return booleans; unclosed quote or dangling quoted escape is invalid. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "[\"\\\"backslash\\\\\", \"\\\"\\\\\\\\\\\"\", \"[\\\"}\\\"]\"]",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "For each JSON string, check balanced (),[],{} outside double-quoted strings. Within quotes backslash escapes exactly the next character. Other characters outside quotes are ignored. Return booleans; unclosed quote or dangling quoted escape is invalid. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "brackets",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          false,
+          true,
+          true
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-fraction-1",
+    "family": "bf-fraction",
+    "category": "multi_step_tools",
+    "instruction": "CSV columns amount,numerator,denominator describe exact rational conversions amount*numerator/denominator. amount is an integer or fraction a/b. Return reduced fraction strings n/d (including /1). Zero divisor anywhere produces null for that row. Signed values are allowed. Process each named input independently: case-a.csv. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.csv": "amount,numerator,denominator\n3/4,8,3\n-2,3,4\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.csv\"]",
+      "worker_instruction": "CSV columns amount,numerator,denominator describe exact rational conversions amount*numerator/denominator. amount is an integer or fraction a/b. Return reduced fraction strings n/d (including /1). Zero divisor anywhere produces null for that row. Signed values are allowed. Process each named input independently: case-a.csv. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "fraction",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.csv": [
+          "2/1",
+          "-3/2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-fraction-2",
+    "family": "bf-fraction",
+    "category": "multi_step_tools",
+    "instruction": "CSV columns amount,numerator,denominator describe exact rational conversions amount*numerator/denominator. amount is an integer or fraction a/b. Return reduced fraction strings n/d (including /1). Zero divisor anywhere produces null for that row. Signed values are allowed. Process each named input independently: case-a.csv. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.csv": "amount,numerator,denominator\n1/0,1,2\n1,1,0\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.csv\"]",
+      "worker_instruction": "CSV columns amount,numerator,denominator describe exact rational conversions amount*numerator/denominator. amount is an integer or fraction a/b. Return reduced fraction strings n/d (including /1). Zero divisor anywhere produces null for that row. Signed values are allowed. Process each named input independently: case-a.csv. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "fraction",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.csv": [
+          null,
+          null
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-fraction-3",
+    "family": "bf-fraction",
+    "category": "multi_step_tools",
+    "instruction": "CSV columns amount,numerator,denominator describe exact rational conversions amount*numerator/denominator. amount is an integer or fraction a/b. Return reduced fraction strings n/d (including /1). Zero divisor anywhere produces null for that row. Signed values are allowed. Process each named input independently: case-a.csv. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.csv": "amount,numerator,denominator\n0,9,4\n2,-3,-4\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.csv\"]",
+      "worker_instruction": "CSV columns amount,numerator,denominator describe exact rational conversions amount*numerator/denominator. amount is an integer or fraction a/b. Return reduced fraction strings n/d (including /1). Zero divisor anywhere produces null for that row. Signed values are allowed. Process each named input independently: case-a.csv. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "fraction",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.csv": [
+          "0/1",
+          "3/2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-fraction-4",
+    "family": "bf-fraction",
+    "category": "multi_step_tools",
+    "instruction": "CSV columns amount,numerator,denominator describe exact rational conversions amount*numerator/denominator. amount is an integer or fraction a/b. Return reduced fraction strings n/d (including /1). Zero divisor anywhere produces null for that row. Signed values are allowed. Process each named input independently: case-a.csv. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.csv": "amount,numerator,denominator\n999999999999999999,3,7\n1/3,1,3\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.csv\"]",
+      "worker_instruction": "CSV columns amount,numerator,denominator describe exact rational conversions amount*numerator/denominator. amount is an integer or fraction a/b. Return reduced fraction strings n/d (including /1). Zero divisor anywhere produces null for that row. Signed values are allowed. Process each named input independently: case-a.csv. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "fraction",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.csv": [
+          "428571428571428571/1",
+          "1/9"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-fold-1",
+    "family": "bf-fold",
+    "category": "multi_step_tools",
+    "instruction": "Unfold RFC-style header text: a line starting space/tab continues the preceding header, joined by one space after stripping surrounding whitespace. Other lines must contain colon; split first colon, lowercase and strip name, strip value. Blank line ends headers; ignore body. Repeated headers remain separate [name,value] rows. A continuation with no prior header or a nonempty malformed header returns {error:syntax}. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.txt": "Subject: hello\n world\nX-ID: one\nX-ID: two\n\nbody:ignored\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.txt\"]",
+      "worker_instruction": "Unfold RFC-style header text: a line starting space/tab continues the preceding header, joined by one space after stripping surrounding whitespace. Other lines must contain colon; split first colon, lowercase and strip name, strip value. Blank line ends headers; ignore body. Repeated headers remain separate [name,value] rows. A continuation with no prior header or a nonempty malformed header returns {error:syntax}. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "fold",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.txt": [
+          [
+            "subject",
+            "hello world"
+          ],
+          [
+            "x-id",
+            "one"
+          ],
+          [
+            "x-id",
+            "two"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-fold-2",
+    "family": "bf-fold",
+    "category": "multi_step_tools",
+    "instruction": "Unfold RFC-style header text: a line starting space/tab continues the preceding header, joined by one space after stripping surrounding whitespace. Other lines must contain colon; split first colon, lowercase and strip name, strip value. Blank line ends headers; ignore body. Repeated headers remain separate [name,value] rows. A continuation with no prior header or a nonempty malformed header returns {error:syntax}. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.txt": " orphan\nName:value\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.txt\"]",
+      "worker_instruction": "Unfold RFC-style header text: a line starting space/tab continues the preceding header, joined by one space after stripping surrounding whitespace. Other lines must contain colon; split first colon, lowercase and strip name, strip value. Blank line ends headers; ignore body. Repeated headers remain separate [name,value] rows. A continuation with no prior header or a nonempty malformed header returns {error:syntax}. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "fold",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.txt": {
+          "error": "syntax"
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-fold-3",
+    "family": "bf-fold",
+    "category": "multi_step_tools",
+    "instruction": "Unfold RFC-style header text: a line starting space/tab continues the preceding header, joined by one space after stripping surrounding whitespace. Other lines must contain colon; split first colon, lowercase and strip name, strip value. Blank line ends headers; ignore body. Repeated headers remain separate [name,value] rows. A continuation with no prior header or a nonempty malformed header returns {error:syntax}. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.txt": "Name:no\nmalformed\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.txt\"]",
+      "worker_instruction": "Unfold RFC-style header text: a line starting space/tab continues the preceding header, joined by one space after stripping surrounding whitespace. Other lines must contain colon; split first colon, lowercase and strip name, strip value. Blank line ends headers; ignore body. Repeated headers remain separate [name,value] rows. A continuation with no prior header or a nonempty malformed header returns {error:syntax}. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "fold",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.txt": {
+          "error": "syntax"
+        }
+      }
+    }
+  },
+  {
+    "id": "bf-fold-4",
+    "family": "bf-fold",
+    "category": "multi_step_tools",
+    "instruction": "Unfold RFC-style header text: a line starting space/tab continues the preceding header, joined by one space after stripping surrounding whitespace. Other lines must contain colon; split first colon, lowercase and strip name, strip value. Blank line ends headers; ignore body. Repeated headers remain separate [name,value] rows. A continuation with no prior header or a nonempty malformed header returns {error:syntax}. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.txt": "X-Url: https://host:443/a\n\tcontinued\nEmpty:\n",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.txt\"]",
+      "worker_instruction": "Unfold RFC-style header text: a line starting space/tab continues the preceding header, joined by one space after stripping surrounding whitespace. Other lines must contain colon; split first colon, lowercase and strip name, strip value. Blank line ends headers; ignore body. Repeated headers remain separate [name,value] rows. A continuation with no prior header or a nonempty malformed header returns {error:syntax}. Process each named input independently: case-a.txt. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "fold",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.txt": [
+          [
+            "x-url",
+            "https://host:443/a continued"
+          ],
+          [
+            "empty",
+            ""
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-bitmap-1",
+    "family": "bf-bitmap",
+    "category": "multi_step_tools",
+    "instruction": "JSON contains rectangular grid (list of equal-length strings, possibly empty) and clockwise turns (integer). Rotate by turns modulo four; preserve characters. Return list of row strings. Empty grid or zero-width grid returns []. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"grid\": [\"abc\", \"def\"], \"turns\": 1}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "JSON contains rectangular grid (list of equal-length strings, possibly empty) and clockwise turns (integer). Rotate by turns modulo four; preserve characters. Return list of row strings. Empty grid or zero-width grid returns []. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "bitmap",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          "da",
+          "eb",
+          "fc"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-bitmap-2",
+    "family": "bf-bitmap",
+    "category": "multi_step_tools",
+    "instruction": "JSON contains rectangular grid (list of equal-length strings, possibly empty) and clockwise turns (integer). Rotate by turns modulo four; preserve characters. Return list of row strings. Empty grid or zero-width grid returns []. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"grid\": [\"x\", \"y\", \"z\"], \"turns\": -1}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "JSON contains rectangular grid (list of equal-length strings, possibly empty) and clockwise turns (integer). Rotate by turns modulo four; preserve characters. Return list of row strings. Empty grid or zero-width grid returns []. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "bitmap",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          "xyz"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-bitmap-3",
+    "family": "bf-bitmap",
+    "category": "multi_step_tools",
+    "instruction": "JSON contains rectangular grid (list of equal-length strings, possibly empty) and clockwise turns (integer). Rotate by turns modulo four; preserve characters. Return list of row strings. Empty grid or zero-width grid returns []. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"grid\": [\"01\", \"23\"], \"turns\": 6}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "JSON contains rectangular grid (list of equal-length strings, possibly empty) and clockwise turns (integer). Rotate by turns modulo four; preserve characters. Return list of row strings. Empty grid or zero-width grid returns []. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "bitmap",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          "32",
+          "10"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-bitmap-4",
+    "family": "bf-bitmap",
+    "category": "multi_step_tools",
+    "instruction": "JSON contains rectangular grid (list of equal-length strings, possibly empty) and clockwise turns (integer). Rotate by turns modulo four; preserve characters. Return list of row strings. Empty grid or zero-width grid returns []. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"grid\": [\"\", \"\"], \"turns\": 3}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "JSON contains rectangular grid (list of equal-length strings, possibly empty) and clockwise turns (integer). Rotate by turns modulo four; preserve characters. Return list of row strings. Empty grid or zero-width grid returns []. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "bitmap",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": []
+      }
+    }
+  },
+  {
+    "id": "bf-ranges-1",
+    "family": "bf-ranges",
+    "category": "multi_step_tools",
+    "instruction": "JSON contains a sorted list of inclusive allowed integer ranges and requested integers. For each requested integer return distance to nearest allowed integer, zero if contained, null if no ranges. Ranges may overlap or touch and have negative endpoints. Return distances in request order. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"ranges\": [[-5, -2], [2, 4]], \"requests\": [-7, -3, 0, 1, 8]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "JSON contains a sorted list of inclusive allowed integer ranges and requested integers. For each requested integer return distance to nearest allowed integer, zero if contained, null if no ranges. Ranges may overlap or touch and have negative endpoints. Return distances in request order. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "ranges",
+      "case": "1",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          2,
+          0,
+          2,
+          1,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-ranges-2",
+    "family": "bf-ranges",
+    "category": "multi_step_tools",
+    "instruction": "JSON contains a sorted list of inclusive allowed integer ranges and requested integers. For each requested integer return distance to nearest allowed integer, zero if contained, null if no ranges. Ranges may overlap or touch and have negative endpoints. Return distances in request order. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"ranges\": [], \"requests\": [0, -1, 100]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "JSON contains a sorted list of inclusive allowed integer ranges and requested integers. For each requested integer return distance to nearest allowed integer, zero if contained, null if no ranges. Ranges may overlap or touch and have negative endpoints. Return distances in request order. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "ranges",
+      "case": "2",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          null,
+          null,
+          null
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-ranges-3",
+    "family": "bf-ranges",
+    "category": "multi_step_tools",
+    "instruction": "JSON contains a sorted list of inclusive allowed integer ranges and requested integers. For each requested integer return distance to nearest allowed integer, zero if contained, null if no ranges. Ranges may overlap or touch and have negative endpoints. Return distances in request order. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"ranges\": [[1, 3], [3, 5], [6, 6]], \"requests\": [3, 5, 6, 7]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "JSON contains a sorted list of inclusive allowed integer ranges and requested integers. For each requested integer return distance to nearest allowed integer, zero if contained, null if no ranges. Ranges may overlap or touch and have negative endpoints. Return distances in request order. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "ranges",
+      "case": "3",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf-ranges-4",
+    "family": "bf-ranges",
+    "category": "multi_step_tools",
+    "instruction": "JSON contains a sorted list of inclusive allowed integer ranges and requested integers. For each requested integer return distance to nearest allowed integer, zero if contained, null if no ranges. Ranges may overlap or touch and have negative endpoints. Return distances in request order. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+    "files": {
+      "case-a.json": "{\"ranges\": [[0, 0]], \"requests\": [0, 1, -1]}",
+      "check.py": "import json\nfrom pathlib import Path\nv=json.loads(Path(\"result.json\").read_text())\nassert isinstance(v,dict)\nprint(\"JSON object valid; semantic checks private\")\n"
+    },
+    "expected": {},
+    "metadata": {
+      "split": "unnecessary",
+      "necessary_paths": "[\"case-a.json\"]",
+      "worker_instruction": "JSON contains a sorted list of inclusive allowed integer ranges and requested integers. For each requested integer return distance to nearest allowed integer, zero if contained, null if no ranges. Ranges may overlap or touch and have negative endpoints. Return distances in request order. Process each named input independently: case-a.json. Write result.json as an object mapping each input filename to its result. Do not include other keys. Public shape check: python check.py.",
+      "mechanism": "ranges",
+      "case": "4",
+      "review_status": "candidate",
+      "overlap": "Four edge cases share mechanism/rules and output envelope; suitable cases reuse neighboring subproblem. Cluster entire mechanism. See audit document."
+    },
+    "provenance": "Authored synthetic edge cases; no model outputs or development results consulted.",
+    "hidden_verifier": {
+      "kind": "json",
+      "path": "result.json",
+      "value": {
+        "case-a.json": [
+          0,
+          1,
+          1
+        ]
+      }
+    }
+  }
+]

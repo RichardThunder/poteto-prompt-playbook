@@ -1,0 +1,62 @@
+{
+  "b-reconcile": {
+    "result.json": "[\"b\"]"
+  },
+  "b-stock": {
+    "result.json": "[\"Salt\", \"Tea\"]"
+  },
+  "b-access": {
+    "result.json": "[\"Ada\"]"
+  },
+  "b-latency": {
+    "result.json": "[\"/a\"]"
+  },
+  "b-locales": {
+    "result.json": "[\"quit\"]"
+  },
+  "b-expiry": {
+    "result.json": "[\"a\"]"
+  },
+  "b-ownership": {
+    "result.json": "[\"web\"]"
+  },
+  "b-invoice": {
+    "result.json": "{\"a\": 450, \"b\": 375}"
+  },
+  "b-routing": {
+    "result.json": "[\"alpha\", \"fallback\", \"alpha\"]"
+  },
+  "b-capacity": {
+    "result.json": "[\"east\"]"
+  },
+  "b-dedup": {
+    "result.json": "[\"z\", \"a\", \"b\"]"
+  },
+  "b-interval": {
+    "result.json": "[[1, 4], [5, 8], [10, 11]]"
+  },
+  "b-histogram": {
+    "result.json": "{\"red\": 2, \"blue\": 1, \"green\": 1}"
+  },
+  "b-median": {
+    "result.json": "5"
+  },
+  "b-path": {
+    "result.json": "\"/a/c\""
+  },
+  "b-csv": {
+    "result.json": "[[\"name\", \"city\"], [\"Li, Ming\", \"Shenzhen\"], [\"Bo\", \"Shanghai\"]]"
+  },
+  "b-topology": {
+    "result.json": "[\"a\", \"b\", \"c\"]"
+  },
+  "b-encoding": {
+    "result.json": "\"你好+world\""
+  },
+  "b-window": {
+    "result.json": "[5, 3, 9]"
+  },
+  "b-runlength": {
+    "result.json": "[[\"a\", 2], [\"b\", 1], [\"a\", 1]]"
+  }
+}

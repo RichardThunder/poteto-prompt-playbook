@@ -1,0 +1,75 @@
+{
+  "no_live_calls": true,
+  "proofs": [
+    {
+      "evidence": "data/m6-a-os-proof-0ea036d-final.json",
+      "permission_smoke": true,
+      "configuration_matches": true,
+      "different_fields": []
+    },
+    {
+      "evidence": "data/m6-d1-permission-final.json",
+      "permission_smoke": null,
+      "configuration_matches": false,
+      "different_fields": [
+        "implementation"
+      ]
+    }
+  ],
+  "current_configuration": {
+    "schema_version": "m6-live-3",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "cli": "/opt/homebrew/Caskroom/codex/0.172.0/bin/codex",
+    "cli_sha256": "f30a99714dc984876864239ef60563949b1e21421a7c9180422f51fd39186bc6",
+    "cli_version": "codex-cli 0.172.0",
+    "prices": {
+      "gpt-6.2-sol": [
+        2.0,
+        0.1,
+        10.0
+      ]
+    },
+    "implementation": {
+      "config.py": "b4ec2c9cbfe891df2b7571db9685d12937e26d08638a9a171e804687b3195b9f",
+      "exceptions.py": "031fc25f6ac45acb79f51062b084ccd735e5c825fbd56c184aebe3d49e4ede99",
+      "eval/runners.py": "70dea4e68baddfa9804df11df9563c926d2da7fa8b20bbef3e01a4b195bb223f",
+      "eval/process_supervisor.py": "819cc6b545cef8d515f2d5b08d9f40c844bb2b77b0b8926215970128b546ca02",
+      "eval/sandbox.py": "6a484604240f648c1bf5b5a1bca78f18f8312989cd09070bdd625edbd48830f5",
+      "eval/tools.py": "25403df994cdfd04f3090053512791e02b95faf9643f14d2584767b4df6f58ba",
+      "eval/models.py": "1df4a2a46d53ec1bf71c6e7bd0106ac55128bcca47b60fc9648c4b06e39ec603",
+      "storage/models.py": "3d7e4dcca05490fe675ae237988d97036e36dd666301a19eea04ec1514f83dfe",
+      "analyze/extractor.py": "9b3bdbcd65e480a3bcdcc5d84e14224e4d4d8ebd7cb0338339ca568eda00818b",
+      "ingest/link_fetcher.py": "5509a019fea21b1e53705d94301f829edd7bb23d17a487c0a1ecee982443ca1a",
+      "prompts/datasets.py": "9f16789bea48eaddbfcaced4967ced9e90d24b82f22f280a1022363f56090ad3",
+      "prompts/loader.py": "47fcc4a5da2323867b79a767bd1e25d3aa6e228ae9dfc106c3f5ab2c6ade6e67",
+      "prompts/models.py": "6573e69e34b7a4f3239f2fb049ef258288bcc7d25ab849ee19742d262d30dada",
+      "prompts/_files.py": "1b8d3b56f4d2d257a0cb9bc3b265637fa6b24a0dbd0a655c0847caaa0b657c73",
+      "experiments/__main__.py": "90ecde3aecf6a7ef3fa23debdab410e351bfd03a3f817d1952c62f97ad3b15c7",
+      "experiments/core.py": "510ef718d82a72cf1760340b016456079b2e8d8e323dcebf72d3a7b1c4fd25f0",
+      "experiments/verifiers.py": "8ff2498094bef298e522a6c36951ae9f9a5a81628013592ab598e8e657e3cfe5",
+      "experiments/live.py": "8802adcaf394ae69d51e9baa314122b955874b6cfd7231651ab507b7deac4c77",
+      "experiments/execution.py": "83c3e76d43401cf9f1b53128a0c5deaf2b89a741e2c177be2ca5d70c307c797c",
+      "experiments/statistics.py": "46a08597c623703b8518458de75562b3b2d207f3319410c1b56c7e290186f715"
+    },
+    "runtime_settings": {
+      "codex_bin": "codex",
+      "m6_unlimited_budget": true,
+      "max_run_tokens": 500000,
+      "max_tokens_per_task": 40000,
+      "max_eval_usd": 10.0,
+      "max_turns": 12,
+      "max_concurrency": 2,
+      "task_timeout_seconds": 180.0
+    },
+    "permissions": {
+      "isolated_environment": true,
+      "read_only": false,
+      "process_domain": "default"
+    },
+    "budget": "unlimited",
+    "timeout": 180,
+    "turns": 12,
+    "concurrency": 2
+  }
+}

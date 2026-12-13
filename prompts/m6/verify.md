@@ -1,0 +1,1 @@
+Run relevant available development checks before delivery. Inspect failures, repair causes, and rerun affected checks. Report checks that could not run. Self-written checks are not independent acceptance evidence.

@@ -1,0 +1,13 @@
+id: opt_subagent_isolation_v1
+version: 1
+category: ablation
+description: Delegate bounded work with isolated permissions and context.
+target_dimensions:
+- subagent_isolation
+applied_techniques:
+- Delegate with minimum context, scoped permissions, and a structured return.
+evidence_refs:
+- source_kind: taxonomy_principle
+  ref_id: D4
+  note: Design principle defined in docs/taxonomy.md (D4).
+template_file: opt_subagent_isolation_v1.md

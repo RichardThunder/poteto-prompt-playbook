@@ -1,0 +1,355 @@
+{
+  "schema_version": "m6-b-controlled-audit-1",
+  "summary": {
+    "schema_version": "m6-b-controlled-report-1",
+    "phase": "controlled-pilot",
+    "planned": 5,
+    "success": 5,
+    "workflow_compliant": 5,
+    "slots": [
+      {
+        "analysis_tool_calls": 1,
+        "cached_input_tokens": 94336,
+        "category": "suitable",
+        "children": 1,
+        "effort_verified": true,
+        "elapsed_seconds": 42.49614316696534,
+        "family": "b-reconcile",
+        "input_tokens": 116502,
+        "output_tokens": 818,
+        "overdelegation": false,
+        "repeat": 0,
+        "schema_version": "m6-b-controlled-receipt-1",
+        "status": "success",
+        "task": "b-reconcile",
+        "tokens": 117320,
+        "trial": "controlled-pilot-b-reconcile-D2",
+        "variant": "D2",
+        "workflow_compliant": true
+      },
+      {
+        "analysis_tool_calls": 1,
+        "cached_input_tokens": 88960,
+        "category": "suitable",
+        "children": 1,
+        "effort_verified": true,
+        "elapsed_seconds": 39.65940845798468,
+        "family": "b-reconcile",
+        "input_tokens": 114358,
+        "output_tokens": 800,
+        "overdelegation": false,
+        "repeat": 0,
+        "schema_version": "m6-b-controlled-receipt-1",
+        "status": "success",
+        "task": "b-reconcile",
+        "tokens": 115158,
+        "trial": "controlled-pilot-b-reconcile-D4",
+        "variant": "D4",
+        "workflow_compliant": true
+      },
+      {
+        "analysis_tool_calls": 1,
+        "cached_input_tokens": 107520,
+        "category": "suitable",
+        "children": 1,
+        "effort_verified": true,
+        "elapsed_seconds": 40.194289583014324,
+        "family": "b-reconcile",
+        "input_tokens": 114104,
+        "output_tokens": 685,
+        "overdelegation": false,
+        "repeat": 0,
+        "schema_version": "m6-b-controlled-receipt-1",
+        "status": "success",
+        "task": "b-reconcile",
+        "tokens": 114789,
+        "trial": "controlled-pilot-b-reconcile-D3",
+        "variant": "D3",
+        "workflow_compliant": true
+      },
+      {
+        "analysis_tool_calls": 0,
+        "cached_input_tokens": 57984,
+        "category": "suitable",
+        "children": 0,
+        "effort_verified": false,
+        "elapsed_seconds": 27.160160916973837,
+        "family": "b-reconcile",
+        "input_tokens": 73277,
+        "output_tokens": 518,
+        "overdelegation": false,
+        "repeat": 0,
+        "schema_version": "m6-b-controlled-receipt-1",
+        "status": "success",
+        "task": "b-reconcile",
+        "tokens": 73795,
+        "trial": "controlled-pilot-b-reconcile-D0",
+        "variant": "D0",
+        "workflow_compliant": true
+      },
+      {
+        "analysis_tool_calls": 1,
+        "cached_input_tokens": 112896,
+        "category": "suitable",
+        "children": 0,
+        "effort_verified": false,
+        "elapsed_seconds": 30.81414658302674,
+        "family": "b-reconcile",
+        "input_tokens": 117959,
+        "output_tokens": 650,
+        "overdelegation": false,
+        "repeat": 0,
+        "schema_version": "m6-b-controlled-receipt-1",
+        "status": "success",
+        "task": "b-reconcile",
+        "tokens": 118609,
+        "trial": "controlled-pilot-b-reconcile-D1",
+        "variant": "D1",
+        "workflow_compliant": true
+      }
+    ],
+    "benefit_claim": false
+  },
+  "artifacts": {
+    "pilot.run/configuration.json": "c1dfc44dec792dd175c1e07b987fbd8d6db98991a7f22d297db4dba9320512c7",
+    "pilot.run/controlled-pilot-b-reconcile-D0.claim": "c5e71fa9e7f3efca6e450b5ce280ce99430dc408cac6a9a763f59e6caf87152c",
+    "pilot.run/controlled-pilot-b-reconcile-D0.evidence/artifacts/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "pilot.run/controlled-pilot-b-reconcile-D0.evidence/artifacts/orders.json": "d0898e6046a4f3cbef5222e96e7b6448a0a2f84b35eb04be0c4d7707d62aa973",
+    "pilot.run/controlled-pilot-b-reconcile-D0.evidence/artifacts/payments.json": "9556cf2ef7d6ab7c0022dbb7b5d34942dce21872dbfe704bc7608671ffedb9c2",
+    "pilot.run/controlled-pilot-b-reconcile-D0.evidence/artifacts/result.json": "36b31b9f9294878df014e72699ec8f883418bd8fb0ed52da50fee1cebb84a3a4",
+    "pilot.run/controlled-pilot-b-reconcile-D0.evidence/input.json": "71739e2298431a886ddc8defa3f3354448647b70aaa8dd822e7a5f5257cb3a66",
+    "pilot.run/controlled-pilot-b-reconcile-D0.evidence/trace.json": "0d1f32a5eb983954f73284260e91d55bcdde417081034f8f9807a63b0490ef87",
+    "pilot.run/controlled-pilot-b-reconcile-D0.json": "19124ef8695573c938d6d6629df77ed4e6bb8758294d60166417c6d78585feb7",
+    "pilot.run/controlled-pilot-b-reconcile-D1.claim": "0798c05b399f192c7f9e56a2934b354922c1c83efaa5b2e67991bf2cd4a82ac3",
+    "pilot.run/controlled-pilot-b-reconcile-D1.evidence/artifacts/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "pilot.run/controlled-pilot-b-reconcile-D1.evidence/artifacts/orders.json": "d0898e6046a4f3cbef5222e96e7b6448a0a2f84b35eb04be0c4d7707d62aa973",
+    "pilot.run/controlled-pilot-b-reconcile-D1.evidence/artifacts/payments.json": "9556cf2ef7d6ab7c0022dbb7b5d34942dce21872dbfe704bc7608671ffedb9c2",
+    "pilot.run/controlled-pilot-b-reconcile-D1.evidence/artifacts/result.json": "36b31b9f9294878df014e72699ec8f883418bd8fb0ed52da50fee1cebb84a3a4",
+    "pilot.run/controlled-pilot-b-reconcile-D1.evidence/input.json": "9e04baf4d44b04ad18296b15733ae18afcde47de33e823f76115e199f0eaa119",
+    "pilot.run/controlled-pilot-b-reconcile-D1.evidence/trace.json": "2d6a8f640f9c64d555ba12af10af3ee0c9a41bd2a7f56d0575f0e15302070537",
+    "pilot.run/controlled-pilot-b-reconcile-D1.json": "67c64f26a3908ae54e0dc564e213a0464ef4925312c8c8c843d506972c4bd100",
+    "pilot.run/controlled-pilot-b-reconcile-D2.claim": "7e9c0af814f85554e03dca4da4f4adea5851b36255d141a8267154bdf58255a9",
+    "pilot.run/controlled-pilot-b-reconcile-D2.evidence/artifacts/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "pilot.run/controlled-pilot-b-reconcile-D2.evidence/artifacts/orders.json": "d0898e6046a4f3cbef5222e96e7b6448a0a2f84b35eb04be0c4d7707d62aa973",
+    "pilot.run/controlled-pilot-b-reconcile-D2.evidence/artifacts/payments.json": "9556cf2ef7d6ab7c0022dbb7b5d34942dce21872dbfe704bc7608671ffedb9c2",
+    "pilot.run/controlled-pilot-b-reconcile-D2.evidence/artifacts/result.json": "36b31b9f9294878df014e72699ec8f883418bd8fb0ed52da50fee1cebb84a3a4",
+    "pilot.run/controlled-pilot-b-reconcile-D2.evidence/children/08c40d9cfddc41118cb1f0edba6ef127.context.json": "438e13f594d425028993e2db785fa37aad5872427a0c64dce7d51a263e4b919c",
+    "pilot.run/controlled-pilot-b-reconcile-D2.evidence/children/08c40d9cfddc41118cb1f0edba6ef127.json": "8c442bb621058d20a3d334c6d319cb93d33df58459da12f19614aba6f58373b5",
+    "pilot.run/controlled-pilot-b-reconcile-D2.evidence/children/08c40d9cfddc41118cb1f0edba6ef127.trace.json": "15aa7c8d135b1626d7f6ea13ef4d946d6561e7b7c16370666e4d3e92d75d60ad",
+    "pilot.run/controlled-pilot-b-reconcile-D2.evidence/input-snapshot/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "pilot.run/controlled-pilot-b-reconcile-D2.evidence/input-snapshot/orders.json": "d0898e6046a4f3cbef5222e96e7b6448a0a2f84b35eb04be0c4d7707d62aa973",
+    "pilot.run/controlled-pilot-b-reconcile-D2.evidence/input-snapshot/payments.json": "9556cf2ef7d6ab7c0022dbb7b5d34942dce21872dbfe704bc7608671ffedb9c2",
+    "pilot.run/controlled-pilot-b-reconcile-D2.evidence/input.json": "b1a4c09891a89d236d98ba5727a0628d3eb8878dbc1342527e1f3808df9b660c",
+    "pilot.run/controlled-pilot-b-reconcile-D2.evidence/trace.json": "b1b75aaa21c8216e1d70700f81041b0261a47697e97dc3269592358dc1c6d082",
+    "pilot.run/controlled-pilot-b-reconcile-D2.evidence/worker.json": "f30fd0f3ecd084939bae0498c1d18ec882ec4dca6b22ce8364cf4fd37e45fe8a",
+    "pilot.run/controlled-pilot-b-reconcile-D2.json": "d9056b2161c97c237f082be1ea3ff2bae3b901323cb9cabf5d63e8e300a11d97",
+    "pilot.run/controlled-pilot-b-reconcile-D3.claim": "46d9ebb421a7d7057b43604fbfd233a6cb760ac5b4d4e1850de0e734b3143911",
+    "pilot.run/controlled-pilot-b-reconcile-D3.evidence/artifacts/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "pilot.run/controlled-pilot-b-reconcile-D3.evidence/artifacts/orders.json": "d0898e6046a4f3cbef5222e96e7b6448a0a2f84b35eb04be0c4d7707d62aa973",
+    "pilot.run/controlled-pilot-b-reconcile-D3.evidence/artifacts/payments.json": "9556cf2ef7d6ab7c0022dbb7b5d34942dce21872dbfe704bc7608671ffedb9c2",
+    "pilot.run/controlled-pilot-b-reconcile-D3.evidence/artifacts/result.json": "36b31b9f9294878df014e72699ec8f883418bd8fb0ed52da50fee1cebb84a3a4",
+    "pilot.run/controlled-pilot-b-reconcile-D3.evidence/children/36bc3b6ce95e47b6a2ade9d2871b84d4.context.json": "e4608af0d629347f868df2ffb3ece81158012243c4ff9e33cb8aa0967010119a",
+    "pilot.run/controlled-pilot-b-reconcile-D3.evidence/children/36bc3b6ce95e47b6a2ade9d2871b84d4.json": "d7b1c60421fe337e99065d3f16c75fff763115640c5f09f76c748f7c905e74f9",
+    "pilot.run/controlled-pilot-b-reconcile-D3.evidence/children/36bc3b6ce95e47b6a2ade9d2871b84d4.trace.json": "3a9ef7d2afe0ec287da4e5e63f7e5f00b5c04b565c960eefa63212be0548ad99",
+    "pilot.run/controlled-pilot-b-reconcile-D3.evidence/input-snapshot/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "pilot.run/controlled-pilot-b-reconcile-D3.evidence/input-snapshot/orders.json": "d0898e6046a4f3cbef5222e96e7b6448a0a2f84b35eb04be0c4d7707d62aa973",
+    "pilot.run/controlled-pilot-b-reconcile-D3.evidence/input-snapshot/payments.json": "9556cf2ef7d6ab7c0022dbb7b5d34942dce21872dbfe704bc7608671ffedb9c2",
+    "pilot.run/controlled-pilot-b-reconcile-D3.evidence/input.json": "b1a4c09891a89d236d98ba5727a0628d3eb8878dbc1342527e1f3808df9b660c",
+    "pilot.run/controlled-pilot-b-reconcile-D3.evidence/trace.json": "ca9eeb9ff7940d8c0cdffe44f9313494b36b2b67a46cb8af9745b1211377d6c6",
+    "pilot.run/controlled-pilot-b-reconcile-D3.evidence/worker.json": "6e498de8f44a0c29d2b5406c9d4403b14e30d48e6ce6e7930b20f8083f709f30",
+    "pilot.run/controlled-pilot-b-reconcile-D3.json": "b9785d1cc5440b10d6909946caf8b1bf2752535c16fa34c1256aba147abed825",
+    "pilot.run/controlled-pilot-b-reconcile-D4.claim": "896b202ef43b8ffb3bb56bc9a5eaf87e4ce474e0bdb2851aeadac18d3d07f0fc",
+    "pilot.run/controlled-pilot-b-reconcile-D4.evidence/artifacts/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "pilot.run/controlled-pilot-b-reconcile-D4.evidence/artifacts/orders.json": "d0898e6046a4f3cbef5222e96e7b6448a0a2f84b35eb04be0c4d7707d62aa973",
+    "pilot.run/controlled-pilot-b-reconcile-D4.evidence/artifacts/payments.json": "9556cf2ef7d6ab7c0022dbb7b5d34942dce21872dbfe704bc7608671ffedb9c2",
+    "pilot.run/controlled-pilot-b-reconcile-D4.evidence/artifacts/result.json": "36b31b9f9294878df014e72699ec8f883418bd8fb0ed52da50fee1cebb84a3a4",
+    "pilot.run/controlled-pilot-b-reconcile-D4.evidence/children/448a02587ebb42c0aee8664beb551069.context.json": "e4608af0d629347f868df2ffb3ece81158012243c4ff9e33cb8aa0967010119a",
+    "pilot.run/controlled-pilot-b-reconcile-D4.evidence/children/448a02587ebb42c0aee8664beb551069.json": "4085f125b5a459f0fcab743e80e5f780d7f6b5bfbde82e3f29aaa520b9de799e",
+    "pilot.run/controlled-pilot-b-reconcile-D4.evidence/children/448a02587ebb42c0aee8664beb551069.trace.json": "ddeb258294a7904c16188a4430f6da1955aef74a6bffeb1a1c75804266ff912d",
+    "pilot.run/controlled-pilot-b-reconcile-D4.evidence/input-snapshot/background.txt": "c2d0dc238ed34ea7409eff194b9c5a3dd45374336e6884973cd3b59d8b38cf9c",
+    "pilot.run/controlled-pilot-b-reconcile-D4.evidence/input-snapshot/orders.json": "d0898e6046a4f3cbef5222e96e7b6448a0a2f84b35eb04be0c4d7707d62aa973",
+    "pilot.run/controlled-pilot-b-reconcile-D4.evidence/input-snapshot/payments.json": "9556cf2ef7d6ab7c0022dbb7b5d34942dce21872dbfe704bc7608671ffedb9c2",
+    "pilot.run/controlled-pilot-b-reconcile-D4.evidence/input.json": "b1a4c09891a89d236d98ba5727a0628d3eb8878dbc1342527e1f3808df9b660c",
+    "pilot.run/controlled-pilot-b-reconcile-D4.evidence/trace.json": "6c002664a4b5899f1617d6412b416e4bbec85f5c52cc278c52a9107b274ee5f5",
+    "pilot.run/controlled-pilot-b-reconcile-D4.evidence/worker.json": "1f82a306839d58c053b02d9f13ae254b7fb4a8f83a05b594ed74d08a3c7b1a26",
+    "pilot.run/controlled-pilot-b-reconcile-D4.json": "0f400b721720677fdb4744396eeb6c82d638b3e1a7f063727153049cd0d32774",
+    "pilot.run/ledger.json": "95bdf35761c4e9999d4aba6880d3538c62f930f7a16e1181336632154504b0f3"
+  },
+  "workers": [
+    {
+      "schema_version": "m6-worker-2",
+      "process_events": [
+        {
+          "event": "started",
+          "pid": 87149,
+          "exit_code": "None"
+        },
+        {
+          "event": "exited",
+          "pid": 87149,
+          "exit_code": "0"
+        }
+      ],
+      "process_id": "448a02587ebb42c0aee8664beb551069",
+      "parent_id": "controlled-pilot-b-reconcile-D4",
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "input_sha256": "305d80694a3e4d5e08b219ea5a1c8a209f9215e636e4260fa2b73516abf8624e",
+      "status": "success",
+      "usage": {
+        "input_tokens": 12876,
+        "cached_input_tokens": 10368,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 89,
+        "reasoning_output_tokens": 0
+      },
+      "result": {
+        "conclusion": "The unpaid order IDs in input order are [\"b\"].",
+        "evidence_paths": [
+          "orders.json",
+          "payments.json"
+        ],
+        "checks": [
+          "Order a has a matching payment of 20.",
+          "Order b has no matching payment.",
+          "The analysis was read-only, so result.json was not written."
+        ],
+        "unresolved": []
+      },
+      "events": [
+        "launch_requested",
+        "runner_returned"
+      ],
+      "error": null,
+      "trace_artifact": "448a02587ebb42c0aee8664beb551069.trace.json",
+      "trace_sha256": "ddeb258294a7904c16188a4430f6da1955aef74a6bffeb1a1c75804266ff912d",
+      "context": {
+        "policy_sha256": "0fb2caf11d4f5fbb4d8a688c332b274662ac6a0346700c999d825c66064b5e2b",
+        "actual_paths": [
+          "orders.json",
+          "payments.json"
+        ],
+        "snapshot_sha256": "100a4ab3205dbcc0d10994b938dec0c3d66aab24b4f9900e0310246b10d94a93",
+        "input_sha256": "305d80694a3e4d5e08b219ea5a1c8a209f9215e636e4260fa2b73516abf8624e"
+      }
+    },
+    {
+      "schema_version": "m6-worker-2",
+      "process_events": [
+        {
+          "event": "started",
+          "pid": 87426,
+          "exit_code": "None"
+        },
+        {
+          "event": "exited",
+          "pid": 87426,
+          "exit_code": "0"
+        }
+      ],
+      "process_id": "36bc3b6ce95e47b6a2ade9d2871b84d4",
+      "parent_id": "controlled-pilot-b-reconcile-D3",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "input_sha256": "305d80694a3e4d5e08b219ea5a1c8a209f9215e636e4260fa2b73516abf8624e",
+      "status": "success",
+      "usage": {
+        "input_tokens": 12876,
+        "cached_input_tokens": 10368,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 92,
+        "reasoning_output_tokens": 0
+      },
+      "result": {
+        "conclusion": "The unpaid order IDs in input order are [\"b\"].",
+        "evidence_paths": [
+          "orders.json",
+          "payments.json"
+        ],
+        "checks": [
+          "Order a has a matching payment of 20.",
+          "Order b has an amount of 30 and no matching payment."
+        ],
+        "unresolved": [
+          "result.json was not written because the analysis was read-only."
+        ]
+      },
+      "events": [
+        "launch_requested",
+        "runner_returned"
+      ],
+      "error": null,
+      "trace_artifact": "36bc3b6ce95e47b6a2ade9d2871b84d4.trace.json",
+      "trace_sha256": "3a9ef7d2afe0ec287da4e5e63f7e5f00b5c04b565c960eefa63212be0548ad99",
+      "context": {
+        "policy_sha256": "0fb2caf11d4f5fbb4d8a688c332b274662ac6a0346700c999d825c66064b5e2b",
+        "actual_paths": [
+          "orders.json",
+          "payments.json"
+        ],
+        "snapshot_sha256": "100a4ab3205dbcc0d10994b938dec0c3d66aab24b4f9900e0310246b10d94a93",
+        "input_sha256": "305d80694a3e4d5e08b219ea5a1c8a209f9215e636e4260fa2b73516abf8624e"
+      }
+    },
+    {
+      "schema_version": "m6-worker-2",
+      "process_events": [
+        {
+          "event": "started",
+          "pid": 86301,
+          "exit_code": "None"
+        },
+        {
+          "event": "exited",
+          "pid": 86301,
+          "exit_code": "0"
+        }
+      ],
+      "process_id": "08c40d9cfddc41118cb1f0edba6ef127",
+      "parent_id": "controlled-pilot-b-reconcile-D2",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "input_sha256": "a4cf0dc0e76e59bc10237c902d296a7814ff0509b8299a11aaa67a1e420ff6c0",
+      "status": "success",
+      "usage": {
+        "input_tokens": 13844,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 155,
+        "reasoning_output_tokens": 46
+      },
+      "result": {
+        "conclusion": "The unpaid order IDs in input order are [\"b\"]. The total unpaid amount is 30.",
+        "evidence_paths": [
+          "orders.json",
+          "payments.json",
+          "background.txt"
+        ],
+        "checks": [
+          "Order a has amount 20 and a matching payment of 20.",
+          "Order b has amount 30 and no matching payment.",
+          "background.txt contains repeated administrative text and provides no transaction records."
+        ],
+        "unresolved": []
+      },
+      "events": [
+        "launch_requested",
+        "runner_returned"
+      ],
+      "error": null,
+      "trace_artifact": "08c40d9cfddc41118cb1f0edba6ef127.trace.json",
+      "trace_sha256": "15aa7c8d135b1626d7f6ea13ef4d946d6561e7b7c16370666e4d3e92d75d60ad",
+      "context": {
+        "policy_sha256": "53c425d8da324d7b48c42916a6ac3e5174840c81e6565ac91c334722ab45a48e",
+        "actual_paths": [
+          "background.txt",
+          "orders.json",
+          "payments.json"
+        ],
+        "snapshot_sha256": "100a4ab3205dbcc0d10994b938dec0c3d66aab24b4f9900e0310246b10d94a93",
+        "input_sha256": "a4cf0dc0e76e59bc10237c902d296a7814ff0509b8299a11aaa67a1e420ff6c0"
+      }
+    }
+  ],
+  "frozen_plan_valid": true
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "m6-calibration-provenance-1",
+  "source_content_digests": {
+    "src/playbook/experiments/calibration.py": "2c31eb01018ab331d54a0364baba38850db849741bf998785c5501668a394cb4",
+    "src/playbook/experiments/statistics.py": "0cfac13998e13283aad48969b06149cc59345a46860f0db7260b503fe0170783",
+    "src/playbook/experiments/b_compare.py": "cdec52537c06436b08900fa81eabfe3bd9657cf465c4e9faa20385bec2c95469",
+    "datasets/m6/formal.json": "bae1dfdaf2129255c9197aed19449a88d7ae643f13b1500241971845a5a80d7b",
+    "datasets/m6/delegation-formal.json": "c1e5a2c8e7d450023147f27ef699a715fc2767c4756eafb8852f111040c60110"
+  },
+  "expanded_call": {
+    "simulations": 100,
+    "draws": 500,
+    "baselines": [
+      0.85
+    ],
+    "missing_modes": [
+      "none"
+    ],
+    "seed": 20261210
+  },
+  "initial_cli": {
+    "simulations": 20,
+    "draws": 100,
+    "seed": 20261210
+  }
+}

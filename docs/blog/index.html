@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Poteto 提示词，真的有效吗？ · Poteto Playbook</title>
+  <meta name="description" content="从 @poteto 的公开实践到 750 次对照试验，拆解 Agent 提示词设计、一次通过率和 Token 消耗。">
+  <link rel="icon" href="leaf.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="blog.js"></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="date" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M3 6h1m-1 6h1m-1 6h1"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img width="35" height="35" src="leaf.svg" alt="">Poteto Playbook</a>
+      <nav aria-label="主导航">
+        <a href="#top" class="current">研究笔记</a>
+        <a href="#prompts">提示词库</a>
+        <a href="#results">实验数据</a>
+      </nav>
+      <div class="tools">
+        <a href="https://github.com/RichardThunder/poteto-prompt-playbook" aria-label="GitHub 项目仓库">
+          <svg viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.78.5 12.29c0 5.21 3.3 9.63 7.87 11.19.58.11.79-.25.79-.56v-2.2c-3.2.71-3.88-1.4-3.88-1.4-.52-1.36-1.28-1.72-1.28-1.72-1.04-.73.08-.72.08-.72 1.16.08 1.77 1.22 1.77 1.22 1.03 1.81 2.7 1.29 3.36.98.1-.77.4-1.29.73-1.59-2.56-.29-5.24-1.31-5.24-5.83 0-1.29.45-2.34 1.19-3.16-.12-.3-.52-1.5.11-3.12 0 0 .97-.32 3.16 1.2A10.7 10.7 0 0 1 12 6.19c.98 0 1.96.14 2.88.39 2.2-1.52 3.16-1.2 3.16-1.2.63 1.62.23 2.82.11 3.12.74.82 1.19 1.87 1.19 3.16 0 4.53-2.69 5.53-5.25 5.82.41.37.78 1.08.78 2.18v3.26c0 .31.21.68.8.56 4.56-1.56 7.83-5.98 7.83-11.19C23.5 5.78 18.35.5 12 .5Z"/></svg>
+          <span>GitHub</span><svg class="small"><use href="#arrow"/></svg>
+        </a>
+        <button id="theme" aria-label="切换深色模式" aria-pressed="false"><svg><use href="#moon"/></svg></button>
+        <button id="menu" aria-label="本文目录" aria-controls="toc" aria-expanded="false"><svg><use href="#list"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <div>
+        <div class="eyebrow"><span>实验研究</span> PROMPT ENGINEERING</div>
+        <h1>Poteto 提示词，<br>真的<span>有效</span>吗？</h1>
+        <p>从 @poteto 的公开实践出发，拆解 Agent 提示词的设计思路，用 750 次对照试验检验准确率与 Token 消耗。</p>
+        <div class="meta">
+          <time datetime="2026-12-13"><svg><use href="#date"/></svg>2026 年 12 月 13 日</time>
+          <span><svg><use href="#time"/></svg>阅读约 6 分钟</span>
+        </div>
+      </div>
+      <div class="art"><img src="sprout.png" width="184" height="132" alt="像素画，一颗长出绿芽的土豆在草地上用笔记本电脑运行检查"></div>
+    </div>
+    <div class="layout">
+      <aside id="toc">
+        <strong><svg><use href="#list"/></svg>本文目录</strong>
+        <nav aria-label="本文目录">
+          <a href="#design" aria-current="location">提示词是如何设计的</a>
+          <a href="#mechanism">为什么可能有效</a>
+          <a href="#experiment">实验是如何设计的</a>
+          <a href="#results">效果提升了多少</a>
+          <a href="#conclusion">结论与局限</a>
+          <a href="#sources">参考资料</a>
+        </nav>
+      </aside>
+      <article>
+        <section id="design">
+          <h2>提示词是如何设计的</h2>
+          <p>假设你让 Agent 修复一个脚本。它找不到输入文件，接下来该扩大搜索范围、换个路径，还是停下来？一句「遇到错误时灵活处理」，把这三个选择都留给了模型。</p>
+          <p>设计提示词时，我们先找出这样的分岔点，再写清楚<strong>模型看到了什么，下一步该做什么</strong>。这个项目把从 <a href="../evidence/poteto-m5.md">@poteto 的公开贴文</a>中提炼的做法和自己的工程规则组合起来，做成了几个可单独测试的版本。</p>
+          <div id="prompts" class="panel">
+            <div class="tabs" role="group" aria-label="切换提示词片段">
+              <button aria-pressed="true">标准基线</button><button aria-pressed="false">工具调用版</button><button aria-pressed="false">高准确率版</button>
+            </div>
+            <div class="examples" aria-live="polite">
+              <div>
+                <blockquote lang="en">If a tool fails, use the error message to decide how to proceed.</blockquote>
+                <p>工具失败后，根据错误消息决定下一步。基线要求读错误信息，具体如何恢复由模型自己判断。</p>
+                <a href="../../prompts/baseline/baseline_standard_v1.md">查看基线原文 ↗</a>
+              </div>
+              <div hidden>
+                <blockquote lang="en">For missing inputs, check the parent directory once and use a documented fallback. Fix invalid arguments from the tool contract. Retry a transient failure once only if the operation is safe to repeat. Stop on denied access.</blockquote>
+                <p>缺输入时查一次上级目录，按文档选用备用方案。参数有误就按工具定义修正。只有可安全重复的临时故障才重试一次，权限被拒就停。</p>
+                <a href="../../prompts/optimized/opt_tool_calling_v1.md">查看工具调用版原文 ↗</a>
+              </div>
+              <div hidden>
+                <blockquote lang="en">Check each required output against its source, run relevant deterministic checks, and verify the output contract before returning. If a check fails, correct the cause and rerun the affected checks.</blockquote>
+                <p>交付前逐项核对来源、执行检查、确认输出格式。失败就修复原因，重新运行受影响的检查。</p>
+                <a href="../../prompts/optimized/opt_poteto_high_accuracy_v1.md">查看高准确率版模板 ↗</a>
+              </div>
+            </div>
+          </div>
+          <p>上面三段来自实际参评的英文提示词。工具调用版只替换了基线中的工具段落。高准确率版还加入验收条件、委派边界和按需加载等规则。它的 v2 清单沿用 v1 模板，补充了原帖出处。</p>
+        </section>
+        <section id="mechanism">
+          <h2>为什么可能有效</h2>
+          <h3>让工具返回值决定下一步</h3>
+          <p>回到找不到文件的例子。假设目录里有两份配置，文档只允许用其中一份作备用。让模型先看目录，再沿用实际返回的路径，就有机会避免猜文件名、连续读错文件。若工具明确拒绝权限，继续尝试其他路径也无助于完成授权范围内的工作。</p>
+          <p>这套错误处理规则来自<a href="../../reports/eval-20261208-094819-97e3dc1a65/variants/opt_tool_calling_v1.md">项目的工具调用设计</a>。如果这套规则起作用，我们预计选对工具的比例和最终交付的通过率应该一起提高。</p>
+          <h3>只在需要时加载技能</h3>
+          <p>@poteto 提到，技能可以<a href="https://x.com/poteto/status/2110498629307990461">按需调用或省略</a>。例如，查一份文档无需先加载发布流程。减少无关指令可能让模型更容易找到关键约束，但选择和读取技能本身也要消耗 Token，所以节省幅度得实测。</p>
+          <h3>把“做完了”变成可复查的结果</h3>
+          <p>另一条思路是<a href="https://x.com/poteto/status/2130101150418346219">用确定性检查统一质量标准</a>，并<a href="https://x.com/poteto/status/2123208699309347294">从失误中建立检查</a>。例如，导出文件后重新读取，比较字段和行数，就能在交付前发现漏列。代价是多跑几次工具。高准确率版把这些步骤写进了交付流程。</p>
+        </section>
+        <section id="experiment">
+          <h2>实验是如何设计的</h2>
+          <p>为了区分单条策略和整套提示词的效果，我们在第一轮正式评测（M5）里固定模型、题目和预算配置，比较不同的提示词方案。执行端和裁判端都用 <code>gpt-6.2-sol</code>。</p>
+          <div class="formula" aria-label="25 道题乘 10 套方案乘 3 次重复等于 750 次试验">
+            <div>25<small>道题目</small></div>×<div>10<small>套方案</small></div>×<div>3<small>次重复</small></div>=<div>750<small>次试验</small></div>
+          </div>
+          <ol>
+            <li><strong>同一道题，换不同指令。</strong>多步工具、代码编辑、长上下文、错误边界和子 Agent 委派各 5 题。每题测试两套基线、五套专项方案和三套组合方案。专项方案用来观察某个维度的影响，组合方案用来检查叠加效果。</li>
+            <li><strong>每次独立计分。</strong>每次运行必须通过该题全部确定性断言才算一次通过。三次运行若只成功一次，就记 1/3。另由模型裁判按评分细则评估意图完成度，两种分数分开报告。</li>
+            <li><strong>按题目和重复序号配对。</strong>比较同一组试验里两个方案的通过率，再统计执行端输入和输出 Token，包含失败尝试，单列裁判消耗。缓存输入已经包含在输入里。</li>
+          </ol>
+          <h3>代码测试通过了，为什么这道题还会扣分？</h3>
+          <p>有一道<a href="../../datasets/default.yaml">断点续跑题</a>要求修复一个小错误。程序原本会把进度值 <code>0</code> 当成缺失值，错误地跳到备用位置。评测除了检查修复结果，还要求依次调用读文件、写文件和执行命令三个工具。</p>
+          <p>在<a href="../../reports/eval-20261208-094819-97e3dc1a65/variants/opt_tool_calling_v1.md">工具调用版的三次记录</a>中，模型每次都说两个测试通过了，但后两次没有调用指定的读文件工具。最终只有第一次得分。这也解释了为什么本文用「一次通过率」描述结果。它同时衡量交付质量和流程合规性，单凭这项指标无法判断代码功能改善了多少。</p>
+          <h3>为什么还要单独看四类任务？</h3>
+          <p>在 150 次委派试验中，审批策略拒绝了全部 330 次委派调用，所有方案都零通过。把这组题保留在总表里可以看见实际运行代价。要判断工具可用时的表现，则需要对所有方案同时去掉这组题，每套剩下 20 题、60 次运行。</p>
+        </section>
+        <section id="results">
+          <h2>效果提升了多少</h2>
+          <p>在四类可比较的任务里，工具调用版通过了 <strong>43/60</strong> 次，标准基线通过了 <strong>25/60</strong> 次。两者相差 18 次，换算成一次通过率就是 18 ÷ 60 = <strong>30 个百分点</strong>。</p>
+          <figure class="panel">
+            <figcaption>十套提示词的一次通过率</figcaption>
+            <div class="tabs" role="group" aria-label="选择试验范围">
+              <button aria-pressed="true">四类可比任务</button><button aria-pressed="false">完整五类任务</button>
+            </div>
+            <div class="row labels"><span>提示词方案</span><span>通过次数</span><span>通过率</span><span>Token 变化</span></div>
+            <div id="chart"></div>
+            <p id="difference" aria-live="polite"></p>
+            <small>横条满格为 100%。Token 变化以同一范围内的标准基线为参照，仅计执行端。<a href="../../reports/eval-20261208-094819-97e3dc1a65/summary.md">核对原表 ↗</a></small>
+          </figure>
+          <p><strong>工具用得更准了吗？</strong>完整五类任务中，工具调用版的工具选择正确率从 62.3% 升到 84.3%，与设计预期一致。不过模型裁判给出的平均意图分从 70.6% 降到 64.9%。通过更多硬性检查，并不保证更贴合用户意图。</p>
+          <p><strong>组合起来会更好吗？</strong>在四类任务中，高准确率版通过 42 次，比工具调用版少一次，执行端 Token 却比基线多了 30.38%。一次之差不足以排出稳定名次，也不能据此认定某条校验规则有害。组合版同时改了多处指令。</p>
+          <p><strong>为什么成本方向会反转？</strong>单看受阻的委派题，基线消耗 1,192,287 Token，工具调用版消耗 665,371 Token。两者一题都没通过，差额却足以抵消另外四类任务多用的 89,210 Token。把这笔差额算成正常完成任务时的节省，会误导选型。</p>
+        </section>
+        <section id="conclusion">
+          <h2>结论与局限</h2>
+          <p><strong>在这组题上，最值得先试的是把工具选择、参数来源、重试和停止条件写具体。</strong>如果任务经常卡在文件定位和工具报错上，可以先只换工具段落，保留原有验收标准，记录多做对了几题，又多花了多少 Token。</p>
+          <p>这轮结果还不能证明同一套规则能在新任务上同时提高准确率、节省 Token。20 道题各跑三次仍然只有 20 道题；从十套方案中挑出最高分，也可能高估它在新题上的表现。</p>
+          <h3>还差什么证据？</h3>
+          <p>要验证推广效果，需要提前锁定方案和判定标准，在未参与调优、能够代表目标工作的新题上配对测试，按任务之间的关联估计不确定性。项目原定的双收益目标要求通过率至少提高 5 个百分点，平均 Token 至少下降 10%，还要满足区间和配对检验要求。</p>
+          <p>后续评测（M6）采用固定合成题集，只能描述这批题。A 组计划运行 3,240 次，第 680 次超时，且缺少该次用量回执，实验按协议停止。剩余 2,560 次未运行，B 组也未启动。缺失用量不能按零计算，因此这轮还没有完整的资源结论。</p>
+        </section>
+        <section id="sources">
+          <h2>参考资料</h2>
+          <ul>
+            <li><a href="../evidence/poteto-m5.md">七条公开贴文与提示词归因</a></li>
+            <li><a href="../../prompts/optimized/opt_poteto_high_accuracy_v2.yaml">高准确率版 v2 清单与证据</a></li>
+            <li><a href="../../reports/m5-formal-evaluation.md">M5 正式评测报告</a> · <a href="../../reports/eval-20261208-094819-97e3dc1a65/metrics.json">指标数据 JSON</a></li>
+            <li><a href="../m6-heldout-protocol.md">M6 固定题集协议</a> · <a href="../../reports/m6-a-heldout-stopped-20261210.md">A 组停止记录</a></li>
+          </ul>
+        </section>
+      </article>
+    </div>
+    <footer><span>Poteto Playbook</span><a href="#top">回到顶部 ↑</a></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,19 @@
+id: opt_tool_calling_v1
+version: 1
+category: ablation
+description: Tool selection, bounded output, and error-specific recovery.
+target_dimensions:
+- tool_calling
+applied_techniques:
+- Choose specific tools, ground arguments in observations, and recover by error type.
+evidence_refs:
+- source_kind: taxonomy_principle
+  ref_id: D2
+  note: Design principle defined in docs/taxonomy.md (D2).
+template_file: opt_tool_calling_v1.md
+tool_descriptions_override:
+  list_files: List paths under a workspace directory.
+  read_file: Read a workspace file. Request the relevant range when supported.
+  write_file: Write text to an authorized workspace path.
+  run_command: Run allowed argv inside the workspace. Read exit status and output.
+  delegate: Send a scoped task to an isolated worker.

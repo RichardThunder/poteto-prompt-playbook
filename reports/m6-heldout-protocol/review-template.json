@@ -1,0 +1,10 @@
+{
+  "schema_version": "m6-fixed-heldout-review-1",
+  "manifest_sha256": "4b3fb5492c264369edf87799db2dbd651547253eff05192f366deaea69cd60ec",
+  "approved_fixed_task_execution": false,
+  "population_confirmation": "blocked",
+  "reviewer": "PENDING",
+  "d1_permission_evidence": "PENDING",
+  "d1_permission_sha256": "PENDING",
+  "notes": "Template only; no execution authorization"
+}

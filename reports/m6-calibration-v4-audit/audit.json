@@ -1,0 +1,2137 @@
+{
+  "seed": 8293011,
+  "n": 2401,
+  "unchanged_method": true,
+  "nominal_endpoint_tail": 0.003125,
+  "t_critical": {
+    "20": 3.073752003838371,
+    "40": 2.890780195196913,
+    "80": 2.809589721530288
+  },
+  "cells": [
+    {
+      "copies": 1,
+      "baseline": 0.65,
+      "scenario": "null",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        14,
+        12,
+        15,
+        17
+      ],
+      "accuracy_lower_miss": [
+        10,
+        6,
+        7,
+        4
+      ],
+      "accuracy_upper_miss": [
+        4,
+        6,
+        8,
+        13
+      ],
+      "resource_miss": [
+        7,
+        16,
+        14,
+        24
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2292,
+      "mc95": [
+        0.9455242540295813,
+        0.9622278940353134
+      ]
+    },
+    {
+      "copies": 1,
+      "baseline": 0.65,
+      "scenario": "partial",
+      "truth": [
+        0.15000000000000002,
+        0.0,
+        0.15000000000000002,
+        0.0
+      ],
+      "integrated": [
+        0.14999999996271662,
+        0.0,
+        0.1499999999626973,
+        0.0
+      ],
+      "max_oracle_error": 3.730271647128802e-11,
+      "accuracy_miss": [
+        16,
+        20,
+        11,
+        10
+      ],
+      "accuracy_lower_miss": [
+        8,
+        6,
+        5,
+        5
+      ],
+      "accuracy_upper_miss": [
+        8,
+        14,
+        6,
+        5
+      ],
+      "resource_miss": [
+        13,
+        23,
+        14,
+        20
+      ],
+      "power": [
+        2174,
+        0,
+        2196,
+        0
+      ],
+      "dual_eligible": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "coverage": 2282,
+      "mc95": [
+        0.9410135147364587,
+        0.9584220767726421
+      ]
+    },
+    {
+      "copies": 1,
+      "baseline": 0.65,
+      "scenario": "boundary",
+      "truth": [
+        0.050000000000000044,
+        0.050000000000000044,
+        0.050000000000000044,
+        0.0499987640380859
+      ],
+      "integrated": [
+        0.04999999996270987,
+        0.049999999962720976,
+        0.04999999996273474,
+        0.049998784736784874
+      ],
+      "max_oracle_error": 2.0698698977028585e-08,
+      "accuracy_miss": [
+        16,
+        20,
+        13,
+        21
+      ],
+      "accuracy_lower_miss": [
+        9,
+        11,
+        5,
+        5
+      ],
+      "accuracy_upper_miss": [
+        7,
+        9,
+        8,
+        16
+      ],
+      "resource_miss": [
+        9,
+        12,
+        9,
+        14
+      ],
+      "power": [
+        104,
+        109,
+        142,
+        134
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2291,
+      "mc95": [
+        0.9450723651682458,
+        0.9618481272410695
+      ]
+    },
+    {
+      "copies": 1,
+      "baseline": 0.65,
+      "scenario": "strong",
+      "truth": [
+        0.15000000000000002,
+        0.15000000000000002,
+        0.1418782552083333,
+        0.05619544982910152
+      ],
+      "integrated": [
+        0.14999999996271662,
+        0.14999999996272217,
+        0.14187824102285895,
+        0.05619547225819366
+      ],
+      "max_oracle_error": 2.2429092139120144e-08,
+      "accuracy_miss": [
+        15,
+        11,
+        12,
+        46
+      ],
+      "accuracy_lower_miss": [
+        6,
+        3,
+        2,
+        0
+      ],
+      "accuracy_upper_miss": [
+        9,
+        8,
+        10,
+        46
+      ],
+      "resource_miss": [
+        9,
+        12,
+        9,
+        14
+      ],
+      "power": [
+        2215,
+        2200,
+        2360,
+        1051
+      ],
+      "dual_eligible": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "coverage": 2278,
+      "mc95": [
+        0.9392140285785261,
+        0.9568949403082573
+      ]
+    },
+    {
+      "copies": 1,
+      "baseline": 0.85,
+      "scenario": "null",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        8,
+        10,
+        10,
+        10
+      ],
+      "accuracy_lower_miss": [
+        5,
+        6,
+        2,
+        4
+      ],
+      "accuracy_upper_miss": [
+        3,
+        4,
+        8,
+        6
+      ],
+      "resource_miss": [
+        7,
+        16,
+        14,
+        24
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2309,
+      "mc95": [
+        0.9532376068538637,
+        0.9686526873558805
+      ]
+    },
+    {
+      "copies": 1,
+      "baseline": 0.85,
+      "scenario": "partial",
+      "truth": [
+        0.12552083333333341,
+        0.0,
+        0.12552083333333341,
+        0.0
+      ],
+      "integrated": [
+        0.1255208334245439,
+        0.0,
+        0.1255208333512794,
+        0.0
+      ],
+      "max_oracle_error": 9.12104836103822e-11,
+      "accuracy_miss": [
+        17,
+        10,
+        23,
+        0
+      ],
+      "accuracy_lower_miss": [
+        2,
+        4,
+        2,
+        0
+      ],
+      "accuracy_upper_miss": [
+        15,
+        6,
+        21,
+        0
+      ],
+      "resource_miss": [
+        13,
+        23,
+        14,
+        20
+      ],
+      "power": [
+        2377,
+        0,
+        2381,
+        0
+      ],
+      "dual_eligible": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "coverage": 2289,
+      "mc95": [
+        0.9441691467008847,
+        0.9610880343972718
+      ]
+    },
+    {
+      "copies": 1,
+      "baseline": 0.85,
+      "scenario": "boundary",
+      "truth": [
+        0.049186197916666674,
+        0.049186197916666674,
+        0.042692057291666696,
+        0.03048022460937494
+      ],
+      "integrated": [
+        0.04918619606801744,
+        0.04918619789411616,
+        0.04269204309149255,
+        0.03048016279785082
+      ],
+      "max_oracle_error": 6.181152412132462e-08,
+      "accuracy_miss": [
+        15,
+        13,
+        13,
+        35
+      ],
+      "accuracy_lower_miss": [
+        4,
+        4,
+        3,
+        0
+      ],
+      "accuracy_upper_miss": [
+        11,
+        9,
+        10,
+        35
+      ],
+      "resource_miss": [
+        9,
+        12,
+        9,
+        14
+      ],
+      "power": [
+        190,
+        214,
+        226,
+        71
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2288,
+      "mc95": [
+        0.9437178123836022,
+        0.9607077130589748
+      ]
+    },
+    {
+      "copies": 1,
+      "baseline": 0.85,
+      "scenario": "strong",
+      "truth": [
+        0.12552083333333341,
+        0.12552083333333341,
+        0.0244270833333331,
+        5.208333333306392e-05
+      ],
+      "integrated": [
+        0.1255208334245439,
+        0.12552083329835217,
+        0.0244270861560284,
+        5.208062011552439e-05
+      ],
+      "max_oracle_error": 2.8226952997201238e-09,
+      "accuracy_miss": [
+        17,
+        16,
+        67,
+        0
+      ],
+      "accuracy_lower_miss": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "accuracy_upper_miss": [
+        16,
+        15,
+        66,
+        0
+      ],
+      "resource_miss": [
+        9,
+        12,
+        9,
+        14
+      ],
+      "power": [
+        2385,
+        2386,
+        24,
+        0
+      ],
+      "dual_eligible": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "coverage": 2266,
+      "mc95": [
+        0.9338304832254414,
+        0.9522986177943893
+      ]
+    },
+    {
+      "copies": 1,
+      "baseline": 1,
+      "scenario": "null",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_lower_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_upper_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "resource_miss": [
+        7,
+        16,
+        14,
+        24
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2345,
+      "mc95": [
+        0.9698348481291846,
+        0.9819950496814173
+      ]
+    },
+    {
+      "copies": 1,
+      "baseline": 1,
+      "scenario": "partial",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_lower_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_upper_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "resource_miss": [
+        13,
+        23,
+        14,
+        20
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2335,
+      "mc95": [
+        0.9651784880949023,
+        0.9783348531599058
+      ]
+    },
+    {
+      "copies": 1,
+      "baseline": 1,
+      "scenario": "boundary",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_lower_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_upper_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "resource_miss": [
+        9,
+        12,
+        9,
+        14
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2359,
+      "mc95": [
+        0.9764405147995745,
+        0.9870325621891385
+      ]
+    },
+    {
+      "copies": 1,
+      "baseline": 1,
+      "scenario": "strong",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_lower_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_upper_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "resource_miss": [
+        9,
+        12,
+        9,
+        14
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2359,
+      "mc95": [
+        0.9764405147995745,
+        0.9870325621891385
+      ]
+    },
+    {
+      "copies": 2,
+      "baseline": 0.65,
+      "scenario": "null",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        15,
+        10,
+        19,
+        18
+      ],
+      "accuracy_lower_miss": [
+        7,
+        3,
+        12,
+        7
+      ],
+      "accuracy_upper_miss": [
+        8,
+        7,
+        7,
+        11
+      ],
+      "resource_miss": [
+        19,
+        15,
+        10,
+        15
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2290,
+      "mc95": [
+        0.9446206635192552,
+        0.9614681732344806
+      ]
+    },
+    {
+      "copies": 2,
+      "baseline": 0.65,
+      "scenario": "partial",
+      "truth": [
+        0.15000000000000002,
+        0.0,
+        0.15000000000000002,
+        0.0
+      ],
+      "integrated": [
+        0.14999999996271662,
+        0.0,
+        0.1499999999626973,
+        0.0
+      ],
+      "max_oracle_error": 3.730271647128802e-11,
+      "accuracy_miss": [
+        15,
+        16,
+        21,
+        16
+      ],
+      "accuracy_lower_miss": [
+        12,
+        8,
+        8,
+        10
+      ],
+      "accuracy_upper_miss": [
+        3,
+        8,
+        13,
+        6
+      ],
+      "resource_miss": [
+        23,
+        20,
+        16,
+        10
+      ],
+      "power": [
+        2401,
+        0,
+        2401,
+        0
+      ],
+      "dual_eligible": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "coverage": 2270,
+      "mc95": [
+        0.9356226212869215,
+        0.9538331023552268
+      ]
+    },
+    {
+      "copies": 2,
+      "baseline": 0.65,
+      "scenario": "boundary",
+      "truth": [
+        0.050000000000000044,
+        0.050000000000000044,
+        0.050000000000000044,
+        0.0499987640380859
+      ],
+      "integrated": [
+        0.04999999996270987,
+        0.049999999962720976,
+        0.04999999996273474,
+        0.049998784736784874
+      ],
+      "max_oracle_error": 2.0698698977028585e-08,
+      "accuracy_miss": [
+        13,
+        11,
+        13,
+        13
+      ],
+      "accuracy_lower_miss": [
+        7,
+        6,
+        5,
+        9
+      ],
+      "accuracy_upper_miss": [
+        6,
+        5,
+        8,
+        4
+      ],
+      "resource_miss": [
+        17,
+        20,
+        15,
+        11
+      ],
+      "power": [
+        298,
+        312,
+        313,
+        411
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2293,
+      "mc95": [
+        0.9459763325388387,
+        0.9626074711816354
+      ]
+    },
+    {
+      "copies": 2,
+      "baseline": 0.65,
+      "scenario": "strong",
+      "truth": [
+        0.15000000000000002,
+        0.15000000000000002,
+        0.1418782552083333,
+        0.05619544982910152
+      ],
+      "integrated": [
+        0.14999999996271662,
+        0.14999999996272217,
+        0.14187824102285895,
+        0.05619547225819366
+      ],
+      "max_oracle_error": 2.2429092139120144e-08,
+      "accuracy_miss": [
+        16,
+        9,
+        15,
+        36
+      ],
+      "accuracy_lower_miss": [
+        7,
+        3,
+        4,
+        1
+      ],
+      "accuracy_upper_miss": [
+        9,
+        6,
+        11,
+        35
+      ],
+      "resource_miss": [
+        17,
+        20,
+        15,
+        11
+      ],
+      "power": [
+        2401,
+        2399,
+        2401,
+        1718
+      ],
+      "dual_eligible": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "coverage": 2271,
+      "mc95": [
+        0.9360710178496637,
+        0.9542163614480638
+      ]
+    },
+    {
+      "copies": 2,
+      "baseline": 0.85,
+      "scenario": "null",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        10,
+        13,
+        20,
+        14
+      ],
+      "accuracy_lower_miss": [
+        5,
+        7,
+        7,
+        7
+      ],
+      "accuracy_upper_miss": [
+        5,
+        6,
+        13,
+        7
+      ],
+      "resource_miss": [
+        19,
+        15,
+        10,
+        15
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2294,
+      "mc95": [
+        0.9464286031871743,
+        0.9629868561888792
+      ]
+    },
+    {
+      "copies": 2,
+      "baseline": 0.85,
+      "scenario": "partial",
+      "truth": [
+        0.12552083333333341,
+        0.0,
+        0.12552083333333341,
+        0.0
+      ],
+      "integrated": [
+        0.1255208334245439,
+        0.0,
+        0.1255208333512794,
+        0.0
+      ],
+      "max_oracle_error": 9.12104836103822e-11,
+      "accuracy_miss": [
+        20,
+        13,
+        17,
+        5
+      ],
+      "accuracy_lower_miss": [
+        5,
+        9,
+        4,
+        0
+      ],
+      "accuracy_upper_miss": [
+        15,
+        4,
+        13,
+        5
+      ],
+      "resource_miss": [
+        23,
+        20,
+        16,
+        10
+      ],
+      "power": [
+        2401,
+        0,
+        2401,
+        0
+      ],
+      "dual_eligible": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "coverage": 2285,
+      "mc95": [
+        0.9423648818928316,
+        0.9595656765830074
+      ]
+    },
+    {
+      "copies": 2,
+      "baseline": 0.85,
+      "scenario": "boundary",
+      "truth": [
+        0.049186197916666674,
+        0.049186197916666674,
+        0.042692057291666696,
+        0.03048022460937494
+      ],
+      "integrated": [
+        0.04918619606801744,
+        0.04918619789411616,
+        0.04269204309149255,
+        0.03048016279785082
+      ],
+      "max_oracle_error": 6.181152412132462e-08,
+      "accuracy_miss": [
+        20,
+        13,
+        17,
+        22
+      ],
+      "accuracy_lower_miss": [
+        12,
+        6,
+        3,
+        1
+      ],
+      "accuracy_upper_miss": [
+        8,
+        7,
+        14,
+        21
+      ],
+      "resource_miss": [
+        17,
+        20,
+        15,
+        11
+      ],
+      "power": [
+        553,
+        540,
+        359,
+        72
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2274,
+      "mc95": [
+        0.9374171016512239,
+        0.9553652446132418
+      ]
+    },
+    {
+      "copies": 2,
+      "baseline": 0.85,
+      "scenario": "strong",
+      "truth": [
+        0.12552083333333341,
+        0.12552083333333341,
+        0.0244270833333331,
+        5.208333333306392e-05
+      ],
+      "integrated": [
+        0.1255208334245439,
+        0.12552083329835217,
+        0.0244270861560284,
+        5.208062011552439e-05
+      ],
+      "max_oracle_error": 2.8226952997201238e-09,
+      "accuracy_miss": [
+        16,
+        19,
+        78,
+        0
+      ],
+      "accuracy_lower_miss": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "accuracy_upper_miss": [
+        12,
+        15,
+        78,
+        0
+      ],
+      "resource_miss": [
+        17,
+        20,
+        15,
+        11
+      ],
+      "power": [
+        2401,
+        2401,
+        17,
+        0
+      ],
+      "dual_eligible": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "coverage": 2238,
+      "mc95": [
+        0.9213437588186535,
+        0.9414989838449546
+      ]
+    },
+    {
+      "copies": 2,
+      "baseline": 1,
+      "scenario": "null",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_lower_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_upper_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "resource_miss": [
+        19,
+        15,
+        10,
+        15
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2346,
+      "mc95": [
+        0.9703029996721599,
+        0.9823585537940214
+      ]
+    },
+    {
+      "copies": 2,
+      "baseline": 1,
+      "scenario": "partial",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_lower_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_upper_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "resource_miss": [
+        23,
+        20,
+        16,
+        10
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2334,
+      "mc95": [
+        0.964715140702772,
+        0.9779665448964566
+      ]
+    },
+    {
+      "copies": 2,
+      "baseline": 1,
+      "scenario": "boundary",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_lower_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_upper_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "resource_miss": [
+        17,
+        20,
+        15,
+        11
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2341,
+      "mc95": [
+        0.9679670366483518,
+        0.9805362385399327
+      ]
+    },
+    {
+      "copies": 2,
+      "baseline": 1,
+      "scenario": "strong",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_lower_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_upper_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "resource_miss": [
+        17,
+        20,
+        15,
+        11
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2341,
+      "mc95": [
+        0.9679670366483518,
+        0.9805362385399327
+      ]
+    },
+    {
+      "copies": 4,
+      "baseline": 0.65,
+      "scenario": "null",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        12,
+        20,
+        5,
+        20
+      ],
+      "accuracy_lower_miss": [
+        7,
+        15,
+        4,
+        7
+      ],
+      "accuracy_upper_miss": [
+        5,
+        5,
+        1,
+        13
+      ],
+      "resource_miss": [
+        21,
+        17,
+        12,
+        13
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2290,
+      "mc95": [
+        0.9446206635192552,
+        0.9614681732344806
+      ]
+    },
+    {
+      "copies": 4,
+      "baseline": 0.65,
+      "scenario": "partial",
+      "truth": [
+        0.15000000000000002,
+        0.0,
+        0.15000000000000002,
+        0.0
+      ],
+      "integrated": [
+        0.14999999996271662,
+        0.0,
+        0.1499999999626973,
+        0.0
+      ],
+      "max_oracle_error": 3.730271647128802e-11,
+      "accuracy_miss": [
+        6,
+        16,
+        12,
+        23
+      ],
+      "accuracy_lower_miss": [
+        4,
+        9,
+        6,
+        7
+      ],
+      "accuracy_upper_miss": [
+        2,
+        7,
+        6,
+        16
+      ],
+      "resource_miss": [
+        18,
+        17,
+        14,
+        15
+      ],
+      "power": [
+        2401,
+        0,
+        2401,
+        0
+      ],
+      "dual_eligible": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "coverage": 2284,
+      "mc95": [
+        0.9419142552739592,
+        0.9591846475463004
+      ]
+    },
+    {
+      "copies": 4,
+      "baseline": 0.65,
+      "scenario": "boundary",
+      "truth": [
+        0.050000000000000044,
+        0.050000000000000044,
+        0.050000000000000044,
+        0.0499987640380859
+      ],
+      "integrated": [
+        0.04999999996270987,
+        0.049999999962720976,
+        0.04999999996273474,
+        0.049998784736784874
+      ],
+      "max_oracle_error": 2.0698698977028585e-08,
+      "accuracy_miss": [
+        21,
+        16,
+        10,
+        15
+      ],
+      "accuracy_lower_miss": [
+        14,
+        6,
+        6,
+        5
+      ],
+      "accuracy_upper_miss": [
+        7,
+        10,
+        4,
+        10
+      ],
+      "resource_miss": [
+        19,
+        17,
+        13,
+        13
+      ],
+      "power": [
+        605,
+        571,
+        639,
+        568
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2290,
+      "mc95": [
+        0.9446206635192552,
+        0.9614681732344806
+      ]
+    },
+    {
+      "copies": 4,
+      "baseline": 0.65,
+      "scenario": "strong",
+      "truth": [
+        0.15000000000000002,
+        0.15000000000000002,
+        0.1418782552083333,
+        0.05619544982910152
+      ],
+      "integrated": [
+        0.14999999996271662,
+        0.14999999996272217,
+        0.14187824102285895,
+        0.05619547225819366
+      ],
+      "max_oracle_error": 2.2429092139120144e-08,
+      "accuracy_miss": [
+        19,
+        20,
+        18,
+        16
+      ],
+      "accuracy_lower_miss": [
+        11,
+        6,
+        8,
+        1
+      ],
+      "accuracy_upper_miss": [
+        8,
+        14,
+        10,
+        15
+      ],
+      "resource_miss": [
+        19,
+        17,
+        13,
+        13
+      ],
+      "power": [
+        2401,
+        2401,
+        2401,
+        1870
+      ],
+      "dual_eligible": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "coverage": 2281,
+      "mc95": [
+        0.9405633967645542,
+        0.9580405390889671
+      ]
+    },
+    {
+      "copies": 4,
+      "baseline": 0.85,
+      "scenario": "null",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        12,
+        14,
+        12,
+        15
+      ],
+      "accuracy_lower_miss": [
+        7,
+        9,
+        6,
+        6
+      ],
+      "accuracy_upper_miss": [
+        5,
+        5,
+        6,
+        9
+      ],
+      "resource_miss": [
+        21,
+        17,
+        12,
+        13
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2292,
+      "mc95": [
+        0.9455242540295813,
+        0.9622278940353134
+      ]
+    },
+    {
+      "copies": 4,
+      "baseline": 0.85,
+      "scenario": "partial",
+      "truth": [
+        0.12552083333333341,
+        0.0,
+        0.12552083333333341,
+        0.0
+      ],
+      "integrated": [
+        0.1255208334245439,
+        0.0,
+        0.1255208333512794,
+        0.0
+      ],
+      "max_oracle_error": 9.12104836103822e-11,
+      "accuracy_miss": [
+        8,
+        17,
+        6,
+        13
+      ],
+      "accuracy_lower_miss": [
+        3,
+        8,
+        2,
+        7
+      ],
+      "accuracy_upper_miss": [
+        5,
+        9,
+        4,
+        6
+      ],
+      "resource_miss": [
+        18,
+        17,
+        14,
+        15
+      ],
+      "power": [
+        2401,
+        0,
+        2401,
+        0
+      ],
+      "dual_eligible": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "coverage": 2298,
+      "mc95": [
+        0.948239659042594,
+        0.9645024229557769
+      ]
+    },
+    {
+      "copies": 4,
+      "baseline": 0.85,
+      "scenario": "boundary",
+      "truth": [
+        0.049186197916666674,
+        0.049186197916666674,
+        0.042692057291666696,
+        0.03048022460937494
+      ],
+      "integrated": [
+        0.04918619606801744,
+        0.04918619789411616,
+        0.04269204309149255,
+        0.03048016279785082
+      ],
+      "max_oracle_error": 6.181152412132462e-08,
+      "accuracy_miss": [
+        16,
+        16,
+        17,
+        20
+      ],
+      "accuracy_lower_miss": [
+        7,
+        8,
+        6,
+        2
+      ],
+      "accuracy_upper_miss": [
+        9,
+        8,
+        11,
+        18
+      ],
+      "resource_miss": [
+        19,
+        17,
+        13,
+        13
+      ],
+      "power": [
+        599,
+        540,
+        339,
+        8
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2282,
+      "mc95": [
+        0.9410135147364587,
+        0.9584220767726421
+      ]
+    },
+    {
+      "copies": 4,
+      "baseline": 0.85,
+      "scenario": "strong",
+      "truth": [
+        0.12552083333333341,
+        0.12552083333333341,
+        0.0244270833333331,
+        5.208333333306392e-05
+      ],
+      "integrated": [
+        0.1255208334245439,
+        0.12552083329835217,
+        0.0244270861560284,
+        5.208062011552439e-05
+      ],
+      "max_oracle_error": 2.8226952997201238e-09,
+      "accuracy_miss": [
+        10,
+        14,
+        49,
+        0
+      ],
+      "accuracy_lower_miss": [
+        1,
+        4,
+        1,
+        0
+      ],
+      "accuracy_upper_miss": [
+        9,
+        10,
+        48,
+        0
+      ],
+      "resource_miss": [
+        19,
+        17,
+        13,
+        13
+      ],
+      "power": [
+        2401,
+        2401,
+        1,
+        0
+      ],
+      "dual_eligible": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "coverage": 2276,
+      "mc95": [
+        0.9383152524606857,
+        0.9561304051149389
+      ]
+    },
+    {
+      "copies": 4,
+      "baseline": 1,
+      "scenario": "null",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_lower_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_upper_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "resource_miss": [
+        21,
+        17,
+        12,
+        13
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2340,
+      "mc95": [
+        0.9675012244053023,
+        0.9801703951274028
+      ]
+    },
+    {
+      "copies": 4,
+      "baseline": 1,
+      "scenario": "partial",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_lower_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_upper_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "resource_miss": [
+        18,
+        17,
+        14,
+        15
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2340,
+      "mc95": [
+        0.9675012244053023,
+        0.9801703951274028
+      ]
+    },
+    {
+      "copies": 4,
+      "baseline": 1,
+      "scenario": "boundary",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_lower_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_upper_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "resource_miss": [
+        19,
+        17,
+        13,
+        13
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2346,
+      "mc95": [
+        0.9703029996721599,
+        0.9823585537940214
+      ]
+    },
+    {
+      "copies": 4,
+      "baseline": 1,
+      "scenario": "strong",
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_oracle_error": 0.0,
+      "accuracy_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_lower_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy_upper_miss": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "resource_miss": [
+        19,
+        17,
+        13,
+        13
+      ],
+      "power": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dual_eligible": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "coverage": 2346,
+      "mc95": [
+        0.9703029996721599,
+        0.9823585537940214
+      ]
+    }
+  ]
+}

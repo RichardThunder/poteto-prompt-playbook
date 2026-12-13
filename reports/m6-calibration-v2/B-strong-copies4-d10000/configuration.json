@@ -1,0 +1,9 @@
+{
+  "metadata_sha256": "34ac57c5b6a616290111ad13c11ba28a3a39334e0b2ee94d633de49321da05e1",
+  "track": "B",
+  "scenario": "strong",
+  "copies": 4,
+  "outer": 2401,
+  "draws": 10000,
+  "source_sha256": "5f28e7ec53d346e7bc25545d4f944645e692eb1720af4f2dfa2c969682757ce8"
+}

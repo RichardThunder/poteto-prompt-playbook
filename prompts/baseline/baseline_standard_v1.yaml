@@ -1,0 +1,8 @@
+id: baseline_standard_v1
+version: 1
+category: baseline
+description: General-purpose engineering assistant control.
+target_dimensions: []
+applied_techniques: []
+evidence_refs: []
+template_file: baseline_standard_v1.md

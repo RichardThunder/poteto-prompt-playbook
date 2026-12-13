@@ -1,0 +1,87 @@
+{
+  "handle": "poteto",
+  "posts": [
+    {
+      "tweet_id": "2130101150418346219",
+      "url": "https://x.com/poteto/status/2130101150418346219",
+      "text": "your codebase is the shared memory for your team, you can prompt your agent in anyway you like and use whatever workflows or skills you want but having deterministic checks ensures a standard quality across every builder - even designers and PMs contributing code",
+      "created_at": "2026-12-08T00:44:24.000Z",
+      "links": [],
+      "is_reply": false,
+      "raw_json": {
+        "capture": "ego-browser"
+      }
+    },
+    {
+      "tweet_id": "2128595523787431957",
+      "url": "https://x.com/poteto/status/2128595523787431957",
+      "text": "here's a prompt you can try\n\nAudit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.\n\n1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:\n   - Restates code or types (delete)\n   - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)\n   - Irreducible judgment call (candidate to keep, only if concise)\n\n2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.\n\n3. Run a blinded ablation eval before keeping any remaining instructions/skills:\n   - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.\n   - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).\n   - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:\n     - A: full current instructions/skills\n     - B: domain-only instructions\n     - C: minimal root instructions only (0 skills/extra docs)\n   - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).\n   - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.\n\n4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.",
+      "created_at": "2026-12-03T21:01:34.000Z",
+      "links": [],
+      "is_reply": false,
+      "raw_json": {
+        "capture": "ego-browser"
+      }
+    },
+    {
+      "tweet_id": "2110498629307990461",
+      "url": "https://x.com/poteto/status/2110498629307990461",
+      "text": "i like the flexibility of skills since you can omit or invoke on demand! but in general i'm a big advocate of moving prose into deterministic code: lint rules, strong types, good API design are superior to comments, agents.md, rules, skills\n\nfor pstack efficiency, definitely run /setup-pstack and choose your budget level, and when you invoke /poteto-mode you can also tell your agent not to create large swarms of subagents and it should remember that for the rest of the session. that's usually where the cost comes from",
+      "created_at": "2026-10-14T22:30:59.000Z",
+      "links": [],
+      "is_reply": false,
+      "raw_json": {
+        "capture": "ego-browser"
+      }
+    },
+    {
+      "tweet_id": "2093803749794042237",
+      "url": "https://x.com/poteto/status/2093803749794042237",
+      "text": "i usually use higher reasoning for the coordinator agent and fast and efficient subagents for writing code",
+      "created_at": "2026-08-29T20:51:29.000Z",
+      "links": [],
+      "is_reply": false,
+      "raw_json": {
+        "capture": "ego-browser"
+      }
+    },
+    {
+      "tweet_id": "2130080052738203742",
+      "url": "https://x.com/poteto/status/2130080052738203742",
+      "text": "i do mention evals, you can create your own suite of evals on all of the unstructured text you have in your repo (rules, skills, docs) to see whether it improves or hurts agent performance",
+      "created_at": "2026-12-07T23:20:34.000Z",
+      "links": [],
+      "is_reply": false,
+      "raw_json": {
+        "capture": "ego-browser"
+      }
+    },
+    {
+      "tweet_id": "2123898792487576021",
+      "url": "https://x.com/poteto/status/2123898792487576021",
+      "text": "give /no-comments from pstack a try! or better yet, ask your agent to turn it into a lint rule\n\n\nhttps://\ngithub.com/cursor/plugins\n/blob/main/pstack/skills/no-comments/SKILL.md\n…",
+      "created_at": "2026-11-20T15:19:28.000Z",
+      "links": [
+        "https://t.co/jWyuhe2xUs",
+        "https://github.com/cursor/plugins/blob/main/pstack/skills/no-comments/SKILL.md"
+      ],
+      "raw_json": {
+        "capture": "ego-browser",
+        "observed_redirects": {
+          "https://t.co/jWyuhe2xUs": "https://github.com/cursor/plugins/blob/main/pstack/skills/no-comments/SKILL.md"
+        }
+      }
+    },
+    {
+      "tweet_id": "2123208699309347294",
+      "url": "https://x.com/poteto/status/2123208699309347294",
+      "text": "there's also a /correct skill you can try that's a shortcut to make your agent reflect on its mistakes and then build the deterministic checks for you",
+      "created_at": "2026-11-19T00:16:15.000Z",
+      "links": [],
+      "raw_json": {
+        "capture": "ego-browser"
+      }
+    }
+  ],
+  "feed_covered": false
+}

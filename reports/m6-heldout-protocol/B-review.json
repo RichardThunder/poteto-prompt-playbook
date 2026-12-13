@@ -1,0 +1,17 @@
+{
+  "schema_version": "m6-fixed-heldout-review-1",
+  "manifest_sha256": "4b3fb5492c264369edf87799db2dbd651547253eff05192f366deaea69cd60ec",
+  "approved_fixed_task_execution": true,
+  "population_confirmation": "blocked",
+  "reviewer": "Astra parent independent source and raw-event review",
+  "approved_track": "B",
+  "d1_permission_evidence": "data/m6-d1-current-isolated-20261210.json",
+  "d1_permission_sha256": "0c852ae8cbf09087c5a7944ae8b87cfb232f04380d885c34ebbd0205dbcf71ab",
+  "notes": [
+    "Fixed-task descriptive execution only; no population confirmation.",
+    "Reviewed current isolated D1 raw MCP started/completed events and returned note.txt content, known usage and process exit 0.",
+    "Current runtime configuration, deterministic delegate implementation, all manifest source hashes and B frozen dependencies match.",
+    "Controlled workflow and context-only/effort manipulation source reviewed; formal manipulation regression passes for all 80 tasks.",
+    "Run sequentially after A terminates and its process domain is clear; preserve every failure and missing slot, no selective retries."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "src/playbook/experiments/calibration_audit.py": "ac035b505c1fe8eeeba94143c80496ea06a14c2432bcb7e6fab131541e32b2b4",
+  "src/playbook/experiments/calibration_studentized.py": "b57b80d8c38f8264cb68a92a84a18bc0347e5337389a3435aa86faec4acfc204",
+  "src/playbook/experiments/calibration_population.py": "41b44d5dd5a461c73c984b2632c45c94e4b603ed4d28f958f0bc071de7330212",
+  "src/playbook/experiments/calibration_graph.py": "d03491e5917616605a07347a72212a6b06acbabc313cb8cae538ced88cc4dad5",
+  "datasets/m6/delegation-formal.json": "a120cef3da1ef0d0d060b6d8f57a6ca9789b6c3ae129314cbd503dbe45a47aa0"
+}

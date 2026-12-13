@@ -1,0 +1,116 @@
+{
+  "planned": 3240,
+  "statuses": {
+    "not_run": 3240
+  },
+  "paired_descriptive_effects": [
+    {
+      "treatment": "T",
+      "reference": "B",
+      "accuracy_difference_bounds": [
+        -0.999999999999997,
+        0.999999999999997
+      ],
+      "resource_ratio": null,
+      "population_decision": {
+        "status": "blocked",
+        "reason": "Curated families lack a population sampling design; V4 tails are not certified"
+      }
+    },
+    {
+      "treatment": "S",
+      "reference": "B",
+      "accuracy_difference_bounds": [
+        -0.999999999999997,
+        0.999999999999997
+      ],
+      "resource_ratio": null,
+      "population_decision": {
+        "status": "blocked",
+        "reason": "Curated families lack a population sampling design; V4 tails are not certified"
+      }
+    },
+    {
+      "treatment": "V",
+      "reference": "B",
+      "accuracy_difference_bounds": [
+        -0.999999999999997,
+        0.999999999999997
+      ],
+      "resource_ratio": null,
+      "population_decision": {
+        "status": "blocked",
+        "reason": "Curated families lack a population sampling design; V4 tails are not certified"
+      }
+    },
+    {
+      "treatment": "TS",
+      "reference": "B",
+      "accuracy_difference_bounds": [
+        -0.999999999999997,
+        0.999999999999997
+      ],
+      "resource_ratio": null,
+      "population_decision": {
+        "status": "blocked",
+        "reason": "Curated families lack a population sampling design; V4 tails are not certified"
+      }
+    },
+    {
+      "treatment": "TV",
+      "reference": "B",
+      "accuracy_difference_bounds": [
+        -0.999999999999997,
+        0.999999999999997
+      ],
+      "resource_ratio": null,
+      "population_decision": {
+        "status": "blocked",
+        "reason": "Curated families lack a population sampling design; V4 tails are not certified"
+      }
+    },
+    {
+      "treatment": "SV",
+      "reference": "B",
+      "accuracy_difference_bounds": [
+        -0.999999999999997,
+        0.999999999999997
+      ],
+      "resource_ratio": null,
+      "population_decision": {
+        "status": "blocked",
+        "reason": "Curated families lack a population sampling design; V4 tails are not certified"
+      }
+    },
+    {
+      "treatment": "TSV",
+      "reference": "B",
+      "accuracy_difference_bounds": [
+        -0.999999999999997,
+        0.999999999999997
+      ],
+      "resource_ratio": null,
+      "population_decision": {
+        "status": "blocked",
+        "reason": "Curated families lack a population sampling design; V4 tails are not certified"
+      }
+    },
+    {
+      "treatment": "C",
+      "reference": "B",
+      "accuracy_difference_bounds": [
+        -0.999999999999997,
+        0.999999999999997
+      ],
+      "resource_ratio": null,
+      "population_decision": {
+        "status": "blocked",
+        "reason": "Curated families lack a population sampling design; V4 tails are not certified"
+      }
+    }
+  ],
+  "population_confirmation": {
+    "status": "blocked",
+    "reason": "Curated families lack a population sampling design; V4 tails are not certified"
+  }
+}

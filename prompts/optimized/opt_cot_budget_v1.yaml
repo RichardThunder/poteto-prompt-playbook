@@ -1,0 +1,14 @@
+id: opt_cot_budget_v1
+version: 1
+category: ablation
+description: Allocate reasoning and verification by task complexity.
+target_dimensions:
+- cot_reasoning
+applied_techniques:
+- Scale reasoning to uncertainty and use observable verification points.
+evidence_refs:
+- source_kind: taxonomy_principle
+  ref_id: D3
+  note: Design principle defined in docs/taxonomy.md (D3).
+reasoning_effort: medium
+template_file: opt_cot_budget_v1.md

@@ -1,0 +1,13 @@
+id: opt_text_compact_v1
+version: 1
+category: ablation
+description: Concise expression of the baseline instructions.
+target_dimensions:
+- prompt_text
+applied_techniques:
+- Consolidate related instructions and express constraints directly.
+evidence_refs:
+- source_kind: taxonomy_principle
+  ref_id: D1
+  note: Design principle defined in docs/taxonomy.md (D1).
+template_file: opt_text_compact_v1.md

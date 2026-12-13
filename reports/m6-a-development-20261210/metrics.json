@@ -1,0 +1,630 @@
+{
+  "schema_version": "m6-report-3",
+  "planned": 360,
+  "observed": 360,
+  "complete_blocks_required": true,
+  "comparisons": {
+    "C": {
+      "schema_version": "m6-analysis-2",
+      "sampling_method": "category_stratified_family",
+      "rejected_draws": 0,
+      "effective_draws": 10000,
+      "accuracy_delta": 0.0,
+      "token_ratio": 1.0361208331807368,
+      "accuracy_interval": [
+        0.0,
+        0.0
+      ],
+      "token_interval": [
+        0.9837537795169823,
+        1.0953185185185186
+      ],
+      "dual_benefit": false,
+      "noninferior_savings": false,
+      "attempts": 80,
+      "unknown_usage": 0,
+      "failures": {
+        "success": 80
+      },
+      "degenerate": false,
+      "inference_blocked_reason": null,
+      "draws": 10000,
+      "seed": 6,
+      "comparisons": 8
+    },
+    "S": {
+      "schema_version": "m6-analysis-2",
+      "sampling_method": "category_stratified_family",
+      "rejected_draws": 0,
+      "effective_draws": 10000,
+      "accuracy_delta": 0.0,
+      "token_ratio": 0.9935562637478743,
+      "accuracy_interval": [
+        0.0,
+        0.0
+      ],
+      "token_interval": [
+        0.945942642795146,
+        1.043392764512617
+      ],
+      "dual_benefit": false,
+      "noninferior_savings": false,
+      "attempts": 80,
+      "unknown_usage": 0,
+      "failures": {
+        "success": 80
+      },
+      "degenerate": false,
+      "inference_blocked_reason": null,
+      "draws": 10000,
+      "seed": 6,
+      "comparisons": 8
+    },
+    "SV": {
+      "schema_version": "m6-analysis-2",
+      "sampling_method": "category_stratified_family",
+      "rejected_draws": 0,
+      "effective_draws": 10000,
+      "accuracy_delta": 0.0,
+      "token_ratio": 1.000391835686994,
+      "accuracy_interval": [
+        0.0,
+        0.0
+      ],
+      "token_interval": [
+        0.9410452446044203,
+        1.0674990900825037
+      ],
+      "dual_benefit": false,
+      "noninferior_savings": false,
+      "attempts": 80,
+      "unknown_usage": 0,
+      "failures": {
+        "success": 80
+      },
+      "degenerate": false,
+      "inference_blocked_reason": null,
+      "draws": 10000,
+      "seed": 6,
+      "comparisons": 8
+    },
+    "T": {
+      "schema_version": "m6-analysis-2",
+      "sampling_method": "category_stratified_family",
+      "rejected_draws": 0,
+      "effective_draws": 10000,
+      "accuracy_delta": 0.0,
+      "token_ratio": 1.0441257542999023,
+      "accuracy_interval": [
+        0.0,
+        0.0
+      ],
+      "token_interval": [
+        0.964216369719814,
+        1.133389416412768
+      ],
+      "dual_benefit": false,
+      "noninferior_savings": false,
+      "attempts": 80,
+      "unknown_usage": 0,
+      "failures": {
+        "success": 80
+      },
+      "degenerate": false,
+      "inference_blocked_reason": null,
+      "draws": 10000,
+      "seed": 6,
+      "comparisons": 8
+    },
+    "TS": {
+      "schema_version": "m6-analysis-2",
+      "sampling_method": "category_stratified_family",
+      "rejected_draws": 0,
+      "effective_draws": 10000,
+      "accuracy_delta": 0.0,
+      "token_ratio": 0.9739657757941479,
+      "accuracy_interval": [
+        0.0,
+        0.0
+      ],
+      "token_interval": [
+        0.9250201589642787,
+        1.0233999562573342
+      ],
+      "dual_benefit": false,
+      "noninferior_savings": false,
+      "attempts": 80,
+      "unknown_usage": 0,
+      "failures": {
+        "success": 80
+      },
+      "degenerate": false,
+      "inference_blocked_reason": null,
+      "draws": 10000,
+      "seed": 6,
+      "comparisons": 8
+    },
+    "TSV": {
+      "schema_version": "m6-analysis-2",
+      "sampling_method": "category_stratified_family",
+      "rejected_draws": 0,
+      "effective_draws": 10000,
+      "accuracy_delta": 0.0,
+      "token_ratio": 0.95478235618026,
+      "accuracy_interval": [
+        0.0,
+        0.0
+      ],
+      "token_interval": [
+        0.890217266068382,
+        1.0277929577037452
+      ],
+      "dual_benefit": false,
+      "noninferior_savings": false,
+      "attempts": 80,
+      "unknown_usage": 0,
+      "failures": {
+        "success": 80
+      },
+      "degenerate": false,
+      "inference_blocked_reason": null,
+      "draws": 10000,
+      "seed": 6,
+      "comparisons": 8
+    },
+    "TV": {
+      "schema_version": "m6-analysis-2",
+      "sampling_method": "category_stratified_family",
+      "rejected_draws": 0,
+      "effective_draws": 10000,
+      "accuracy_delta": 0.0,
+      "token_ratio": 1.0290648739238697,
+      "accuracy_interval": [
+        0.0,
+        0.0
+      ],
+      "token_interval": [
+        0.9604108159043651,
+        1.101905844526464
+      ],
+      "dual_benefit": false,
+      "noninferior_savings": false,
+      "attempts": 80,
+      "unknown_usage": 0,
+      "failures": {
+        "success": 80
+      },
+      "degenerate": false,
+      "inference_blocked_reason": null,
+      "draws": 10000,
+      "seed": 6,
+      "comparisons": 8
+    },
+    "V": {
+      "schema_version": "m6-analysis-2",
+      "sampling_method": "category_stratified_family",
+      "rejected_draws": 0,
+      "effective_draws": 10000,
+      "accuracy_delta": 0.0,
+      "token_ratio": 1.0763279065116997,
+      "accuracy_interval": [
+        0.0,
+        0.0
+      ],
+      "token_interval": [
+        1.0167294003732816,
+        1.13093453801197
+      ],
+      "dual_benefit": false,
+      "noninferior_savings": false,
+      "attempts": 80,
+      "unknown_usage": 0,
+      "failures": {
+        "success": 80
+      },
+      "degenerate": false,
+      "inference_blocked_reason": null,
+      "draws": 10000,
+      "seed": 6,
+      "comparisons": 8
+    }
+  },
+  "factorial": {
+    "available": true,
+    "contrasts": {
+      "T": {
+        "effect": 0.0,
+        "exploratory_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "S": {
+        "effect": 0.0,
+        "exploratory_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "V": {
+        "effect": 0.0,
+        "exploratory_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "TS": {
+        "effect": 0.0,
+        "exploratory_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "TV": {
+        "effect": 0.0,
+        "exploratory_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "SV": {
+        "effect": 0.0,
+        "exploratory_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "TSV": {
+        "effect": 0.0,
+        "exploratory_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "confirmatory": false,
+    "schema_version": "m6-factorial-2",
+    "rejected_draws": 0,
+    "effective_draws": 10000
+  },
+  "power": {
+    "C": {
+      "available": false,
+      "reason": "Degenerate development variance; cannot establish power"
+    },
+    "S": {
+      "available": false,
+      "reason": "Degenerate development variance; cannot establish power"
+    },
+    "SV": {
+      "available": false,
+      "reason": "Degenerate development variance; cannot establish power"
+    },
+    "T": {
+      "available": false,
+      "reason": "Degenerate development variance; cannot establish power"
+    },
+    "TS": {
+      "available": false,
+      "reason": "Degenerate development variance; cannot establish power"
+    },
+    "TSV": {
+      "available": false,
+      "reason": "Degenerate development variance; cannot establish power"
+    },
+    "TV": {
+      "available": false,
+      "reason": "Degenerate development variance; cannot establish power"
+    },
+    "V": {
+      "available": false,
+      "reason": "Degenerate development variance; cannot establish power"
+    }
+  },
+  "sensitivity": {
+    "C": {
+      "retained": 80,
+      "excluded": 0,
+      "comparison": {
+        "schema_version": "m6-analysis-2",
+        "sampling_method": "category_stratified_family",
+        "rejected_draws": 0,
+        "effective_draws": 10000,
+        "accuracy_delta": 0.0,
+        "token_ratio": 1.0361208331807368,
+        "accuracy_interval": [
+          0.0,
+          0.0
+        ],
+        "token_interval": [
+          0.9837537795169823,
+          1.0953185185185186
+        ],
+        "dual_benefit": false,
+        "noninferior_savings": false,
+        "attempts": 80,
+        "unknown_usage": 0,
+        "failures": {
+          "success": 80
+        },
+        "degenerate": false,
+        "inference_blocked_reason": null,
+        "draws": 10000,
+        "seed": 6,
+        "comparisons": 8
+      }
+    },
+    "S": {
+      "retained": 80,
+      "excluded": 0,
+      "comparison": {
+        "schema_version": "m6-analysis-2",
+        "sampling_method": "category_stratified_family",
+        "rejected_draws": 0,
+        "effective_draws": 10000,
+        "accuracy_delta": 0.0,
+        "token_ratio": 0.9935562637478743,
+        "accuracy_interval": [
+          0.0,
+          0.0
+        ],
+        "token_interval": [
+          0.945942642795146,
+          1.043392764512617
+        ],
+        "dual_benefit": false,
+        "noninferior_savings": false,
+        "attempts": 80,
+        "unknown_usage": 0,
+        "failures": {
+          "success": 80
+        },
+        "degenerate": false,
+        "inference_blocked_reason": null,
+        "draws": 10000,
+        "seed": 6,
+        "comparisons": 8
+      }
+    },
+    "SV": {
+      "retained": 80,
+      "excluded": 0,
+      "comparison": {
+        "schema_version": "m6-analysis-2",
+        "sampling_method": "category_stratified_family",
+        "rejected_draws": 0,
+        "effective_draws": 10000,
+        "accuracy_delta": 0.0,
+        "token_ratio": 1.000391835686994,
+        "accuracy_interval": [
+          0.0,
+          0.0
+        ],
+        "token_interval": [
+          0.9410452446044203,
+          1.0674990900825037
+        ],
+        "dual_benefit": false,
+        "noninferior_savings": false,
+        "attempts": 80,
+        "unknown_usage": 0,
+        "failures": {
+          "success": 80
+        },
+        "degenerate": false,
+        "inference_blocked_reason": null,
+        "draws": 10000,
+        "seed": 6,
+        "comparisons": 8
+      }
+    },
+    "T": {
+      "retained": 80,
+      "excluded": 0,
+      "comparison": {
+        "schema_version": "m6-analysis-2",
+        "sampling_method": "category_stratified_family",
+        "rejected_draws": 0,
+        "effective_draws": 10000,
+        "accuracy_delta": 0.0,
+        "token_ratio": 1.0441257542999023,
+        "accuracy_interval": [
+          0.0,
+          0.0
+        ],
+        "token_interval": [
+          0.964216369719814,
+          1.133389416412768
+        ],
+        "dual_benefit": false,
+        "noninferior_savings": false,
+        "attempts": 80,
+        "unknown_usage": 0,
+        "failures": {
+          "success": 80
+        },
+        "degenerate": false,
+        "inference_blocked_reason": null,
+        "draws": 10000,
+        "seed": 6,
+        "comparisons": 8
+      }
+    },
+    "TS": {
+      "retained": 80,
+      "excluded": 0,
+      "comparison": {
+        "schema_version": "m6-analysis-2",
+        "sampling_method": "category_stratified_family",
+        "rejected_draws": 0,
+        "effective_draws": 10000,
+        "accuracy_delta": 0.0,
+        "token_ratio": 0.9739657757941479,
+        "accuracy_interval": [
+          0.0,
+          0.0
+        ],
+        "token_interval": [
+          0.9250201589642787,
+          1.0233999562573342
+        ],
+        "dual_benefit": false,
+        "noninferior_savings": false,
+        "attempts": 80,
+        "unknown_usage": 0,
+        "failures": {
+          "success": 80
+        },
+        "degenerate": false,
+        "inference_blocked_reason": null,
+        "draws": 10000,
+        "seed": 6,
+        "comparisons": 8
+      }
+    },
+    "TSV": {
+      "retained": 80,
+      "excluded": 0,
+      "comparison": {
+        "schema_version": "m6-analysis-2",
+        "sampling_method": "category_stratified_family",
+        "rejected_draws": 0,
+        "effective_draws": 10000,
+        "accuracy_delta": 0.0,
+        "token_ratio": 0.95478235618026,
+        "accuracy_interval": [
+          0.0,
+          0.0
+        ],
+        "token_interval": [
+          0.890217266068382,
+          1.0277929577037452
+        ],
+        "dual_benefit": false,
+        "noninferior_savings": false,
+        "attempts": 80,
+        "unknown_usage": 0,
+        "failures": {
+          "success": 80
+        },
+        "degenerate": false,
+        "inference_blocked_reason": null,
+        "draws": 10000,
+        "seed": 6,
+        "comparisons": 8
+      }
+    },
+    "TV": {
+      "retained": 80,
+      "excluded": 0,
+      "comparison": {
+        "schema_version": "m6-analysis-2",
+        "sampling_method": "category_stratified_family",
+        "rejected_draws": 0,
+        "effective_draws": 10000,
+        "accuracy_delta": 0.0,
+        "token_ratio": 1.0290648739238697,
+        "accuracy_interval": [
+          0.0,
+          0.0
+        ],
+        "token_interval": [
+          0.9604108159043651,
+          1.101905844526464
+        ],
+        "dual_benefit": false,
+        "noninferior_savings": false,
+        "attempts": 80,
+        "unknown_usage": 0,
+        "failures": {
+          "success": 80
+        },
+        "degenerate": false,
+        "inference_blocked_reason": null,
+        "draws": 10000,
+        "seed": 6,
+        "comparisons": 8
+      }
+    },
+    "V": {
+      "retained": 80,
+      "excluded": 0,
+      "comparison": {
+        "schema_version": "m6-analysis-2",
+        "sampling_method": "category_stratified_family",
+        "rejected_draws": 0,
+        "effective_draws": 10000,
+        "accuracy_delta": 0.0,
+        "token_ratio": 1.0763279065116997,
+        "accuracy_interval": [
+          0.0,
+          0.0
+        ],
+        "token_interval": [
+          1.0167294003732816,
+          1.13093453801197
+        ],
+        "dual_benefit": false,
+        "noninferior_savings": false,
+        "attempts": 80,
+        "unknown_usage": 0,
+        "failures": {
+          "success": 80
+        },
+        "degenerate": false,
+        "inference_blocked_reason": null,
+        "draws": 10000,
+        "seed": 6,
+        "comparisons": 8
+      }
+    }
+  },
+  "missing_accuracy_bounds": {
+    "C": [
+      0.0,
+      0.0
+    ],
+    "S": [
+      0.0,
+      0.0
+    ],
+    "SV": [
+      0.0,
+      0.0
+    ],
+    "T": [
+      0.0,
+      0.0
+    ],
+    "TS": [
+      0.0,
+      0.0
+    ],
+    "TSV": [
+      0.0,
+      0.0
+    ],
+    "TV": [
+      0.0,
+      0.0
+    ],
+    "V": [
+      0.0,
+      0.0
+    ]
+  },
+  "unknown_usage": 0,
+  "statuses": {
+    "success": 360
+  },
+  "interpretation": "Development data are exploratory; formal 120-task set remains required.",
+  "observed_cost_usd_estimate": 11.4483856,
+  "cost_complete": true,
+  "price_configuration": {
+    "gpt-6.2-sol": [
+      2.0,
+      0.1,
+      10.0
+    ]
+  }
+}

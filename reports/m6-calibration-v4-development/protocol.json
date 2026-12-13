@@ -1,0 +1,28 @@
+{
+  "schema": "m6-family-t-fieller-4",
+  "source": "45747039bcab129571f2a1464f43bfbcc4f1b42e8949fe59e702740fd2a475ca",
+  "seed": 472901,
+  "outer": 80,
+  "inner": 0,
+  "copies": [
+    1,
+    2,
+    4
+  ],
+  "baselines": [
+    0.65,
+    0.85,
+    1
+  ],
+  "scenarios": [
+    "null",
+    "partial",
+    "boundary",
+    "strong"
+  ],
+  "heavy": [
+    false,
+    true
+  ],
+  "method": "paired raw family contributions; t(G-1); Fieller; Bonferroni 2k"
+}

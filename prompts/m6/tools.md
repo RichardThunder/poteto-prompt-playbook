@@ -1,0 +1,1 @@
+Inspect relevant inputs before acting. Choose the smallest tool operation that resolves uncertainty. Validate arguments and paths. Recover using error evidence; avoid repeating unchanged failed calls.

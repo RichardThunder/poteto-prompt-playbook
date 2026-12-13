@@ -1,0 +1,25 @@
+{
+  "all_processes_exited": true,
+  "claims": 360,
+  "configuration_current_match": true,
+  "configuration_sha256": "462bf4caf6b0300d1ba8a746325479e9a512d70f0c128aa83a425a28bcd5c49f",
+  "latency_ms_max": 46087,
+  "latency_ms_total": 9049749,
+  "observed_model_peak": 1,
+  "plan_sha256": "42946fd727936057a24fe4f0624e9c62603dd0fedde5ea0767703e8933ed0287",
+  "processes_started": 360,
+  "slots": 360,
+  "statuses": {
+    "success": 360
+  },
+  "tool_calls": 2183,
+  "tool_errors": 190,
+  "truncated_traces": 0,
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 24230016,
+    "input_tokens": 27943773,
+    "output_tokens": 159787,
+    "reasoning_output_tokens": 2205
+  }
+}

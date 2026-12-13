@@ -1,0 +1,236 @@
+{
+  "B-1-0.85-boundary": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "boundary",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2074,
+      "denominator": 2401,
+      "mc95": [
+        0.8495047628582884,
+        0.876946452290301
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 364,
+      "denominator": 2401,
+      "mc95": [
+        0.13781550243075477,
+        0.1665045416770928
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-1-0.85-missing": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "missing",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "B-1-0.85-null": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "null",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2112,
+      "denominator": 2401,
+      "mc95": [
+        0.8660079870704462,
+        0.8920461429901598
+      ]
+    },
+    "fwer": {
+      "hits": 289,
+      "denominator": 2401,
+      "mc95": [
+        0.10795385700984014,
+        0.13399201292955382
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-1-0.85-partial": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "partial",
+    "blocked": 0,
+    "coverage": {
+      "hits": 2126,
+      "denominator": 2401,
+      "mc95": [
+        0.8721057546782658,
+        0.8975915545604516
+      ]
+    },
+    "fwer": {
+      "hits": 142,
+      "denominator": 2401,
+      "mc95": [
+        0.05039207932710495,
+        0.06930040924211997
+      ]
+    },
+    "power": {
+      "hits": 2395,
+      "denominator": 2401,
+      "mc95": [
+        0.9945584635109829,
+        0.998854217078588
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-1-0.85-strong": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "strong",
+    "blocked": 0,
+    "coverage": {
+      "hits": 1890,
+      "denominator": 2401,
+      "mc95": [
+        0.7703479584120672,
+        0.8030786161099164
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 2147,
+      "mc95": [
+        1.0842021724855044e-19,
+        0.0017860260248100277
+      ]
+    },
+    "power": {
+      "hits": 2397,
+      "denominator": 2401,
+      "mc95": [
+        0.995724040874284,
+        0.9993519510264457
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  "B-1-0.85-usage": {
+    "track": "B",
+    "copies": 1,
+    "baseline": 0.85,
+    "scenario": "usage",
+    "blocked": 2401,
+    "coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "power": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  }
+}

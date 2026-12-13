@@ -1,0 +1,57 @@
+{
+  "track": "A",
+  "scenario": "usage",
+  "copies": 1,
+  "outer": 2401,
+  "draws": 10000,
+  "tasks": 120,
+  "metadata_sha256": "aef089d4f53ba5ee5ab7cf3a88ab1d89d75886c0f87c132383f9e76e315e4341",
+  "elapsed_seconds": 48.00372341700131,
+  "completed": 0,
+  "blocked": 2401,
+  "any_false_claim": {
+    "hits": 0,
+    "denominator": 0,
+    "estimate": null,
+    "mc95": [
+      0.0,
+      1.0
+    ]
+  },
+  "null_endpoint_fwer": {
+    "hits": 0,
+    "denominator": 0,
+    "estimate": null,
+    "mc95": [
+      0.0,
+      1.0
+    ]
+  },
+  "simultaneous_coverage": {
+    "hits": 0,
+    "denominator": 0,
+    "estimate": null,
+    "mc95": [
+      0.0,
+      1.0
+    ]
+  },
+  "all_power": {
+    "hits": 0,
+    "denominator": 0,
+    "estimate": null,
+    "mc95": [
+      0.0,
+      1.0
+    ]
+  },
+  "first_power": {
+    "hits": 0,
+    "denominator": 0,
+    "estimate": null,
+    "mc95": [
+      0.0,
+      1.0
+    ]
+  }
+}

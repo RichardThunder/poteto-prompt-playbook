@@ -1,0 +1,8002 @@
+[
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 0,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 1,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 2,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 3,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 4,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 5,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 6,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 7,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 8,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 9,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 10,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 11,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 12,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 13,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 14,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 15,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 16,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 17,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 18,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 19,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 20,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 21,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 22,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 23,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 24,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 25,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 26,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 27,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 28,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 29,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 30,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 31,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 32,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 33,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 34,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 35,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 36,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 37,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 38,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 39,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 40,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 41,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 42,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 43,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 44,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 45,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 46,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 47,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 48,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 49,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 50,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 51,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 52,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 53,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 54,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 55,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 56,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 57,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 58,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 59,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 60,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 61,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 62,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 63,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 64,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 65,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 66,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 67,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 68,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 69,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 70,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 71,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 72,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 73,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 74,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 75,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 76,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 77,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 78,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 79,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 80,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 81,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 82,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 83,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 84,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 85,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 86,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 87,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 88,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 89,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 90,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 91,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 92,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 93,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 94,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 95,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 96,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 97,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 98,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "iteration": 99,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 0,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 1,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 2,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 3,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 4,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 5,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 6,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 7,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 8,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 9,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 10,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 11,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 12,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 13,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 14,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 15,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 16,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 17,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 18,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 19,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 20,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 21,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 22,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 23,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 24,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 25,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 26,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 27,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 28,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 29,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 30,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 31,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 32,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 33,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 34,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 35,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 36,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 37,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 38,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 39,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 40,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 41,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 42,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 43,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 44,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 45,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 46,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 47,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 48,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 49,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 50,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 51,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 52,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 53,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 54,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 55,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 56,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 57,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 58,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 59,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 60,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 61,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 62,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 63,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 64,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 65,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 66,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 67,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 68,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 69,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 70,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 71,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 72,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 73,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 74,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 75,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 76,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 77,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 78,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 79,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 80,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 81,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 82,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 83,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 84,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 85,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 86,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 87,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 88,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 89,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 90,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 91,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 92,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 93,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 94,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 95,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 96,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 97,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 98,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "iteration": 99,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 0,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 1,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 2,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 3,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 4,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 5,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 6,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 7,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 8,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 9,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 10,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 11,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 12,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 13,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 14,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 15,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 16,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 17,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 18,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 19,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 20,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 21,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 22,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 23,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 24,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 25,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 26,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 27,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 28,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 29,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 30,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 31,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 32,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 33,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 34,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 35,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 36,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 37,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 38,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 39,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 40,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 41,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 42,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 43,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 44,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 45,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 46,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 47,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 48,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 49,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 50,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 51,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 52,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 53,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 54,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 55,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 56,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 57,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 58,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 59,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 60,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 61,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 62,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 63,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 64,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 65,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 66,
+    "accuracy_miss": true,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 67,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 68,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 69,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 70,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 71,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 72,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 73,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 74,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 75,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 76,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 77,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 78,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 79,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 80,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 81,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 82,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 83,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 84,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 85,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 86,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 87,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 88,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 89,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 90,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 91,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 92,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 93,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 94,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 95,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 96,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 97,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 98,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "iteration": 99,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 0,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 1,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 2,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 3,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 4,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 5,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 6,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 7,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 8,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 9,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 10,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 11,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 12,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 13,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 14,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 15,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 16,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 17,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 18,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 19,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 20,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 21,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 22,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 23,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 24,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 25,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 26,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 27,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 28,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 29,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 30,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 31,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 32,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 33,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 34,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 35,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 36,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 37,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 38,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 39,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 40,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 41,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 42,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 43,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 44,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 45,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 46,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 47,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 48,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 49,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 50,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 51,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 52,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 53,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 54,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 55,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 56,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 57,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 58,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 59,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 60,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 61,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 62,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 63,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 64,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 65,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 66,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 67,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 68,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 69,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 70,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 71,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 72,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 73,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 74,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 75,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 76,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 77,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 78,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 79,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 80,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 81,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 82,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 83,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 84,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 85,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 86,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 87,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 88,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 89,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 90,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 91,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 92,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 93,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 94,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 95,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 96,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 97,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 98,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "iteration": 99,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 0,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 1,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 2,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 3,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 4,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 5,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 6,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 7,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 8,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 9,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 10,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 11,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 12,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 13,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 14,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 15,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 16,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 17,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 18,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 19,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 20,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 21,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 22,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 23,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 24,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 25,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 26,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 27,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 28,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 29,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 30,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 31,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 32,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 33,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 34,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 35,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 36,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 37,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 38,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 39,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 40,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 41,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 42,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 43,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 44,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 45,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 46,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 47,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 48,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 49,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 50,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 51,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 52,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 53,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 54,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 55,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 56,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 57,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 58,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 59,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 60,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 61,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 62,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 63,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 64,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 65,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 66,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 67,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 68,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 69,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 70,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 71,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 72,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 73,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 74,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 75,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 76,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 77,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 78,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 79,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 80,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 81,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 82,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 83,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 84,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 85,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 86,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 87,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 88,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 89,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 90,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 91,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 92,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 93,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 94,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 95,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 96,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 97,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 98,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "iteration": 99,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 0,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 1,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 2,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 3,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 4,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 5,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 6,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 7,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 8,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 9,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 10,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 11,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 12,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 13,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 14,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 15,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 16,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 17,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 18,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 19,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 20,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 21,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 22,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 23,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 24,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 25,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 26,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 27,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 28,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 29,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 30,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 31,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 32,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 33,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 34,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 35,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 36,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 37,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 38,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 39,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 40,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 41,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 42,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 43,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 44,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 45,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 46,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 47,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 48,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 49,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 50,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 51,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 52,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 53,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 54,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 55,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 56,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 57,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 58,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 59,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 60,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 61,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 62,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 63,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 64,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 65,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 66,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 67,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 68,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 69,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 70,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 71,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 72,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 73,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 74,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 75,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 76,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 77,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 78,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 79,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 80,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 81,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 82,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 83,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 84,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 85,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 86,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 87,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 88,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 89,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 90,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 91,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 92,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 93,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 94,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 95,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 96,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 97,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 98,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "iteration": 99,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 0,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 1,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 2,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 3,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 4,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 5,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 6,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 7,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 8,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 9,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 10,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 11,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 12,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 13,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 14,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 15,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 16,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 17,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 18,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 19,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 20,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 21,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 22,
+    "accuracy_miss": true,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 23,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 24,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 25,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 26,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 27,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 28,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 29,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 30,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 31,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 32,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 33,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 34,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 35,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 36,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 37,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 38,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 39,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 40,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 41,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 42,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 43,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 44,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 45,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 46,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 47,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 48,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 49,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 50,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 51,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 52,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 53,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 54,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 55,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 56,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 57,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 58,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 59,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 60,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 61,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 62,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 63,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 64,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 65,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 66,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 67,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 68,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 69,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 70,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 71,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 72,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 73,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 74,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 75,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 76,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 77,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 78,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 79,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 80,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 81,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 82,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 83,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 84,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 85,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 86,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 87,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 88,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 89,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 90,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 91,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 92,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 93,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 94,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 95,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 96,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 97,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 98,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "iteration": 99,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": false,
+    "original_first_power": false,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 0,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 1,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 2,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 3,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 4,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 5,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 6,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 7,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 8,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 9,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 10,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 11,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 12,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 13,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 14,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 15,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 16,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 17,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 18,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 19,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 20,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 21,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 22,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 23,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 24,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 25,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 26,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 27,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 28,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 29,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 30,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 31,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 32,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 33,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 34,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 35,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 36,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 37,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 38,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 39,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 40,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 41,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 42,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 43,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 44,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 45,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 46,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 47,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 48,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 49,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 50,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 51,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 52,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 53,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 54,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 55,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 56,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 57,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 58,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 59,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 60,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 61,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 62,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 63,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 64,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 65,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 66,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 67,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 68,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 69,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 70,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 71,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 72,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 73,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 74,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 75,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 76,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 77,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 78,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 79,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 80,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 81,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 82,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 83,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 84,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 85,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 86,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 87,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 88,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 89,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 90,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 91,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 92,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 93,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 94,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 95,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 96,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 97,
+    "accuracy_miss": false,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": true
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 98,
+    "accuracy_miss": false,
+    "token_miss": true,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "iteration": 99,
+    "accuracy_miss": true,
+    "token_miss": false,
+    "first_power": true,
+    "original_first_power": true,
+    "coverage": false
+  }
+]

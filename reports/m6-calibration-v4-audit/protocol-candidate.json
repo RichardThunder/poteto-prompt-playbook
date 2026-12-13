@@ -1,0 +1,15 @@
+{
+  "status": "candidate-awaiting-parent-statistical-acceptance",
+  "live_authorized": false,
+  "inference_status": "B population interval not certified",
+  "estimand": "fixed category equal weights, independent fresh family population",
+  "B_edges": [[1,0],[2,0],[3,2],[4,3]],
+  "dual_track": {"accuracy_lower_gt": 0, "accuracy_point_ge": 0.05, "resource_upper_lt": 1, "resource_point_le": 0.9},
+  "NI_savings_track": {"accuracy_lower_gt": -0.02, "resource_upper_lt": 1, "resource_point_le": 0.9},
+  "NI_primary_candidate_edges": [[3,2],[4,3]],
+  "rule": "Both tracks retained and reported separately; no mandatory positive result",
+  "multiplicity": "All 2k two-sided endpoints at alpha=.05/(2k); no post-outcome edge removal",
+  "missing": "Block inference on unknown paired outcomes or usage",
+  "freeze_required": ["task and family sampling design", "target population", "accepted inference implementation", "hashes", "budget", "parent acceptance"],
+  "MC_states": {"certified": "Wilson lower >= .95", "contradicted": "Wilson upper < .95", "unresolved": "otherwise"}
+}

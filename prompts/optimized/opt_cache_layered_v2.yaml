@@ -1,0 +1,28 @@
+id: opt_cache_layered_v2
+version: 2
+category: ablation
+description: Stable prefix with scoped instructions loaded on demand.
+target_dimensions:
+- context_cache
+- layered_instructions
+applied_techniques:
+- Keep invariant instructions in a fixed prefix and append dynamic context last.
+- Load path-specific rules and specialized skills on demand.
+evidence_refs:
+- source_kind: taxonomy_principle
+  ref_id: D5
+  note: Design principle defined in docs/taxonomy.md (D5).
+- source_kind: taxonomy_principle
+  ref_id: D6
+  note: Design principle defined in docs/taxonomy.md (D6).
+- source_kind: ingested_tweet
+  ref_id: "2110498629307990461"
+  note: >-
+    i like the flexibility of skills since you can omit or invoke on demand!
+template_file: opt_cache_layered_v1.md
+static_prefix_file: opt_cache_layered_prefix_v1.md
+layered_skills:
+  code_change: Load when editing code. Read the owning module and relevant tests,
+    apply the smallest compatible change, and run targeted verification.
+  structured_extraction: Load for extraction with a strict output contract. Resolve
+    source precedence, check every requested field, and emit the required format.

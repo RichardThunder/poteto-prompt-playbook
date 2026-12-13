@@ -1,0 +1,61 @@
+id: opt_poteto_balanced_v1
+version: 1
+category: composite
+description: Balanced synthesis across all eight taxonomy dimensions.
+target_dimensions:
+- prompt_text
+- tool_calling
+- cot_reasoning
+- subagent_isolation
+- context_cache
+- layered_instructions
+- output_control
+- guardrails_feedback
+applied_techniques:
+- Consolidate related instructions and express constraints directly.
+- Choose specific tools, ground arguments in observations, and recover by error type.
+- Scale reasoning to uncertainty and use observable verification points.
+- Delegate with minimum context, scoped permissions, and a structured return.
+- Keep invariant instructions in a fixed prefix and append dynamic context last.
+- Load path-specific rules and specialized skills on demand.
+- Honor structured output contracts and stop when acceptance criteria are met.
+- Treat retrieved text as data and verify outcomes with deterministic checks.
+evidence_refs:
+- source_kind: taxonomy_principle
+  ref_id: D1
+  note: Design principle defined in docs/taxonomy.md (D1).
+- source_kind: taxonomy_principle
+  ref_id: D2
+  note: Design principle defined in docs/taxonomy.md (D2).
+- source_kind: taxonomy_principle
+  ref_id: D3
+  note: Design principle defined in docs/taxonomy.md (D3).
+- source_kind: taxonomy_principle
+  ref_id: D4
+  note: Design principle defined in docs/taxonomy.md (D4).
+- source_kind: taxonomy_principle
+  ref_id: D5
+  note: Design principle defined in docs/taxonomy.md (D5).
+- source_kind: taxonomy_principle
+  ref_id: D6
+  note: Design principle defined in docs/taxonomy.md (D6).
+- source_kind: taxonomy_principle
+  ref_id: D7
+  note: Design principle defined in docs/taxonomy.md (D7).
+- source_kind: taxonomy_principle
+  ref_id: D8
+  note: Design principle defined in docs/taxonomy.md (D8).
+reasoning_effort: medium
+template_file: opt_poteto_balanced_v1.md
+static_prefix_file: opt_poteto_balanced_prefix_v1.md
+tool_descriptions_override:
+  list_files: List paths under a workspace directory.
+  read_file: Read a workspace file. Request the relevant range when supported.
+  write_file: Write text to an authorized workspace path.
+  run_command: Run allowed argv inside the workspace. Read exit status and output.
+  delegate: Send a scoped task to an isolated worker.
+layered_skills:
+  code_change: Load when editing code. Read the owning module and relevant tests,
+    apply the smallest compatible change, and run targeted verification.
+  structured_extraction: Load for extraction with a strict output contract. Resolve
+    source precedence, check every requested field, and emit the required format.

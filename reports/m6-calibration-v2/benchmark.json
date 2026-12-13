@@ -1,0 +1,14 @@
+[
+  {
+    "track": "A",
+    "draws": 1000,
+    "original_seconds": 0.8765657499898225,
+    "method": "m6-analysis-3"
+  },
+  {
+    "track": "B",
+    "draws": 1000,
+    "original_seconds": 0.5652460840065032,
+    "method": "m6-analysis-2"
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "seconds": 68.15631008148193,
+  "records": [
+    {
+      "track": "A",
+      "scenario": "null",
+      "n": 100,
+      "draws": 50000,
+      "accuracy_miss": 2,
+      "token_miss": 2,
+      "covered": 96,
+      "power_change": 0.0
+    },
+    {
+      "track": "A",
+      "scenario": "partial",
+      "n": 100,
+      "draws": 50000,
+      "accuracy_miss": 1,
+      "token_miss": 2,
+      "covered": 97,
+      "power_change": 0.0
+    },
+    {
+      "track": "A",
+      "scenario": "boundary",
+      "n": 100,
+      "draws": 50000,
+      "accuracy_miss": 3,
+      "token_miss": 2,
+      "covered": 96,
+      "power_change": 0.0
+    },
+    {
+      "track": "A",
+      "scenario": "strong",
+      "n": 100,
+      "draws": 50000,
+      "accuracy_miss": 0,
+      "token_miss": 2,
+      "covered": 98,
+      "power_change": 0.0
+    },
+    {
+      "track": "B",
+      "scenario": "null",
+      "n": 100,
+      "draws": 50000,
+      "accuracy_miss": 6,
+      "token_miss": 8,
+      "covered": 86,
+      "power_change": 0.0
+    },
+    {
+      "track": "B",
+      "scenario": "partial",
+      "n": 100,
+      "draws": 50000,
+      "accuracy_miss": 7,
+      "token_miss": 8,
+      "covered": 85,
+      "power_change": 0.0
+    },
+    {
+      "track": "B",
+      "scenario": "boundary",
+      "n": 100,
+      "draws": 50000,
+      "accuracy_miss": 4,
+      "token_miss": 8,
+      "covered": 89,
+      "power_change": 0.0
+    },
+    {
+      "track": "B",
+      "scenario": "strong",
+      "n": 100,
+      "draws": 50000,
+      "accuracy_miss": 4,
+      "token_miss": 8,
+      "covered": 88,
+      "power_change": 0.0
+    }
+  ]
+}

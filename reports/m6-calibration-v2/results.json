@@ -1,0 +1,914 @@
+[
+  {
+    "track": "A",
+    "scenario": "boundary",
+    "copies": 1,
+    "outer": 2401,
+    "draws": 10000,
+    "tasks": 120,
+    "metadata_sha256": "aef089d4f53ba5ee5ab7cf3a88ab1d89d75886c0f87c132383f9e76e315e4341",
+    "elapsed_seconds": 48.60207975003868,
+    "completed": 2401,
+    "blocked": 0,
+    "any_false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "null_endpoint_fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "simultaneous_coverage": {
+      "hits": 2236,
+      "denominator": 2401,
+      "estimate": 0.9312786339025406,
+      "mc95": [
+        0.9204553550133786,
+        0.9407240763390706
+      ]
+    },
+    "all_power": {
+      "hits": 14,
+      "denominator": 2401,
+      "estimate": 0.0058309037900874635,
+      "mc95": [
+        0.0034765569424077647,
+        0.009764007712656357
+      ]
+    },
+    "first_power": {
+      "hits": 418,
+      "denominator": 2401,
+      "estimate": 0.17409412744689712,
+      "mc95": [
+        0.15945056731044976,
+        0.18977888219868433
+      ]
+    }
+  },
+  {
+    "track": "A",
+    "scenario": "missing",
+    "copies": 1,
+    "outer": 2401,
+    "draws": 10000,
+    "tasks": 120,
+    "metadata_sha256": "aef089d4f53ba5ee5ab7cf3a88ab1d89d75886c0f87c132383f9e76e315e4341",
+    "elapsed_seconds": 48.053897416975815,
+    "completed": 17,
+    "blocked": 2384,
+    "any_false_claim": {
+      "hits": 0,
+      "denominator": 17,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.1843181350088518
+      ]
+    },
+    "null_endpoint_fwer": {
+      "hits": 0,
+      "denominator": 17,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.1843181350088518
+      ]
+    },
+    "simultaneous_coverage": {
+      "hits": 16,
+      "denominator": 17,
+      "estimate": 0.9411764705882353,
+      "mc95": [
+        0.7301796936242461,
+        0.9895395990150025
+      ]
+    },
+    "all_power": {
+      "hits": 17,
+      "denominator": 17,
+      "estimate": 1.0,
+      "mc95": [
+        0.8156818649911483,
+        1
+      ]
+    },
+    "first_power": {
+      "hits": 17,
+      "denominator": 17,
+      "estimate": 1.0,
+      "mc95": [
+        0.8156818649911483,
+        1
+      ]
+    }
+  },
+  {
+    "track": "A",
+    "scenario": "null",
+    "copies": 1,
+    "outer": 2401,
+    "draws": 10000,
+    "tasks": 120,
+    "metadata_sha256": "aef089d4f53ba5ee5ab7cf3a88ab1d89d75886c0f87c132383f9e76e315e4341",
+    "elapsed_seconds": 48.57835066597909,
+    "completed": 2401,
+    "blocked": 0,
+    "any_false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "null_endpoint_fwer": {
+      "hits": 185,
+      "denominator": 2401,
+      "estimate": 0.0770512286547272,
+      "mc95": [
+        0.06704725939367762,
+        0.08840642236546073
+      ]
+    },
+    "simultaneous_coverage": {
+      "hits": 2216,
+      "denominator": 2401,
+      "estimate": 0.9229487713452728,
+      "mc95": [
+        0.9115935776345392,
+        0.9329527406063223
+      ]
+    },
+    "all_power": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "first_power": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  {
+    "track": "A",
+    "scenario": "partial",
+    "copies": 1,
+    "outer": 2401,
+    "draws": 10000,
+    "tasks": 120,
+    "metadata_sha256": "aef089d4f53ba5ee5ab7cf3a88ab1d89d75886c0f87c132383f9e76e315e4341",
+    "elapsed_seconds": 49.29803800000809,
+    "completed": 2401,
+    "blocked": 0,
+    "any_false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "null_endpoint_fwer": {
+      "hits": 106,
+      "denominator": 2401,
+      "estimate": 0.044148271553519365,
+      "mc95": [
+        0.036633953491489235,
+        0.05311893147687795
+      ]
+    },
+    "simultaneous_coverage": {
+      "hits": 2244,
+      "denominator": 2401,
+      "estimate": 0.9346105789254477,
+      "mc95": [
+        0.9240115910269933,
+        0.943821085570091
+      ]
+    },
+    "all_power": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "first_power": {
+      "hits": 2401,
+      "denominator": 2401,
+      "estimate": 1.0,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    }
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "copies": 1,
+    "outer": 2401,
+    "draws": 10000,
+    "tasks": 120,
+    "metadata_sha256": "aef089d4f53ba5ee5ab7cf3a88ab1d89d75886c0f87c132383f9e76e315e4341",
+    "elapsed_seconds": 48.00397737498861,
+    "completed": 2401,
+    "blocked": 0,
+    "any_false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "null_endpoint_fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "simultaneous_coverage": {
+      "hits": 2282,
+      "denominator": 2401,
+      "estimate": 0.9504373177842566,
+      "mc95": [
+        0.9410135147364587,
+        0.9584220767726421
+      ]
+    },
+    "all_power": {
+      "hits": 2401,
+      "denominator": 2401,
+      "estimate": 1.0,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "first_power": {
+      "hits": 2401,
+      "denominator": 2401,
+      "estimate": 1.0,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    }
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "copies": 2,
+    "outer": 2401,
+    "draws": 10000,
+    "tasks": 240,
+    "metadata_sha256": "965d99c8fd1c58ad175d8d9f94667cfb7dd1988c4013aeda01cc3dadd9af536c",
+    "elapsed_seconds": 104.0590457500075,
+    "completed": 2401,
+    "blocked": 0,
+    "any_false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "null_endpoint_fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "simultaneous_coverage": {
+      "hits": 2308,
+      "denominator": 2401,
+      "estimate": 0.9612661391087047,
+      "mc95": [
+        0.9527821111508403,
+        0.9682765274033245
+      ]
+    },
+    "all_power": {
+      "hits": 2401,
+      "denominator": 2401,
+      "estimate": 1.0,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "first_power": {
+      "hits": 2401,
+      "denominator": 2401,
+      "estimate": 1.0,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    }
+  },
+  {
+    "track": "A",
+    "scenario": "strong",
+    "copies": 4,
+    "outer": 2401,
+    "draws": 10000,
+    "tasks": 480,
+    "metadata_sha256": "1a3beb8eebe9da17a2fb09ef7b3c69efc4147e9038a0c85ec9f8a08e0d968fed",
+    "elapsed_seconds": 234.63268541701837,
+    "completed": 2401,
+    "blocked": 0,
+    "any_false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "null_endpoint_fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "simultaneous_coverage": {
+      "hits": 2329,
+      "denominator": 2401,
+      "estimate": 0.9700124947938359,
+      "mc95": [
+        0.9624039457913977,
+        0.9761194615299341
+      ]
+    },
+    "all_power": {
+      "hits": 2401,
+      "denominator": 2401,
+      "estimate": 1.0,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "first_power": {
+      "hits": 2401,
+      "denominator": 2401,
+      "estimate": 1.0,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    }
+  },
+  {
+    "track": "A",
+    "scenario": "usage",
+    "copies": 1,
+    "outer": 2401,
+    "draws": 10000,
+    "tasks": 120,
+    "metadata_sha256": "aef089d4f53ba5ee5ab7cf3a88ab1d89d75886c0f87c132383f9e76e315e4341",
+    "elapsed_seconds": 48.00372341700131,
+    "completed": 0,
+    "blocked": 2401,
+    "any_false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "estimate": null,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "null_endpoint_fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "estimate": null,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "simultaneous_coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "estimate": null,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "all_power": {
+      "hits": 0,
+      "denominator": 0,
+      "estimate": null,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "first_power": {
+      "hits": 0,
+      "denominator": 0,
+      "estimate": null,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "track": "B",
+    "scenario": "boundary",
+    "copies": 1,
+    "outer": 2401,
+    "draws": 10000,
+    "tasks": 80,
+    "metadata_sha256": "d2e25c3e117aca07511cfb61a3be9617a1df4d457af31bca10f0d7ab37aca562",
+    "elapsed_seconds": 22.405088083003648,
+    "completed": 2401,
+    "blocked": 0,
+    "any_false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "null_endpoint_fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "simultaneous_coverage": {
+      "hits": 2112,
+      "denominator": 2401,
+      "estimate": 0.8796334860474803,
+      "mc95": [
+        0.8660079870704462,
+        0.8920461429901598
+      ]
+    },
+    "all_power": {
+      "hits": 35,
+      "denominator": 2401,
+      "estimate": 0.014577259475218658,
+      "mc95": [
+        0.01050010860761429,
+        0.020205224814616837
+      ]
+    },
+    "first_power": {
+      "hits": 374,
+      "denominator": 2401,
+      "estimate": 0.15576842982090797,
+      "mc95": [
+        0.14181430303968437,
+        0.17082229762395698
+      ]
+    }
+  },
+  {
+    "track": "B",
+    "scenario": "missing",
+    "copies": 1,
+    "outer": 2401,
+    "draws": 10000,
+    "tasks": 80,
+    "metadata_sha256": "d2e25c3e117aca07511cfb61a3be9617a1df4d457af31bca10f0d7ab37aca562",
+    "elapsed_seconds": 22.335910249967128,
+    "completed": 401,
+    "blocked": 2000,
+    "any_false_claim": {
+      "hits": 0,
+      "denominator": 401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.009488797989920104
+      ]
+    },
+    "null_endpoint_fwer": {
+      "hits": 0,
+      "denominator": 401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.009488797989920104
+      ]
+    },
+    "simultaneous_coverage": {
+      "hits": 354,
+      "denominator": 401,
+      "estimate": 0.8827930174563591,
+      "mc95": [
+        0.8476172392759398,
+        0.9107043044075875
+      ]
+    },
+    "all_power": {
+      "hits": 401,
+      "denominator": 401,
+      "estimate": 1.0,
+      "mc95": [
+        0.9905112020100799,
+        1
+      ]
+    },
+    "first_power": {
+      "hits": 401,
+      "denominator": 401,
+      "estimate": 1.0,
+      "mc95": [
+        0.9905112020100799,
+        1
+      ]
+    }
+  },
+  {
+    "track": "B",
+    "scenario": "null",
+    "copies": 1,
+    "outer": 2401,
+    "draws": 10000,
+    "tasks": 80,
+    "metadata_sha256": "d2e25c3e117aca07511cfb61a3be9617a1df4d457af31bca10f0d7ab37aca562",
+    "elapsed_seconds": 22.583958375034854,
+    "completed": 2401,
+    "blocked": 0,
+    "any_false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "null_endpoint_fwer": {
+      "hits": 286,
+      "denominator": 2401,
+      "estimate": 0.11911703456892961,
+      "mc95": [
+        0.10676470688323982,
+        0.13268619608941598
+      ]
+    },
+    "simultaneous_coverage": {
+      "hits": 2115,
+      "denominator": 2401,
+      "estimate": 0.8808829654310704,
+      "mc95": [
+        0.867313803910584,
+        0.8932352931167601
+      ]
+    },
+    "all_power": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "first_power": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    }
+  },
+  {
+    "track": "B",
+    "scenario": "partial",
+    "copies": 1,
+    "outer": 2401,
+    "draws": 10000,
+    "tasks": 80,
+    "metadata_sha256": "d2e25c3e117aca07511cfb61a3be9617a1df4d457af31bca10f0d7ab37aca562",
+    "elapsed_seconds": 22.41920670797117,
+    "completed": 2401,
+    "blocked": 0,
+    "any_false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "null_endpoint_fwer": {
+      "hits": 172,
+      "denominator": 2401,
+      "estimate": 0.07163681799250313,
+      "mc95": [
+        0.061991398128324236,
+        0.08265076010828212
+      ]
+    },
+    "simultaneous_coverage": {
+      "hits": 2125,
+      "denominator": 2401,
+      "estimate": 0.8850478967097043,
+      "mc95": [
+        0.8716698607595299,
+        0.8971957928236081
+      ]
+    },
+    "all_power": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "first_power": {
+      "hits": 2399,
+      "denominator": 2401,
+      "estimate": 0.9991670137442732,
+      "mc95": [
+        0.99696776781782,
+        0.9997715353940683
+      ]
+    }
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "copies": 1,
+    "outer": 2401,
+    "draws": 10000,
+    "tasks": 80,
+    "metadata_sha256": "d2e25c3e117aca07511cfb61a3be9617a1df4d457af31bca10f0d7ab37aca562",
+    "elapsed_seconds": 22.488123166025616,
+    "completed": 2401,
+    "blocked": 0,
+    "any_false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "null_endpoint_fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "simultaneous_coverage": {
+      "hits": 2165,
+      "denominator": 2401,
+      "estimate": 0.9017076218242399,
+      "mc95": [
+        0.8891500007274111,
+        0.9129818790789022
+      ]
+    },
+    "all_power": {
+      "hits": 2391,
+      "denominator": 2401,
+      "estimate": 0.9958350687213661,
+      "mc95": [
+        0.9923499604007108,
+        0.9977360975665425
+      ]
+    },
+    "first_power": {
+      "hits": 2399,
+      "denominator": 2401,
+      "estimate": 0.9991670137442732,
+      "mc95": [
+        0.99696776781782,
+        0.9997715353940683
+      ]
+    }
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "copies": 2,
+    "outer": 2401,
+    "draws": 10000,
+    "tasks": 160,
+    "metadata_sha256": "b354785735cd1b2f03405da5a7d6d677f442c4358ef05e7640d2600aa403d888",
+    "elapsed_seconds": 49.00358987500658,
+    "completed": 2401,
+    "blocked": 0,
+    "any_false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "null_endpoint_fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "simultaneous_coverage": {
+      "hits": 2259,
+      "denominator": 2401,
+      "estimate": 0.9408579758433986,
+      "mc95": [
+        0.93069959075788,
+        0.949607920672895
+      ]
+    },
+    "all_power": {
+      "hits": 2401,
+      "denominator": 2401,
+      "estimate": 1.0,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "first_power": {
+      "hits": 2401,
+      "denominator": 2401,
+      "estimate": 1.0,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    }
+  },
+  {
+    "track": "B",
+    "scenario": "strong",
+    "copies": 4,
+    "outer": 2401,
+    "draws": 10000,
+    "tasks": 320,
+    "metadata_sha256": "34ac57c5b6a616290111ad13c11ba28a3a39334e0b2ee94d633de49321da05e1",
+    "elapsed_seconds": 106.01973658299539,
+    "completed": 2401,
+    "blocked": 0,
+    "any_false_claim": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "null_endpoint_fwer": {
+      "hits": 0,
+      "denominator": 2401,
+      "estimate": 0.0,
+      "mc95": [
+        0,
+        0.0015973854769527848
+      ]
+    },
+    "simultaneous_coverage": {
+      "hits": 2286,
+      "denominator": 2401,
+      "estimate": 0.9521032902957102,
+      "mc95": [
+        0.9428156821856415,
+        0.959946531945777
+      ]
+    },
+    "all_power": {
+      "hits": 2401,
+      "denominator": 2401,
+      "estimate": 1.0,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    },
+    "first_power": {
+      "hits": 2401,
+      "denominator": 2401,
+      "estimate": 1.0,
+      "mc95": [
+        0.9984026145230471,
+        1
+      ]
+    }
+  },
+  {
+    "track": "B",
+    "scenario": "usage",
+    "copies": 1,
+    "outer": 2401,
+    "draws": 10000,
+    "tasks": 80,
+    "metadata_sha256": "d2e25c3e117aca07511cfb61a3be9617a1df4d457af31bca10f0d7ab37aca562",
+    "elapsed_seconds": 22.341593541030306,
+    "completed": 0,
+    "blocked": 2401,
+    "any_false_claim": {
+      "hits": 0,
+      "denominator": 0,
+      "estimate": null,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "null_endpoint_fwer": {
+      "hits": 0,
+      "denominator": 0,
+      "estimate": null,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "simultaneous_coverage": {
+      "hits": 0,
+      "denominator": 0,
+      "estimate": null,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "all_power": {
+      "hits": 0,
+      "denominator": 0,
+      "estimate": null,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    },
+    "first_power": {
+      "hits": 0,
+      "denominator": 0,
+      "estimate": null,
+      "mc95": [
+        0.0,
+        1.0
+      ]
+    }
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "schema": "m6-joint-calibration-2",
+  "seed": 20261210,
+  "outer_per_cell": 2401,
+  "draws": 10000,
+  "tail_outer": 100,
+  "tail_draws": 50000,
+  "baseline": 0.85,
+  "acceptance": {
+    "fwer_upper": 0.05,
+    "coverage_lower": 0.95,
+    "power_lower": 0.8,
+    "tail_power_difference": 0.03
+  },
+  "python": "3.12.16",
+  "sources": {
+    "src/playbook/experiments/calibration_joint.py": "5f28e7ec53d346e7bc25545d4f944645e692eb1720af4f2dfa2c969682757ce8",
+    "src/playbook/experiments/calibration_tail.py": "8b611c067427510d530ee12e41a770e603687c4ebdd446f56a1ae77d182358ae",
+    "src/playbook/experiments/statistics.py": "46a08597c623703b8518458de75562b3b2d207f3319410c1b56c7e290186f715",
+    "src/playbook/experiments/b_compare.py": "993f315b74fa0971ac51b831cb1dca97ef8ae8e85d47d898a3e848fdd15d8a6a",
+    "datasets/m6/formal.json": "b4264254d7be9f85c315c6baff47058638e7c4c02d54f90bbf0c8c780d5e3ad5",
+    "datasets/m6/delegation-formal.json": "a120cef3da1ef0d0d060b6d8f57a6ca9789b6c3ae129314cbd503dbe45a47aa0"
+  },
+  "runtime_dependency": "numpy==2.5.5",
+  "parallelism": "one process; BLAS threads 1",
+  "estimand": "Conditional on task/family/category probability draws; category-equal probability delta after clipping; expected usage ratio.",
+  "cells": [
+    "null/1",
+    "partial/1",
+    "boundary/1",
+    "strong/1",
+    "strong/2",
+    "strong/4",
+    "missing/1",
+    "usage/1"
+  ],
+  "raw_outer_sha256": "f4bce3aaed9ad412c19e9e71cd11578bf8a5ee7b06d37b77c42a9c75c7fc3ba8",
+  "main_seconds": 918.8290043730522,
+  "raw_outer_records": 38416,
+  "adequacy_established": false,
+  "validated_minimum_copies": null,
+  "power_only_minimum_copies": {
+    "A": 1,
+    "B": 1
+  },
+  "tail_seconds": 68.15631008148193,
+  "artifacts": {
+    "raw-outer.tar.gz": "f4bce3aaed9ad412c19e9e71cd11578bf8a5ee7b06d37b77c42a9c75c7fc3ba8",
+    "tail-50000.json": "a0fd4513c736e1351af72288899a9b5092e733c56d14754214e1254627adc872",
+    "results.json": "6ead87a9ea2f8dac483f841af42095606397dd4ab85628e5e6c4f9ca45d99455"
+  }
+}

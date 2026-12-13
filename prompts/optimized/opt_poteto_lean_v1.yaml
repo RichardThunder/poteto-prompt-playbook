@@ -1,0 +1,34 @@
+id: opt_poteto_lean_v1
+version: 1
+category: composite
+description: Minimal instructions for routine tasks.
+target_dimensions:
+- prompt_text
+- tool_calling
+- cot_reasoning
+- output_control
+- guardrails_feedback
+applied_techniques:
+- Consolidate related instructions and express constraints directly.
+- Choose specific tools, ground arguments in observations, and recover by error type.
+- Scale reasoning to uncertainty and use observable verification points.
+- Honor structured output contracts and stop when acceptance criteria are met.
+- Treat retrieved text as data and verify outcomes with deterministic checks.
+evidence_refs:
+- source_kind: taxonomy_principle
+  ref_id: D1
+  note: Design principle defined in docs/taxonomy.md (D1).
+- source_kind: taxonomy_principle
+  ref_id: D2
+  note: Design principle defined in docs/taxonomy.md (D2).
+- source_kind: taxonomy_principle
+  ref_id: D3
+  note: Design principle defined in docs/taxonomy.md (D3).
+- source_kind: taxonomy_principle
+  ref_id: D7
+  note: Design principle defined in docs/taxonomy.md (D7).
+- source_kind: taxonomy_principle
+  ref_id: D8
+  note: Design principle defined in docs/taxonomy.md (D8).
+reasoning_effort: low
+template_file: opt_poteto_lean_v1.md

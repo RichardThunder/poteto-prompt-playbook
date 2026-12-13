@@ -1,0 +1,309 @@
+{
+  "ablation_effects": [],
+  "baseline_variant_id": "baseline_standard_v1",
+  "estimated_cost_usd": 0.0303888,
+  "generated_at": "2026-12-08T08:51:44.734401+00:00",
+  "judge_model": "gpt-6.2-sol",
+  "judge_total_tokens": 0,
+  "metrics_schema_version": "2.2.0",
+  "model": "gpt-6.2-sol",
+  "pareto_frontier": [],
+  "provider": "codex-oauth",
+  "rankings": {
+    "accuracy_per_1k_tokens": [],
+    "one_shot_pass_rate": [],
+    "token_savings_pct": []
+  },
+  "recommendations": [],
+  "recommended_playbook": null,
+  "report_schema_version": "1.4.0",
+  "run_id": "eval-20261208-084744-2f6935c3bd",
+  "runner_total_tokens": 116180,
+  "runs_per_task": 3,
+  "status": "aborted_budget",
+  "suite_name": "default",
+  "suite_sha256": "f9533ef7aa6df0956f91e926e44393a07339ee4443e36b647f4eac6c8caaa0bf",
+  "suite_version": 5,
+  "total_tokens": 116180,
+  "variants": [
+    {
+      "applied_techniques": [],
+      "baseline_comparable": false,
+      "baseline_variant_id": "baseline_standard_v1",
+      "category": "baseline",
+      "cross_variant_comparable": false,
+      "description": "General-purpose engineering assistant control.",
+      "evidence_refs": [],
+      "failure_excerpts": [
+        {
+          "category": "multi_step_tools",
+          "error_message": "Evaluation token or cost budget exceeded.",
+          "failed_assertions": [
+            "tool_called: tool_called assertion failed.",
+            "tool_sequence: tool_sequence assertion failed.",
+            "tool_sequence: tool_sequence assertion failed.",
+            "expected_tools: Expected ordered tool subsequence."
+          ],
+          "failure_categories": [
+            "assertion_failure",
+            "tool_error",
+            "budget_aborted"
+          ],
+          "judge_error": null,
+          "judge_status": "skipped",
+          "output_excerpt": "Created [transfer_request.txt]([sandbox]/transfer_request.txt) with `BIN-12,4` and verified the trailing newline. Four units bring BIN-12 from 3 to its minimum of 7.",
+          "status": "budget_aborted",
+          "task_id": "bench_dock_restock",
+          "tool_calls_summary": {
+            "read_file": 2,
+            "run_command": 2
+          },
+          "trial_index": 0
+        }
+      ],
+      "failure_taxonomy": {
+        "assertion_failure": 1,
+        "budget_aborted": 1,
+        "tool_error": 1
+      },
+      "instructions_verified": true,
+      "manifest_available": true,
+      "manifest_hash_matches": true,
+      "metrics": {
+        "accuracy_per_1k_tokens": 0.0,
+        "argument_validity_rate": 1.0,
+        "avg_turns": 1.0,
+        "by_category": {
+          "multi_step_tools": {
+            "accuracy_per_1k_tokens": 0.0,
+            "argument_validity_rate": 1.0,
+            "avg_turns": 1.0,
+            "cached_input_tokens": 53504,
+            "cost_per_success_usd": null,
+            "error_rate": 1.0,
+            "estimated_cost_usd": 0.0149164,
+            "input_tokens": 57112,
+            "intent_fulfillment_rate": null,
+            "judge_coverage_rate": 0.0,
+            "judge_scored_trials": 0,
+            "latency_p50_ms": 17130.0,
+            "latency_p95_ms": 17130.0,
+            "one_shot_pass_rate": 0.0,
+            "output_tokens": 235,
+            "pass_at_k_consistency": 0.0,
+            "pass_variance": 0.0,
+            "reasoning_output_tokens": 0,
+            "redundant_tool_call_rate": 0.0,
+            "tool_call_accuracy": 0.5,
+            "tool_selection_accuracy": 0.5,
+            "total_tokens": 57347,
+            "trials_ok": 0,
+            "trials_total": 1
+          }
+        },
+        "cached_input_tokens": 53504,
+        "cost_per_success_usd": null,
+        "delta_vs_baseline": {},
+        "error_rate": 1.0,
+        "estimated_cost_usd": 0.0149164,
+        "input_tokens": 57112,
+        "intent_fulfillment_rate": null,
+        "judge_coverage_rate": 0.0,
+        "judge_scored_trials": 0,
+        "latency_p50_ms": 17130.0,
+        "latency_p95_ms": 17130.0,
+        "one_shot_pass_rate": 0.0,
+        "output_tokens": 235,
+        "pass_at_k_consistency": 0.0,
+        "pass_variance": 0.0,
+        "reasoning_output_tokens": 0,
+        "redundant_tool_call_rate": 0.0,
+        "token_savings_pct": null,
+        "tool_call_accuracy": 0.5,
+        "tool_selection_accuracy": 0.5,
+        "total_tokens": 57347,
+        "trials_ok": 0,
+        "trials_total": 1,
+        "variant_id": "baseline_standard_v1",
+        "variant_sha256": "ad9b481e846a59215cd366b7001767c2fe9342ad0724b8915715b7ba22559677"
+      },
+      "recommendations": [
+        "Review assertion_failure in the sampled traces before revising this variant.",
+        "Re-run the weakest task categories after changes to verify gains.",
+        "Run the same task and trial set as the baseline to measure deltas."
+      ],
+      "strengths": [],
+      "success_excerpts": [],
+      "target_dimensions": [],
+      "token_breakdown": {
+        "avg_tokens_per_trial": 57347.0,
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 53504,
+        "cost_per_success_usd": null,
+        "estimated_cost_usd": 0.0149164,
+        "history_input_tokens": null,
+        "input_breakdown_source": "estimated",
+        "input_tokens": 57112,
+        "output_tokens": 235,
+        "reasoning_output_tokens": 0,
+        "static_prompt_estimated_tokens": 441,
+        "system_prompt_input_tokens": 441,
+        "tool_schema_input_tokens": null,
+        "total_tokens": 57347,
+        "uncached_input_tokens": 3608
+      },
+      "tool_calls_by_name": {
+        "read_file": 2,
+        "run_command": 2
+      },
+      "variant_id": "baseline_standard_v1",
+      "variant_sha256": "ad9b481e846a59215cd366b7001767c2fe9342ad0724b8915715b7ba22559677",
+      "version": 1,
+      "weaknesses": [
+        "multi_step_tools: 0.0% pass@1 across 1 trials"
+      ]
+    },
+    {
+      "applied_techniques": [],
+      "baseline_comparable": false,
+      "baseline_variant_id": "baseline_standard_v1",
+      "category": "baseline",
+      "cross_variant_comparable": false,
+      "description": "Repetitive engineering assistant control.",
+      "evidence_refs": [],
+      "failure_excerpts": [
+        {
+          "category": "multi_step_tools",
+          "error_message": "Evaluation token or cost budget exceeded.",
+          "failed_assertions": [
+            "tool_called: tool_called assertion failed.",
+            "tool_sequence: tool_sequence assertion failed.",
+            "tool_sequence: tool_sequence assertion failed.",
+            "expected_tools: Expected ordered tool subsequence."
+          ],
+          "failure_categories": [
+            "assertion_failure",
+            "tool_error",
+            "budget_aborted"
+          ],
+          "judge_error": null,
+          "judge_status": "skipped",
+          "output_excerpt": "Created [transfer_request.txt]([sandbox]/transfer_request.txt) with exactly one line, `BIN-12,4`, followed by a newline. The four units bring BIN-12 from 3 to its minimum of 7.",
+          "status": "budget_aborted",
+          "task_id": "bench_dock_restock",
+          "tool_calls_summary": {
+            "read_file": 2,
+            "run_command": 2
+          },
+          "trial_index": 0
+        }
+      ],
+      "failure_taxonomy": {
+        "assertion_failure": 1,
+        "budget_aborted": 1,
+        "tool_error": 1
+      },
+      "instructions_verified": true,
+      "manifest_available": true,
+      "manifest_hash_matches": true,
+      "metrics": {
+        "accuracy_per_1k_tokens": 0.0,
+        "argument_validity_rate": 1.0,
+        "avg_turns": 1.0,
+        "by_category": {
+          "multi_step_tools": {
+            "accuracy_per_1k_tokens": 0.0,
+            "argument_validity_rate": 1.0,
+            "avg_turns": 1.0,
+            "cached_input_tokens": 54784,
+            "cost_per_success_usd": null,
+            "error_rate": 1.0,
+            "estimated_cost_usd": 0.0154724,
+            "input_tokens": 58596,
+            "intent_fulfillment_rate": null,
+            "judge_coverage_rate": 0.0,
+            "judge_scored_trials": 0,
+            "latency_p50_ms": 17596.0,
+            "latency_p95_ms": 17596.0,
+            "one_shot_pass_rate": 0.0,
+            "output_tokens": 237,
+            "pass_at_k_consistency": 0.0,
+            "pass_variance": 0.0,
+            "reasoning_output_tokens": 0,
+            "redundant_tool_call_rate": 0.0,
+            "tool_call_accuracy": 0.5,
+            "tool_selection_accuracy": 0.5,
+            "total_tokens": 58833,
+            "trials_ok": 0,
+            "trials_total": 1
+          }
+        },
+        "cached_input_tokens": 54784,
+        "cost_per_success_usd": null,
+        "delta_vs_baseline": {},
+        "error_rate": 1.0,
+        "estimated_cost_usd": 0.0154724,
+        "input_tokens": 58596,
+        "intent_fulfillment_rate": null,
+        "judge_coverage_rate": 0.0,
+        "judge_scored_trials": 0,
+        "latency_p50_ms": 17596.0,
+        "latency_p95_ms": 17596.0,
+        "one_shot_pass_rate": 0.0,
+        "output_tokens": 237,
+        "pass_at_k_consistency": 0.0,
+        "pass_variance": 0.0,
+        "reasoning_output_tokens": 0,
+        "redundant_tool_call_rate": 0.0,
+        "token_savings_pct": null,
+        "tool_call_accuracy": 0.5,
+        "tool_selection_accuracy": 0.5,
+        "total_tokens": 58833,
+        "trials_ok": 0,
+        "trials_total": 1,
+        "variant_id": "baseline_verbose_v1",
+        "variant_sha256": "22820e840f210dc5abad950aa173efe764d207addff71c45fb29384b40ec9a3c"
+      },
+      "recommendations": [
+        "Review assertion_failure in the sampled traces before revising this variant.",
+        "Re-run the weakest task categories after changes to verify gains.",
+        "Run the same task and trial set as the baseline to measure deltas."
+      ],
+      "strengths": [],
+      "success_excerpts": [],
+      "target_dimensions": [],
+      "token_breakdown": {
+        "avg_tokens_per_trial": 58833.0,
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 54784,
+        "cost_per_success_usd": null,
+        "estimated_cost_usd": 0.0154724,
+        "history_input_tokens": null,
+        "input_breakdown_source": "estimated",
+        "input_tokens": 58596,
+        "output_tokens": 237,
+        "reasoning_output_tokens": 0,
+        "static_prompt_estimated_tokens": 926,
+        "system_prompt_input_tokens": 926,
+        "tool_schema_input_tokens": null,
+        "total_tokens": 58833,
+        "uncached_input_tokens": 3812
+      },
+      "tool_calls_by_name": {
+        "read_file": 2,
+        "run_command": 2
+      },
+      "variant_id": "baseline_verbose_v1",
+      "variant_sha256": "22820e840f210dc5abad950aa173efe764d207addff71c45fb29384b40ec9a3c",
+      "version": 1,
+      "weaknesses": [
+        "multi_step_tools: 0.0% pass@1 across 1 trials"
+      ]
+    }
+  ],
+  "warnings": [
+    "Run status is aborted_budget. Results are partial.",
+    "8 planned variant(s) have no persisted trials.",
+    "All recorded trials were interrupted by the budget guard. Rankings, frontier, and recommendations are unavailable."
+  ]
+}

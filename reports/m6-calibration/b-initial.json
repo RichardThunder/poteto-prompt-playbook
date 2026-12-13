@@ -1,0 +1,2253 @@
+{
+  "schema_version": "m6-calibration-1",
+  "track": "B",
+  "metadata_sha256": "d2e25c3e117aca07511cfb61a3be9617a1df4d457af31bca10f0d7ab37aca562",
+  "tasks": 80,
+  "families": 20,
+  "category_families": {
+    "suitable": 10,
+    "unnecessary": 10
+  },
+  "simulations_per_cell": 20,
+  "draws": 100,
+  "seed": 20261210,
+  "copies": 1,
+  "max_mc95_half_width": 0.21913466179497937,
+  "bootstrap_tail_expected_draws": 0.3125,
+  "precision_adequate": false,
+  "adequacy_established": false,
+  "records": [
+    {
+      "baseline": 0.65,
+      "scenario": "null",
+      "missing": "none",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 0,
+        "accuracy_null_excluded": 1,
+        "token_null_excluded": 1
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.05,
+          "mc95": [
+            0.008881448800795402,
+            0.23613119344674205
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.05,
+          "mc95": [
+            0.008881448800795402,
+            0.23613119344674205
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.65,
+      "scenario": "null",
+      "missing": "usage",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 20,
+        "accuracy_null_excluded": 2
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.1,
+          "mc95": [
+            0.027866481213768224,
+            0.3010336452284873
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.65,
+      "scenario": "null",
+      "missing": "receipt",
+      "counts": {
+        "blocked": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 0,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.65,
+      "scenario": "tokens_only",
+      "missing": "none",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 0,
+        "accuracy_null_excluded": 1
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.05,
+          "mc95": [
+            0.008881448800795402,
+            0.23613119344674205
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.65,
+      "scenario": "tokens_only",
+      "missing": "usage",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 20,
+        "accuracy_null_excluded": 2
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.1,
+          "mc95": [
+            0.027866481213768224,
+            0.3010336452284873
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.65,
+      "scenario": "tokens_only",
+      "missing": "receipt",
+      "counts": {
+        "blocked": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 0,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.65,
+      "scenario": "accuracy_only",
+      "missing": "none",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 0,
+        "token_null_excluded": 1
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.05,
+          "mc95": [
+            0.008881448800795402,
+            0.23613119344674205
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.65,
+      "scenario": "accuracy_only",
+      "missing": "usage",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.65,
+      "scenario": "accuracy_only",
+      "missing": "receipt",
+      "counts": {
+        "blocked": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 0,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.65,
+      "scenario": "target",
+      "missing": "none",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 2,
+        "noninferior_savings": 6,
+        "unknown_usage": 0
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.1,
+          "mc95": [
+            0.027866481213768224,
+            0.3010336452284873
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.3,
+          "mc95": [
+            0.1454772448676043,
+            0.5189728183535235
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.65,
+      "scenario": "target",
+      "missing": "usage",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.65,
+      "scenario": "target",
+      "missing": "receipt",
+      "counts": {
+        "blocked": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 0,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.65,
+      "scenario": "strong",
+      "missing": "none",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 18,
+        "noninferior_savings": 20,
+        "unknown_usage": 0
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.9,
+          "mc95": [
+            0.6989663547715128,
+            0.9721335187862319
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.65,
+      "scenario": "strong",
+      "missing": "usage",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.65,
+      "scenario": "strong",
+      "missing": "receipt",
+      "counts": {
+        "blocked": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 0,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "null",
+      "missing": "none",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 0,
+        "accuracy_null_excluded": 1,
+        "token_null_excluded": 1
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.05,
+          "mc95": [
+            0.008881448800795402,
+            0.23613119344674205
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.05,
+          "mc95": [
+            0.008881448800795402,
+            0.23613119344674205
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "null",
+      "missing": "usage",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 20,
+        "accuracy_null_excluded": 0
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "null",
+      "missing": "receipt",
+      "counts": {
+        "blocked": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 0,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "tokens_only",
+      "missing": "none",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 1,
+        "unknown_usage": 0,
+        "accuracy_null_excluded": 1
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.05,
+          "mc95": [
+            0.008881448800795402,
+            0.23613119344674205
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.05,
+          "mc95": [
+            0.008881448800795402,
+            0.23613119344674205
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "tokens_only",
+      "missing": "usage",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 20,
+        "accuracy_null_excluded": 0
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "tokens_only",
+      "missing": "receipt",
+      "counts": {
+        "blocked": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 0,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "accuracy_only",
+      "missing": "none",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 0,
+        "token_null_excluded": 1
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.05,
+          "mc95": [
+            0.008881448800795402,
+            0.23613119344674205
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "accuracy_only",
+      "missing": "usage",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "accuracy_only",
+      "missing": "receipt",
+      "counts": {
+        "blocked": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 0,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "target",
+      "missing": "none",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 3,
+        "noninferior_savings": 7,
+        "unknown_usage": 0
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.15,
+          "mc95": [
+            0.052368745896216595,
+            0.36041886474075696
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.35,
+          "mc95": [
+            0.18119182410108206,
+            0.5671457233147638
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "target",
+      "missing": "usage",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "target",
+      "missing": "receipt",
+      "counts": {
+        "blocked": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 0,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "strong",
+      "missing": "none",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 20,
+        "noninferior_savings": 20,
+        "unknown_usage": 0
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "strong",
+      "missing": "usage",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 0.85,
+      "scenario": "strong",
+      "missing": "receipt",
+      "counts": {
+        "blocked": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 0,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 1.0,
+      "scenario": "null",
+      "missing": "none",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 0,
+        "accuracy_null_excluded": 0,
+        "token_null_excluded": 1
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.05,
+          "mc95": [
+            0.008881448800795402,
+            0.23613119344674205
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 1.0,
+      "scenario": "null",
+      "missing": "usage",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 20,
+        "accuracy_null_excluded": 1
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.05,
+          "mc95": [
+            0.008881448800795402,
+            0.23613119344674205
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 1.0,
+      "scenario": "null",
+      "missing": "receipt",
+      "counts": {
+        "blocked": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 0,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 1.0,
+      "scenario": "tokens_only",
+      "missing": "none",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 7,
+        "unknown_usage": 0,
+        "accuracy_null_excluded": 0
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.35,
+          "mc95": [
+            0.18119182410108206,
+            0.5671457233147638
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 1.0,
+      "scenario": "tokens_only",
+      "missing": "usage",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 20,
+        "accuracy_null_excluded": 1
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.05,
+          "mc95": [
+            0.008881448800795402,
+            0.23613119344674205
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 1.0,
+      "scenario": "tokens_only",
+      "missing": "receipt",
+      "counts": {
+        "blocked": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 0,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 1.0,
+      "scenario": "accuracy_only",
+      "missing": "none",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 0,
+        "token_null_excluded": 1
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.05,
+          "mc95": [
+            0.008881448800795402,
+            0.23613119344674205
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 1.0,
+      "scenario": "accuracy_only",
+      "missing": "usage",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 1.0,
+      "scenario": "accuracy_only",
+      "missing": "receipt",
+      "counts": {
+        "blocked": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 0,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 1.0,
+      "scenario": "target",
+      "missing": "none",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 11,
+        "unknown_usage": 0
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.55,
+          "mc95": [
+            0.34208534245034233,
+            0.7418021417443759
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 1.0,
+      "scenario": "target",
+      "missing": "usage",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 1.0,
+      "scenario": "target",
+      "missing": "receipt",
+      "counts": {
+        "blocked": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 0,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 1.0,
+      "scenario": "strong",
+      "missing": "none",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 20,
+        "unknown_usage": 0
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 1.0,
+      "scenario": "strong",
+      "missing": "usage",
+      "counts": {
+        "completed": 20,
+        "dual_benefit": 0,
+        "noninferior_savings": 0,
+        "unknown_usage": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 2000,
+      "rejected_draws": 0
+    },
+    {
+      "baseline": 1.0,
+      "scenario": "strong",
+      "missing": "receipt",
+      "counts": {
+        "blocked": 20
+      },
+      "rates": {
+        "dual_benefit": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "noninferior_savings": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "blocked": {
+          "estimate": 1.0,
+          "mc95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "accuracy_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "token_null_excluded": {
+          "estimate": 0.0,
+          "mc95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      },
+      "effective_draws": 0,
+      "rejected_draws": 0
+    }
+  ],
+  "limitations": [
+    "Hypothetical noise, not fitted from full-score or two-task development.",
+    "Per-comparison errors only; union bound across K comparisons, not measured FWER.",
+    "Copies add independent families with the same incidence; require new authored tasks.",
+    "At exact practical thresholds full-rule power need not approach 80% as n grows.",
+    "Coverage calibrated only for exact null endpoints; alternative coverage unvalidated.",
+    "Nominal baseline 1.0 includes negative latent deviations; gains clip.",
+    "Unknown usage blocks resource claims; missing receipt blocks complete pairing."
+  ]
+}
